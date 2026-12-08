@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gül İslamoğlu'nun yazılım projeleri, çalışma alanları ve kişisel notları.">
+  <meta name="theme-color" content="#f4f1ff">
+  <title>Gül İslamoğlu — Yazılım geliştirici</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./content.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body data-theme="vibrant">
+  <a class="skip-link" href="#main-content">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Gül İslamoğlu ana sayfa">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Gül İslamoğlu</span>
+      </a>
+      <nav class="site-nav" aria-label="Ana navigasyon">
+        <a href="./#about">Hakkımda</a>
+        <a href="./#projects">Projeler</a>
+        <a href="./#writing">Yazılar</a>
+        <a href="./#contact">İletişim</a>
+      </nav>
+      <label class="theme-picker">
+        <span aria-hidden="true">TEMA</span>
+        <span class="visually-hidden">Görünüm seç</span>
+        <select id="theme-select" aria-label="Görünüm seç">
+          <option value="vibrant">Canlı</option>
+          <option value="creative">Sıcak editoryal</option>
+          <option value="lagoon">Kıyı</option>
+          <option value="citrus">Narenciye</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="home-view">
+      <section class="hero page-width" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">KİŞİSEL PORTFOLYO</p>
+          <h1 id="hero-title" data-profile="name">Gül İslamoğlu</h1>
+          <p class="hero-role" data-profile="role"></p>
+          <p class="hero-intro" data-profile="intro"></p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Projeleri keşfet <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#about">Hakkımda <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-socials" id="hero-socials" aria-label="Sosyal bağlantılar"></div>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <div id="portrait-fallback" class="portrait-fallback" aria-hidden="true">
+              <span class="portrait-placeholder-title">Fotoğraf alanı</span>
+              <span class="portrait-placeholder-copy">Kendi fotoğrafını eklemek için<br>content.js dosyasındaki profilePhoto alanını düzenle.</span>
+            </div>
+            <img id="profile-photo" class="profile-photo" alt="Gül İslamoğlu" hidden>
+          </div>
+          <div class="hero-art-label"><span class="status-dot"></span><span><small>ŞU ANDA</small><strong>ERP geliştiriyorum</strong></span></div>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Hakkımda bölümüne ilerle"><span></span> DAHA FAZLASI</a>
+      </section>
+
+      <section id="about" class="about-section page-width section-space" aria-labelledby="about-title">
+        <div class="section-kicker"><span>01</span><span>HAKKIMDA</span></div>
+        <div class="about-layout">
+          <div class="about-story">
+            <div class="section-title">
+              <p class="eyebrow">BİRAZ BEN</p>
+              <h2 id="about-title">Yazılım geliştiriyorum.</h2>
+            </div>
+            <p class="about-copy" data-profile="about"></p>
+            <div class="education-line">
+              <span class="education-label">EĞİTİM</span>
+              <strong data-profile="education"></strong>
+            </div>
+          </div>
+          <aside class="about-aside">
+            <div class="now-card">
+              <span class="now-label">ŞU AN</span>
+              <p data-profile="current"></p>
+            </div>
+            <div class="about-interests">
+              <span class="now-label">İŞ DIŞINDA</span>
+              <div id="interests-list" class="interests-row" aria-label="İlgi alanlarım"></div>
+            </div>
+          </aside>
+        </div>
+        <div class="skills-panel">
+          <div class="skills-heading">
+            <span class="eyebrow">KULLANDIĞIM TEKNOLOJİLER</span>
+            <span class="skills-note">Çalıştığım alanlara göre</span>
+          </div>
+          <div id="skills-list" class="skills-list"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects-section section-space" aria-labelledby="projects-title">
+        <div class="page-width">
+          <div class="section-kicker"><span>02</span><span>SEÇİLİ İŞLER</span></div>
+          <div class="section-heading">
+            <div class="section-title">
+              <p class="eyebrow">DÜŞÜNCEDEN ÜRÜNE</p>
+              <h2 id="projects-title">Üzerinde çalıştıklarım<span class="accent-mark">.</span></h2>
+            </div>
+            <p class="section-aside">İş uygulamalarından kişisel denemelere; merak ettiğim fikirleri çalışan ürünlere dönüştürüyorum.</p>
+          </div>
+          <div id="featured-project"></div>
+          <div id="projects-grid" class="projects-grid"></div>
+        </div>
+      </section>
+
+      <section id="writing" class="writing-section page-width section-space" aria-labelledby="writing-title">
+        <div class="section-kicker"><span>03</span><span>NOTLARIM</span></div>
+        <div class="section-heading">
+          <div class="section-title">
+            <p class="eyebrow">ÖĞRENDİKLERİMDEN</p>
+            <h2 id="writing-title">Yazılar & fikirler<span class="accent-mark">.</span></h2>
+          </div>
+          <p class="section-aside">İş uygulamaları, web arayüzleri ve yeni şeyler öğrenirken tuttuğum notlar.</p>
+        </div>
+        <div id="posts-grid" class="posts-grid"></div>
+      </section>
+
+      <section id="contact" class="contact-section page-width" aria-labelledby="contact-title">
+        <div class="section-kicker"><span>04</span><span>İLETİŞİM</span></div>
+        <div class="contact-content">
+          <p class="eyebrow">BİR FİKRİN Mİ VAR?</p>
+          <h2 id="contact-title">İletişime geçelim<span class="accent-mark">.</span></h2>
+          <p data-profile="contactIntro"></p>
+          <div id="contact-links" class="contact-links"></div>
+        </div>
+      </section>
+
+      <footer class="site-footer page-width">
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span><span>Gül İslamoğlu</span></a>
+        <p>Merakla ve özenle yapıldı. © <span id="current-year"></span></p>
+        <a class="back-to-top" href="#main-content">Yukarı çık ↑</a>
+      </footer>
+    </div>
+
+    <article id="article-view" class="article-view page-width" hidden></article>
+  </main>
+</body>
+</html>
