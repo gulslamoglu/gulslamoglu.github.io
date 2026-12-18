@@ -88,28 +88,49 @@ const matchRow = (match) => el("li", { className: `match ${match.state}` },
   el("span", { className: "match-status" }, match.label),
   el("span", { className: "team home" }, match.home),
   el("b", { className: "match-score" }, match.score ? `${match.score[0]} - ${match.score[1]}` : "-"),
-  el("span", { className: "team away" }, match.away));
+  el("span", { className: "team away" }, match.away),
+  match.goals?.length ? el("div", { className: "goals" }, ["home", "away"].map((side) => el("ul", { className: side },
+    match.goals.filter((goal) => goal.side === side).map((goal) =>
+      el("li", {}, `${goal.minute}${goal.minute ? "' " : ""}${goal.player}${goal.kind === "pen" ? " (P)" : goal.kind === "og" ? " (KK)" : ""}`))))) : null);
 const leagueBlock = (league, matches = league.matches) => el("section", { className: "league" },
   el("h3", {}, league.name), el("ul", {}, matches.map(matchRow)));
 const updatedAt = (iso) => new Date(iso).toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Istanbul" });
 
-async function sportsBox() {
-  const data = await loadSports();
-  const day = data?.days.find((item) => matchCount(item) > 0);
-  if (!day) return null;
-  // Ana sayfada en fazla 8 maç; gerisi Spor sayfasında.
+// Ana sayfada Dün ve Bugün düğmeleri; her günde en fazla 8 maç, gerisi Spor sayfasında.
+function shortList(day) {
   let room = 8;
-  const blocks = day.leagues.flatMap((league) => {
+  return day.leagues.flatMap((league) => {
     if (room <= 0) return [];
     const shown = league.matches.slice(0, room);
     room -= shown.length;
     return [leagueBlock(league, shown)];
   });
-  const heading = day === data.days[0] ? "Bugünün maçları" : `${dayName(day.date, {})} maçları`;
+}
+
+async function sportsBox() {
+  const data = await loadSports();
+  if (!data?.days.some((day) => matchCount(day) > 0)) return null;
+  const [today, yesterday] = data.days;
+  const tabs = [["Dün", yesterday], ["Bugün", today]].filter(([, day]) => day);
+  const panels = tabs.map(([, day]) => el("div", { className: "leagues" },
+    matchCount(day) ? shortList(day) : el("p", { className: "note" }, "Takip ettiğimiz liglerde maç yok.")));
+  // Bugün maç yoksa dün açık gelir.
+  const start = matchCount(today) ? tabs.findIndex(([, day]) => day === today) : 0;
+  const buttons = tabs.map(([label, day], index) => {
+    const button = el("button", { type: "button", className: "day-tab" }, `${label} (${matchCount(day)})`);
+    button.addEventListener("click", () => show(index));
+    return button;
+  });
+  function show(at) {
+    buttons.forEach((button, index) => button.setAttribute("aria-pressed", String(index === at)));
+    panels.forEach((panel, index) => { panel.hidden = index !== at; });
+  }
+  show(start);
   return el("section", { className: "sports" },
-    el("div", { className: "sports-head" }, el("h2", {}, heading),
-      el("a", { className: "button", href: "#/spor" }, `${matchCount(day)} maçın hepsi`)),
-    el("div", { className: "leagues" }, blocks));
+    el("div", { className: "sports-head" }, el("h2", {}, "Maçlar"),
+      el("div", { className: "day-tabs", role: "group", "aria-label": "Gün" }, buttons),
+      el("a", { className: "button", href: "#/spor" }, "Tüm maçlar")),
+    panels);
 }
 
 async function sportsPage() {
@@ -122,7 +143,7 @@ async function sportsPage() {
         el("h2", {}, `${index === 0 ? "Bugün" : "Dün"}, ${dayName(day.date, {})}`),
         matchCount(day) ? el("div", { className: "leagues" }, day.leagues.map((league) => leagueBlock(league)))
           : el("p", { className: "note" }, "Takip ettiğimiz liglerde maç yok."))),
-      el("p", { className: "sports-note" }, `Süper Lig, Avrupa kupaları ve beş büyük Avrupa ligi. Kaynak: API-Football. Son güncelleme: ${updatedAt(data.updated)}.`)),
+      el("p", { className: "sports-note" }, `Süper Lig, Avrupa kupaları ve beş büyük Avrupa ligi. (P) penaltı, (KK) kendi kalesine gol. Kaynak: API-Football. Son güncelleme: ${updatedAt(data.updated)}.`)),
   };
 }
 
@@ -194,6 +215,8 @@ function article(kind, date, posts, post, next) {
         el("h1", {}, post.title), el("p", { className: "summary" }, post.summary)),
       art(post.category, orderOf(posts, post))),
     el("div", { className: "body" },
+      post.single ? el("p", { className: "single-note" }, el("b", {}, "Tek kaynak: "),
+        `Bu haberi şimdilik yalnızca ${[...new Set(post.sources.map((source) => source.publisher))][0]} veriyor. Bilgiler kaynağın adıyla aktarıldı; başka kaynaklarca doğrulanmadı.`) : null,
       paragraphs(post.intro),
       post.sections.map(({ heading, paragraphs: items }) => [el("h2", {}, heading), paragraphs(items)]),
       paragraphs(post.closing),

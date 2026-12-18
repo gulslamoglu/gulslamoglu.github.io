@@ -90,3 +90,39 @@ test("maç verisi okunur, istenmeyen ligler ve hatalar ayıklanır", async () =>
   assert.deepEqual(leagues[1].matches[0].score, [2, 1]);
   assert.throws(() => parseFixtures({ errors: { plan: "Free plans do not have access" }, response: [] }), /Free plans/);
 });
+
+test("tek kaynaklı yazı ancak her bilgi kaynağın adıyla verilirse geçer", () => {
+  const one = assignOrigins([{ publisher: "NTV", published, text: "Metro hattı 19 Aralık'ta hizmete giriyor ve ilk ay ücretsiz olacak." }]);
+  const draft = (intro) => ({
+    title: "Yeni metro", summary: "Hat açılıyor.", intro: [intro], sections: [], closing: [],
+    claims: [{ statement: "Hat 19 Aralık'ta açılıyor", evidence: [{ source: 1, quote: "hizmete giriyor ve ilk ay" }] }],
+  });
+  assert.match(verifyPost(draft("NTV'nin haberine göre hat 19 Aralık'ta açılıyor."), one).problems.join(), /ana bilgisi/);
+  assert.deepEqual(verifyPost(draft("NTV'nin haberine göre hat 19 Aralık'ta açılıyor."), one, { singleSource: true }).problems, []);
+  assert.match(verifyPost(draft("Hat 19 Aralık'ta açılıyor."), one, { singleSource: true }).problems.join(), /kaynağın adı verilmeden/);
+});
+
+test("aynı olayı veren başka yayıncının haberi başlıktan eklenir", async () => {
+  const { addSimilar } = await import("./update.mjs");
+  const items = [
+    { id: 1, publisher: "NTV", title: "İstanbul Havalimanı Avrupa'nın en yoğun havalimanı oldu" },
+    { id: 2, publisher: "TRT Haber", title: "İstanbul Havalimanı yine Avrupa'nın en yoğun havalimanı" },
+    { id: 3, publisher: "Sözcü", title: "Avrupa'da kar yağışı uçuşları etkiledi" },
+    { id: 4, publisher: "NTV", title: "İstanbul Havalimanı Avrupa'nın en yoğunu" },
+  ];
+  assert.deepEqual(addSimilar({ item_ids: [1], background_ids: [] }, items).item_ids, [1, 2]);
+});
+
+test("golcüler skorla tutarsa alınır", async () => {
+  const { parseGoals } = await import("./lib/sports.mjs");
+  const goal = (team, name, elapsed, detail = "Normal Goal", extra = null) =>
+    ({ type: "Goal", detail, team: { id: team }, player: { name }, time: { elapsed, extra } });
+  const fixture = (id, score, events) => ({ fixture: { id }, teams: { home: { id: 10 }, away: { id: 20 } }, goals: score, events });
+  const goals = parseGoals({ errors: [], response: [
+    fixture(1, { home: 2, away: 1 }, [goal(10, "A. Oyuncu", 12), goal(20, "B. Oyuncu", 45, "Penalty", 2), goal(20, "C. Oyuncu", 80, "Own Goal"), goal(20, "D", 90, "Missed Penalty")]),
+    fixture(2, { home: 1, away: 0 }, []),
+  ] });
+  assert.deepEqual(goals.get(1).map((g) => [g.minute, g.player, g.side, g.kind]),
+    [["12", "A. Oyuncu", "home", null], ["45+2", "B. Oyuncu", "away", "pen"], ["80", "C. Oyuncu", "home", "og"]]);
+  assert.equal(goals.has(2), false);
+});

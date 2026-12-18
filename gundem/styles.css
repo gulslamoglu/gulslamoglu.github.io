@@ -282,3 +282,14 @@ a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-rad
 @media (max-width: 640px) {
   .match { grid-template-columns: 2.9rem minmax(0, 1fr) 2.8rem minmax(0, 1fr); gap: .35rem; padding-inline: .7rem; font-size: .875rem; }
 }
+.day-tabs { display: flex; gap: .4rem; margin-right: auto; }
+.day-tab { padding: .45rem .95rem; border: 2px solid var(--frame); border-radius: 99px; background: #fff; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+.day-tab[aria-pressed="true"] { background: var(--yellow); box-shadow: 3px 3px 0 var(--shadow); }
+.day-tab:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.sports-head h2 { margin-right: .5rem; }
+.leagues[hidden] { display: none; }
+.single-note { margin-bottom: 1.5rem; padding: .8rem 1rem; border: 2px dashed var(--frame); border-radius: 12px; background: var(--soft); font-size: 1rem; }
+.goals { grid-column: 2 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 3.7rem; color: var(--muted); font-size: .8125rem; }
+.goals ul { margin: 0; padding: 0; list-style: none; }
+.goals .home { text-align: right; }
+@media (max-width: 640px) { .goals { gap: 0 3.15rem; font-size: .75rem; } }

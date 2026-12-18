@@ -1,108 +1,217 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T07:45:26.589Z",
+  "generatedAt": "2026-12-18T08:25:14.769Z",
   "news": [
     {
-      "slug": "tiktokun-sonsuz-kaydirmasina-avrupadan-rekor-ceza",
-      "category": "Ekonomi",
-      "title": "TikTok'un sonsuz kaydırmasına Avrupa'dan rekor ceza",
-      "summary": "Avrupa Birliği, bağımlılık yaratan tasarımı nedeniyle TikTok'a 1,91 milyar euro ceza kesti. Şirketten sonsuz kaydırma ve otomatik oynatma gibi özellikleri kaldırması isteniyor.",
+      "slug": "photoshop-ve-lightrooma-yapay-zekayi-kapatma-dugmesi-geldi",
+      "category": "Yeni çıkanlar",
+      "title": "Photoshop ve Lightroom'a yapay zekayı kapatma düğmesi geldi",
+      "summary": "Adobe, kullanıcıların gelen tepkiler üzerine Photoshop ve Lightroom uygulamalarına üretken yapay zekayı tamamen kapatmayı sağlayan bir ayar ekledi.",
       "minutes": 1,
       "intro": [
-        "Hani TikTok'a 2 dakika bakıp çıkacakken videolar bir türlü bitmiyor ya, Avrupa Birliği tam olarak buna ceza kesti. Birlik, uygulamanın bağımlılık yaratan tasarımı nedeniyle TikTok'a 1,91 milyar euro para cezası verdi.",
-        "Bu yaptırım, AB'nin dijital kuralları altında bugüne kadar verilen en yüksek ceza oldu. Kararla birlikte TikTok'tan video paylaşım uygulamasının işleyişini değiştirmesi talep ediliyor.",
-        "Değişiklikler hayata geçerse, sonsuz kaydırma ve videoların kendiliğinden başlaması gibi seni ekranda tutan temel özellikler kalkacak."
+        "Fotoğraf düzenlerken yapay zekanın hangi araçta çalıştığını karıştırıyorsan Adobe'nin yeni hamlesi tam sana göre. Şirket, popüler programları Photoshop ve Lightroom'a yapay zekayı tamamen kapatan yeni bir düğme getirdi.",
+        "Bu yenilik sayesinde artık tek tıkla yapay zeka özelliklerini devre dışı bırakabilirsin. Böylece çalışmalarında bu teknolojinin istemediğin yerlerde kullanılmasının önüne geçebilirsin."
       ],
       "sections": [
         {
-          "heading": "Ekranı kapatamamanın faturası",
+          "heading": "Hangi özellikler kapanıyor?",
           "paragraphs": [
-            "Avrupa Komisyonu, platformun kullanıcıları uzun süre tutan tasarımının ciddi riskler yarattığını söylüyor. TikTok'un 27 AB ülkesinde toplam 189 milyon kullanıcısı bulunuyor. Paylaşılan verilere göre kimi kullanıcılar günde 500'den fazla video izliyor. Hatta çocukların yüzde 15'i uygulamada günde 4 saatten fazla zaman harcıyor.",
-            "Komisyon, bu aşırı kullanımın uyku düzenini bozduğunu ve dikkat süresini kısalttığını söylüyor. Bu yüzden TikTok'tan sonsuz kaydırmayı devreden çıkarması ve gençlerin gece uygulamaya girmesini engellemesi istendi. Ayrıca kullanıcılara gerçek anlamda ara verdiren ekran süresi molaları getirilmesi bekleniyor.",
-            "Şirketin bu adımları içeren bir plan sunması için Mayıs sonuna kadar vakti var. TikTok ise düzenleyicilerin endişelerine anlamlı öneriler sunduğunu savunarak karara itiraz edeceğini duyurdu. Gecikme yaşanırsa şirkete günlük ortalama küresel cirosunun yüzde 5'ine kadar ek ceza kesilebilecek."
+            "Yeni ayar, Ayarlar bölümündeki yapay zeka menüsünde yer alıyor. Buradan ilgili seçeneği kaldırdığında yapay zeka ile görsel doldurma, genişletme veya nesne silme gibi araçlar kapanıyor.",
+            "Ancak konuyu seçme veya maskeleme gibi yapay zeka kullanan ama sıradan araçlar çalışmaya devam ediyor. Bu düğme şu an Photoshop ve Lightroom'un güncel sürümlerinde seni bekliyor."
           ]
         }
       ],
       "closing": [],
       "claims": [
         {
-          "statement": "Avrupa Birliği, bağımlılık yaratan tasarımı nedeniyle TikTok'a 1,91 milyar euro para cezası verdi.",
-          "sources": [
-            2,
-            3,
-            4,
-            5
-          ],
-          "single": false
-        },
-        {
-          "statement": "Ceza, AB'nin Dijital Hizmetler Yasası kapsamında bugüne kadar verdiği en yüksek para cezası oldu.",
-          "sources": [
-            1,
-            2,
-            3
-          ],
-          "single": false
-        },
-        {
-          "statement": "TikTok'un 27 AB ülkesinde 189 milyon kullanıcısı bulunuyor.",
-          "sources": [
-            2,
-            5
-          ],
-          "single": false
-        },
-        {
-          "statement": "Bazı kullanıcılar günde 500'den fazla video izliyor ve çocuk kullanıcıların yüzde 15'i günde 4 saatten fazla platformda vakit geçiriyor.",
-          "sources": [
-            2,
-            3
-          ],
-          "single": false
-        },
-        {
-          "statement": "Aşırı veya saplantılı kullanım dikkat süresini kısaltıyor ve uykusuzluğa yol açıyor.",
-          "sources": [
-            3,
-            5
-          ],
-          "single": false
-        },
-        {
-          "statement": "TikTok'tan sonsuz kaydırmayı kapatması, ekran molaları getirmesi ve çocukların gece erişimini engellemesi istendi.",
-          "sources": [
-            2,
-            3,
-            5
-          ],
-          "single": false
-        },
-        {
-          "statement": "TikTok'un plan sunmak için Mayıs ayı sonuna kadar süresi bulunuyor.",
-          "sources": [
-            1,
-            4,
-            5
-          ],
-          "single": false
-        },
-        {
-          "statement": "TikTok karara katılmadığını ve itiraz edeceğini duyurdu.",
-          "sources": [
-            1,
-            2,
-            3,
-            5
-          ],
-          "single": false
-        },
-        {
-          "statement": "Uyum sağlanmaması durumunda gecikilen her gün için şirketin günlük ortalama küresel cirosunun yüzde 5'ine kadar ceza uygulanabilir.",
+          "statement": "Adobe, Photoshop ve Lightroom uygulamalarına üretken yapay zekayı kapatma seçeneği ekledi",
           "sources": [
             1,
             2
           ],
           "single": false
+        },
+        {
+          "statement": "Yeni özellik kullanıcıların geri bildirimleri ve şikayetleri sonrasında geliştirildi",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kullanıcılar Ayarlar menüsünden ilgili seçeneğin işaretini kaldırarak özellikleri devre dışı bırakabiliyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Subject Select gibi yapay zeka kullanan diğer araçlar çalışmaya devam ediyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Ayar, Photoshop 28.1, Lightroom Classic 16.1 ve Lightroom 10.1 sürümlerinde bulunuyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yapay zekayı kapatma düğmesi ocak ayında Illustrator ve InDesign uygulamalarına gelecek",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Premiere ve After Effects uygulamaları ise bu düğmeyi ilkbaharda alacak",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Webrazzi",
+          "title": "Adobe, Photoshop ve Lightroom’da üretken yapay zekayı kapatma seçeneği sunacak",
+          "url": "https://webrazzi.com/2026/12/17/adobe-photoshop-ve-lightroomda-uretken-yapay-zekayi-kapatma-secenegi-sunacak/",
+          "published": "2026-12-17T09:00:00.000Z"
+        },
+        {
+          "publisher": "MacRumors",
+          "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+          "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+          "published": "2026-12-16T23:24:17.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "tiktoka-sonsuz-kaydirma-cezasi",
+      "category": "Teknoloji",
+      "title": "TikTok'a sonsuz kaydırma cezası",
+      "summary": "Avrupa Birliği, bağımlılık yaratan tasarım özellikleri yüzünden TikTok'a 1,91 milyar euro para cezası kesti. Şirketten sonsuz kaydırma ve otomatik oynatma gibi özellikleri kapatması isteniyor.",
+      "minutes": 1,
+      "intro": [
+        "Avrupa Birliği, kullanıcıları ekrana bağlayan tasarımı yüzünden TikTok'a 1,91 milyar euro para cezası kesti. Yaklaşık 2,04 milyar dolarlık bu tutar, birliğin Dijital Hizmetler Yasası ile verdiği en yüksek ceza oldu.",
+        "Yetkililer, sonsuz kaydırma ve otomatik video oynatma gibi özelliklerin bağımlılık yarattığını söylüyor. Hatta yetkili Henna Virkkunen, uygulamanın çocukların 7 gün 24 saat erişebildiği bir kumar makinesi gibi çalıştığını söyledi."
+      ],
+      "sections": [
+        {
+          "heading": "Hangi özelliklerin kalkması isteniyor?",
+          "paragraphs": [
+            "Komisyon, TikTok'un kullanıcı sağlığı üzerindeki riskleri yeterince azaltmadığını düşünüyor. Kamuya açıklanan verilere göre bazı kullanıcılar platformda günde 500'den fazla video izliyor. Çocuk kullanıcıların yüzde 15'i ise uygulamada günde 4 saatten fazla kalıyor.",
+            "Birlik, TikTok'tan sonsuz kaydırmayı kapatmasını ve etkili ekran süresi molaları getirmesini istedi. Ayrıca çocukların platformu gece saatlerinde kullanmasını önleyecek tedbirler talep edildi. Şirketin bu değişiklikler için Mayıs 2027'ye kadar bir eylem planı sunması gerekiyor. Karara gecikilen her gün için şirketin günlük ortalama küresel cirosunun yüzde 5'ine kadar ek ceza riski bulunuyor."
+          ]
+        },
+        {
+          "heading": "TikTok karara ne yanıt verdi?",
+          "paragraphs": [
+            "TikTok ise karara kesinlikle katılmadığını ve mahkemeye başvuracağını duyurdu. Şirket, soruşturma boyunca endişeleri gidermek için anlamlı teklifler sunduğunu savundu. Bu önerilerin görmezden gelindiğini ve kararın nesnel kanıtlar yerine siyasi gerekçelere dayandığını öne sürdü.",
+            "Karar doğrudan Avrupa'daki 189 milyon kullanıcıyı ilgilendiriyor. ShiftDelete'in aktardığına göre Türkiye Avrupa Birliği üyesi olmadığı için karar Türkiye'de doğrudan geçerli değil."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Avrupa Birliği, bağımlılık yaratan tasarımı nedeniyle TikTok'a 1,91 milyar euro ceza kesti.",
+          "sources": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Ceza yaklaşık 2,04 milyar dolara denk geliyor ve Dijital Hizmetler Yasası tarihindeki en yüksek ceza oldu.",
+          "sources": [
+            1,
+            2,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yetkililer sonsuz kaydırma ve otomatik video oynatma gibi özelliklerin bağımlılık yaptığını belirtiyor.",
+          "sources": [
+            2,
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Henna Virkkunen, uygulamanın çocukların her an erişebildiği bir kumar makinesi gibi çalıştığını söyledi.",
+          "sources": [
+            3,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Bazı kullanıcılar günde 500'den fazla video izliyor ve çocuk kullanıcıların yüzde 15'i günde 4 saatten fazla kalıyor.",
+          "sources": [
+            2,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Avrupa Birliği sonsuz kaydırmanın kapatılmasını, ekran süresi molalarını ve çocukların gece erişiminin engellenmesini istedi.",
+          "sources": [
+            2,
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "TikTok'un eylem planını Mayıs 2027'ye kadar sunması gerekiyor, gecikirse günlük cirosunun yüzde 5'ine kadar ek ceza alabilir.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "TikTok karara katılmadığını, mahkemeye gideceğini, önerilerinin dikkate alınmadığını ve kararın siyasi olduğunu açıkladı.",
+          "sources": [
+            2,
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "TikTok'un Avrupa Birliği genelinde 189 milyon kullanıcısı bulunuyor.",
+          "sources": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "ShiftDelete'in aktardığına göre karar Türkiye'de doğrudan geçerli değil.",
+          "sources": [
+            3
+          ],
+          "single": true
         }
       ],
       "sources": [
@@ -119,290 +228,112 @@
           "published": "2026-12-17T20:10:00.000Z"
         },
         {
+          "publisher": "ShiftDelete",
+          "title": "AB, TikTok'a 1,91 milyar euro ceza kesti",
+          "url": "https://shiftdelete.net/tiktok-cezasi-ab-1-91-milyar-euro-dsa",
+          "published": "2026-12-17T16:47:53.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+          "published": "2026-12-17T14:03:48.000Z"
+        },
+        {
           "publisher": "DW",
           "title": "EU hits TikTok with record fine over addictive design",
           "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730",
           "published": "2026-12-17T13:38:00.000Z"
-        },
-        {
-          "publisher": "Bloomberg HT",
-          "title": "Avrupa Parlamentosu'ndan Tiktok'a rekor 'bağımlılık' cezası",
-          "url": "https://www.bloomberght.com/avrupa-parlamentosu-ndan-tiktok-a-rekor-bagimlilik-cezasi-3798037",
-          "published": "2026-12-17T11:33:09.000Z"
-        },
-        {
-          "publisher": "NPR",
-          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-          "published": "2026-12-17T22:09:22.000Z"
         }
       ]
     },
     {
-      "slug": "yapay-zeka-parmak-hareketinden-telefon-sifresini-buldu",
-      "category": "Teknoloji",
-      "title": "Yapay zeka parmak hareketinden telefon şifresini buldu",
-      "summary": "Yeni bir testte OpenAI'ın GPT-6.3 Astra modeli, ekranı hiç görmeden yalnızca parmak hareketlerini izleyerek telefon şifrelerini tahmin etti. Beş videonun dördünde doğru şifre ilk 10 tahmin arasında çıktı.",
-      "minutes": 1,
-      "intro": [
-        "Hani kalabalık bir yerde telefon şifreni girerken ekranı başkaları görmesin diye elinle kapatırsın ya, artık bu önlem tek başına yetmeyebilir. OpenAI'ın yeni modeli GPT-6.3 Astra, ekranın tamamen kapalı olduğu videolarda bile yalnızca parmak hareketlerini izleyerek dört haneli şifreleri tahmin etmeyi başardı.",
-        "Yapay zeka kıyaslama platformu Design Arena'yı yöneten Intelligence ekibinin yaptığı testte, model beş videonun dördünde doğru kodu ilk 10 denemesi içinde buldu. Üstelik bu görüntüler özel bir cihazla değil, sıradan bir dizüstü bilgisayar kamerasıyla kaydedildi.",
-        "Bu durum, bir kafede otururken ya da çevrim içi bir toplantıdayken bir kameranın sadece parmaklarını görmesinin bile şifre güvenliğini sarsabileceğini gösteriyor."
-      ],
-      "sections": [
-        {
-          "heading": "Test nasıl yapıldı ve diğer modeller ne yaptı?",
-          "paragraphs": [
-            "Araştırmacılar, insanların kalabalık yerlerde ya da görüntülü görüşmelerde fark edilmeden çekilebilecek videolarını taklit etti. Testte rastgele belirlenen dört haneli şifreler kullanıldı. Kişiler telefonu otururken veya ayakta, farklı açılardan tutarak şifreyi tuşladı.",
-            "Aynı test diğer yapay zeka modellerine de uygulandı. Google'ın Gemini 4 Neon modeli beş şifreden sadece birini ilk 10 tahmininde bilebildi. Anthropic'in Claude Opus 5.5 modeli ise güvenlik gerekçesiyle görevi yerine getirmeyi reddetti.",
-            "Yine de hemen telaşlanmaya gerek yok; akıllı telefonlar peş peşe yanlış girilen şifrelerde bekleme süresi uyguluyor. Bu küçük deneyde model tahminleri telefona doğrudan denemedi, en olası kodları kendi içinde tek seferde sıraladı."
-          ]
-        }
-      ],
-      "closing": [],
-      "claims": [
-        {
-          "statement": "GPT-6.3 Astra, telefon ekranı görünmeyen beş videonun dördünde dört haneli doğru şifreyi ilk 10 tahmini içinde buldu.",
-          "sources": [
-            1,
-            2,
-            3
-          ],
-          "single": false
-        },
-        {
-          "statement": "Testi San Francisco merkezli Intelligence adlı girişim yürüttü.",
-          "sources": [
-            1,
-            2,
-            3
-          ],
-          "single": false
-        },
-        {
-          "statement": "Test videoları bir MacBook web kamerasıyla çekildi.",
-          "sources": [
-            1,
-            2,
-            3
-          ],
-          "single": false
-        },
-        {
-          "statement": "Videolar halka açık alanlarda ya da görüntülü görüşmelerde fark edilmeden kaydedilebilecek görüntüleri taklit etmek için çekildi.",
-          "sources": [
-            1,
-            2,
-            3
-          ],
-          "single": false
-        },
-        {
-          "statement": "Testte rastgele üretilmiş dört haneli kodlar kullanıldı.",
-          "sources": [
-            1,
-            2
-          ],
-          "single": false
-        },
-        {
-          "statement": "Gemini 4 Neon modeli beş videodan yalnızca birinde şifreyi ilk 10 tahminde bildi.",
-          "sources": [
-            1,
-            2,
-            3
-          ],
-          "single": false
-        },
-        {
-          "statement": "Claude Opus 5.5 modeli ise testteki görevleri reddetti.",
-          "sources": [
-            1,
-            2,
-            3
-          ],
-          "single": false
-        },
-        {
-          "statement": "Tahminler telefon üzerinde doğrudan denenmedi, model tarafından üretildi; telefonlar peş peşe yanlış denemelerde gecikme ve kilit uyguluyor.",
-          "sources": [
-            1,
-            2
-          ],
-          "single": false
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "The Register",
-          "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
-          "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
-          "published": "2026-12-17T21:06:00.000Z"
-        },
-        {
-          "publisher": "ShiftDelete",
-          "title": "GPT-6.3 Astra telefon şifresini videodan buldu",
-          "url": "https://shiftdelete.net/gpt-6-3-astra-telefon-sifresi-parcalanmis-belge-videolari",
-          "published": "2026-12-17T15:21:08.000Z"
-        },
-        {
-          "publisher": "DonanımHaber",
-          "title": "GPT-6.3 Astra, telefon şifresini yalnızca parmak hareketlerinden tahmin edebiliyor",
-          "url": "https://www.donanimhaber.com/gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor--214299",
-          "published": "2026-12-16T20:05:00.000Z"
-        }
-      ]
-    },
-    {
-      "slug": "istanbul-havalimani-avrupada-yine-zirvede",
-      "category": "Türkiye",
-      "title": "İstanbul Havalimanı Avrupa'da Yine Zirvede",
-      "summary": "İstanbul Havalimanı, günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı oldu. Sabiha Gökçen Havalimanı da ilk 10 arasına girdi.",
-      "minutes": 1,
-      "intro": [
-        "İstanbul Havalimanı, günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı oldu.",
-        "Bu durum, Avrupa genelinde en fazla uçuş trafiğinin yine İstanbul'da gerçekleştiğini gösteriyor. Kıtadaki diğer büyük merkezler bu sayının gerisinde kaldı."
-      ],
-      "sections": [
-        {
-          "heading": "Listede başka kimler var?",
-          "paragraphs": [
-            "Avrupa Hava Seyrüsefer Güvenliği Teşkilatı, kısa adıyla EUROCONTROL, 7-13 Aralık dönemine ilişkin havacılık raporunu yayımladı.",
-            "NTV'nin aktardığı rapora göre İstanbul Havalimanı, günlük uçuş sayısıyla Paris ve Madrid'deki havalimanlarını geride bıraktı. Türkiye'den listeye giren tek merkez de orası olmadı.",
-            "Yine NTV'nin paylaştığı bilgilere göre İstanbul Sabiha Gökçen Havalimanı da günlük ortalama 740 uçuşla Avrupa'nın en yoğun 10 havalimanı arasına girdi.",
-            "Anadolu Ajansı'nın aktardığına göre Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu da İstanbul Havalimanı'nın günlük ortalama 1318 uçuşla zirvede yer aldığını açıkladı."
-          ]
-        }
-      ],
-      "closing": [],
-      "claims": [
-        {
-          "statement": "İstanbul Havalimanı günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı oldu.",
-          "sources": [
-            1,
-            2,
-            3
-          ],
-          "single": false
-        },
-        {
-          "statement": "Avrupa Hava Seyrüsefer Güvenliği Teşkilatı (EUROCONTROL), 7-13 Aralık dönemine ilişkin rapor yayımladı.",
-          "sources": [
-            2
-          ],
-          "single": true
-        },
-        {
-          "statement": "İstanbul Havalimanı, Paris ve Madrid'deki havalimanlarını geride bıraktı.",
-          "sources": [
-            2
-          ],
-          "single": true
-        },
-        {
-          "statement": "İstanbul Sabiha Gökçen Havalimanı günlük ortalama 740 uçuşla Avrupa'nın en yoğun 10 havalimanı arasına girdi.",
-          "sources": [
-            2
-          ],
-          "single": true
-        },
-        {
-          "statement": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul Havalimanı'nın 1318 uçuşla en yoğun havalimanı olduğunu duyurdu.",
-          "sources": [
-            1
-          ],
-          "single": true
-        }
-      ],
-      "sources": [
-        {
-          "publisher": "Anadolu Ajansı",
-          "title": "İstanbul Havalimanı uçuş yoğunluğunda Avrupa'nın zirvesinde yer aldı",
-          "url": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-ucus-yogunlugunda-avrupanin-zirvesinde-yer-aldi/4163396",
-          "published": "2026-12-18T07:25:22.000Z"
-        },
-        {
-          "publisher": "NTV",
-          "title": "İstanbul Havalimanı Avrupa'nın en yoğun havalimanı oldu",
-          "url": "https://www.ntv.com.tr/turkiye/istanbul-havalimani-avrupanin-en-yogun-havalimani-oldu-1755994",
-          "published": "2026-12-17T11:48:38.000Z"
-        },
-        {
-          "publisher": "Anadolu Ajansı",
-          "title": "İstanbul Havalimanı günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı",
-          "url": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-gunluk-ortalama-1318-ucusla-avrupanin-en-yogun-havalimani/4162569",
-          "published": "2026-12-17T10:34:45.000Z"
-        }
-      ]
-    }
-  ],
-  "blog": [],
-  "briefs": [
-    {
-      "category": "Teknoloji",
-      "title": "Google, çocukların gizliliği için 1 milyar dolar ödeyecek",
-      "text": "Google, çocukların gizliliğini ihlal ettiği iddialarını çözüme kavuşturmak için 1 milyar dolar ödemeyi kabul etti. Şirket ayrıca okullara ve ebeveynlere yapay zekasız arama seçeneği sunacak.",
-      "sources": [
-        {
-          "publisher": "9to5Google",
-          "title": "Google will soon let parents and schools block AI in search",
-          "url": "https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/",
-          "published": "2026-12-17T20:25:28.000Z"
-        },
-        {
-          "publisher": "The Register",
-          "title": "Google coughs up $1B payout after switching Gemini on for kids",
-          "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
-          "published": "2026-12-17T13:14:00.000Z"
-        },
-        {
-          "publisher": "Webrazzi",
-          "title": "Google'dan 1 milyar dolarlık uzlaşma sonrası okullara yapay zekasız arama seçeneği",
-          "url": "https://webrazzi.com/2026/12/17/google-dan-1-milyar-dolarlik-uzlasma-sonrasi-okullara-yapay-zekasiz-arama-secenegi/",
-          "published": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "publisher": "NPR",
-          "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-          "published": "2026-12-16T22:01:42.000Z"
-        },
-        {
-          "publisher": "TRT Haber",
-          "title": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
-          "url": "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html",
-          "published": "2026-12-16T21:52:00.000Z"
-        },
-        {
-          "publisher": "BBC",
-          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
-          "published": "2026-12-16T21:15:58.000Z"
-        },
-        {
-          "publisher": "Anadolu Ajansı",
-          "title": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
-          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak/4161954",
-          "published": "2026-12-16T19:53:16.000Z"
-        }
-      ]
-    },
-    {
+      "slug": "epstein-dosyalari-trumpin-vetosuna-ragmen-yasalasti",
       "category": "Dünya",
-      "title": "ABD Kongresi Trump'ın vetosunu deldi",
-      "text": "ABD Kongresi, Jeffrey Epstein belgelerinin açıklanmasını öngören tasarıyı Başkan Trump'ın vetosuna rağmen kabul etti. Böylece düzenleme yasalaşmış oldu.",
+      "title": "Epstein Dosyaları Trump'ın Vetosuna Rağmen Yasalaştı",
+      "summary": "ABD Kongresi, Başkan Donald Trump'ın vetosunu aşarak Jeffrey Epstein belgelerinin açıklanmasını öngören tasarıyı yasalaştırdı. Bu karar, Trump'ın ikinci dönemindeki ilk veto yenilgisi oldu.",
+      "minutes": 1,
+      "intro": [
+        "ABD Kongresi, Başkan Donald Trump'ın vetosunu geçersiz kılarak cinsel suçlardan hüküm giyen ve cezaevinde ölen Jeffrey Epstein hakkındaki gizli belgelerin açıklanmasını sağlayan tasarıyı kabul etti.",
+        "Böylece tasarı, başkanın imzasına gerek kalmadan resmi olarak yasalaştı. Bu gelişme, Trump'ın ikinci başkanlık döneminde Kongre tarafından ilk kez bir vetosunun geçersiz kılınması anlamına geliyor."
+      ],
+      "sections": [
+        {
+          "heading": "Oylama Nasıl Sonuçlandı?",
+          "paragraphs": [
+            "Yasa tasarısı, yasaları yapan iki meclis olan Temsilciler Meclisi ve Senato'da ezici bir çoğunlukla kabul edildi.",
+            "Temsilciler Meclisi'nde vetoya karşı 415 oy kullanılırken, yalnızca 5 üye ret oyu verdi. Senato'da ise 98 senatör vetoyu geçersiz kılmak için evet derken, sadece 1 kişi karşı çıktı."
+          ]
+        },
+        {
+          "heading": "Yeni Yasa Ne Getiriyor?",
+          "paragraphs": [
+            "Yeni çıkarılan yasa, Epstein mağdurlarının, eyalet başsavcılarının ve Kongre üyelerinin Adalet Bakanlığı'na dava açmasına olanak tanıyor.",
+            "Bu hak, Adalet Bakanlığı'nın yasalara aykırı şekilde belge saklaması veya belgelerin bazı kısımlarını aşırı karartması durumunda kullanılabiliyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "ABD Kongresi, Trump'ın vetosuna rağmen Epstein dosyalarının açıklanmasını öngören tasarıyı kabul ederek yasalaştırdı.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Temsilciler Meclisi'ndeki oylamada 415'e karşı 5 oy kullanıldı.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Senato'daki oylamada 98'e karşı 1 oy kullanıldı.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Bu düzenleme, Trump'ın ikinci başkanlık döneminde vetosunun geçersiz kılındığı ilk tasarı oldu.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yasa, mağdurlara ve yetkililere Adalet Bakanlığı'na dava açma imkanı tanıyor.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": false
+        }
+      ],
       "sources": [
         {
+          "publisher": "Cumhuriyet",
+          "title": "ABD Kongresi, Trump'ın vetosuna rağmen Epstein dosyalarının açıklanmasını yasalaştırdı",
+          "url": "https://www.cumhuriyet.com.tr/dunya/abd-kongresi-trump-in-vetosuna-ragmen-epstein-dosyalarinin-aciklanmasini-yasalastirdi-2565973",
+          "published": "2026-12-18T07:42:00.000Z"
+        },
+        {
           "publisher": "BBC",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-          "published": "2026-12-18T05:44:39.000Z"
+          "title": "Epstein belgelerinin yayımlanmasının yasalaşmasının ardından Trump: 'Saklayacak bir şeyim yok'",
+          "url": "https://www.bbc.com/turkce/articles/cm3wgg13x1vwo",
+          "published": "2026-12-18T07:20:22.000Z"
         },
         {
           "publisher": "France 24",
-          "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
-          "url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
-          "published": "2026-12-17T18:49:19.000Z"
+          "title": "US Congress override veto of Epstein bill",
+          "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+          "published": "2026-12-17T21:59:01.000Z"
         },
         {
           "publisher": "Habertürk",
@@ -415,31 +346,47 @@
           "title": "Epstein yasa tasarısı Trump'ın vetosuna rağmen yasalaştı",
           "url": "https://www.bloomberght.com/epstein-yasa-tasarisi-trump-in-vetosuna-ragmen-yasalasti-3798153",
           "published": "2026-12-17T19:27:35.000Z"
+        }
+      ]
+    }
+  ],
+  "blog": [],
+  "briefs": [
+    {
+      "category": "Türkiye",
+      "title": "Milli Savunma Bakanlığı'ndan F-35 açıklaması",
+      "text": "Milli Savunma Bakanlığı, F-35 savaş uçaklarının teslimat takviminin ABD ile yürütülen tedarik görüşmelerine göre netleşeceğini duyurdu.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "MSB’den F-35 ve F-16 Viper tedarik takvimine dair açıklama",
+          "url": "https://www.donanimhaber.com/msb-den-f-35-ve-f-16-viper-tedarik-takvimine-dair-aciklama--214330",
+          "published": "2026-12-17T20:50:00.000Z"
         },
         {
-          "publisher": "CNBC",
-          "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-          "published": "2026-12-17T19:15:04.000Z"
+          "publisher": "NTV",
+          "title": "MSB'den F-35 açıklaması. \"ABD ile temaslar sürüyor\"",
+          "url": "https://www.ntv.com.tr/turkiye/msbden-f-35-aciklamasi-abd-ile-temaslar-suruyor-1755965",
+          "published": "2026-12-17T09:35:00.000Z"
         },
         {
-          "publisher": "DW",
-          "title": "US Congress overrides Trump's veto of Epstein files bill",
-          "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955",
-          "published": "2026-12-17T19:15:00.000Z"
+          "publisher": "TRT Haber",
+          "title": "MSB: F35'lerin teslimat takvimi süreç ve tedarik görüşmeleri neticesinde şekillenecek",
+          "url": "https://www.trthaber.com/haber/gundem/msb-f-35lerin-teslimat-takvimi-surec-ve-tedarik-gorusmeleri-neticesinde-sekillenecek-966917.html",
+          "published": "2026-12-17T09:00:00.000Z"
         }
       ]
     },
     {
-      "category": "Türkiye",
-      "title": "Kredi kartı ve ihtiyaç kredilerine yapılandırma geldi",
-      "text": "BDDK, dönemsel borçlarını ödeyemeyenler için bireysel kredi kartı ve ihtiyaç kredisi borçlarına 48 aya kadar yeniden yapılandırma imkânı tanıdı.",
+      "category": "Ekonomi",
+      "title": "Kredi kartı ve ihtiyaç kredilerine 48 ay yapılandırma",
+      "text": "BDDK, dönemi borcu ödenmemiş bireysel kredi kartları ile gecikmiş ihtiyaç kredilerine 48 aya kadar yeniden yapılandırma imkânı tanıdı.",
       "sources": [
         {
           "publisher": "Sözcü",
-          "title": "BDDK kredi kartı yapılandırma başvurusu nasıl yapılır? 48 ay taksit şartları nelerdir?",
-          "url": "https://www.sozcu.com.tr/bddk-kredi-karti-yapilandirma-basvurusu-nasil-yapilir-48-ay-taksit-sartlari-nelerdir-p390615",
-          "published": "2026-12-18T05:41:57.000Z"
+          "title": "BDDK kredi kartı ve ihtiyaç kredisi yapılandırma kararı: Kimler yararlanabilir?",
+          "url": "https://www.sozcu.com.tr/bddk-kredi-karti-ve-ihtiyac-kredisi-yapilandirma-karari-kimler-yararlanabilir-p390619",
+          "published": "2026-12-18T05:52:03.000Z"
         },
         {
           "publisher": "Habertürk",
@@ -468,28 +415,34 @@
       ]
     },
     {
-      "category": "Ekonomi",
-      "title": "Türkiye en çok turist çeken 4. ülke oldu",
-      "text": "Dünya Turizm Örgütü verilerine göre Türkiye, 2025 yılında 62 milyon uluslararası turist ağırlayarak dünyada dördüncü sıraya yükseldi.",
+      "category": "Türkiye",
+      "title": "İstanbul Havalimanı Avrupa'nın zirvesinde yer aldı",
+      "text": "Ulaştırma ve Altyapı Bakanı Uraloğlu, İstanbul Havalimanı'nın günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı olduğunu açıkladı.",
       "sources": [
         {
-          "publisher": "Bloomberg HT",
-          "title": "Türkiye turizmde sıra atladı",
-          "url": "https://www.bloomberght.com/turkiye-turizmde-sira-atladi-3798107",
-          "published": "2026-12-17T14:03:17.000Z"
+          "publisher": "Sözcü",
+          "title": "İstanbul Havalimanı günlük 1318 uçuşla Avrupa'nın zirvesinde",
+          "url": "https://www.sozcu.com.tr/istanbul-havalimani-gunluk-1318-ucusla-avrupanin-zirvesinde-p390694",
+          "published": "2026-12-18T07:58:21.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "İstanbul Havalimanı uçuş yoğunluğunda Avrupa'nın zirvesinde yer aldı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-ucus-yogunlugunda-avrupanin-zirvesinde-yer-aldi/4163396",
+          "published": "2026-12-18T07:25:22.000Z"
         },
         {
           "publisher": "NTV",
-          "title": "İtalya, Japonya ve Yunanistan'ı geride bıraktı. Türkiye turizm liginde dünya dördüncüsü oldu",
-          "url": "https://www.ntv.com.tr/yasam/galeri-italya-japonya-ve-yunanistani-geride-birakti-turkiye-turizm-liginde-dunya-dorduncusu-oldu-1755997",
-          "published": "2026-12-17T12:21:42.000Z"
+          "title": "İstanbul Havalimanı Avrupa'nın en yoğun havalimanı oldu",
+          "url": "https://www.ntv.com.tr/turkiye/istanbul-havalimani-avrupanin-en-yogun-havalimani-oldu-1755994",
+          "published": "2026-12-17T11:48:38.000Z"
         }
       ]
     },
     {
       "category": "Ekonomi",
       "title": "Mevduat sigortası üst limiti yükseltildi",
-      "text": "Tasarruf Mevduatı Sigortası Fonu, sigortaya tabi mevduat ve katılım fonu tutarını 1 milyon 600 bin liraya çıkardı.",
+      "text": "Tasarruf Mevduatı Sigortası Fonu, sigortaya tabi mevduat ve katılım fonu tutarını 2027 başından itibaren 1,6 milyon liraya çıkardı.",
       "sources": [
         {
           "publisher": "Anadolu Ajansı",
@@ -519,20 +472,14 @@
     },
     {
       "category": "Dünya",
-      "title": "Japonya Merkez Bankası faiz artırdı",
-      "text": "Japonya Merkez Bankası, enflasyonu kontrol altında tutmak amacıyla politika faizini 25 baz puan artırarak son 31 yılın en yüksek seviyesi olan yüzde 1,5'e çıkardı.",
+      "title": "Japonya Merkez Bankası faizi 31 yılın zirvesine çıkardı",
+      "text": "Japonya Merkez Bankası, enflasyonu kontrol altında tutmak için politika faizini 25 baz puan artırarak yüzde 1,5'e yükseltti.",
       "sources": [
         {
           "publisher": "Habertürk",
           "title": "Japonya'da 31 yıl sonra ilk",
           "url": "https://www.haberturk.com/ekonomi/japonya-merkez-bankasi-faizleri-31-yilin-en-yuksek-seviyesine-cikardi-3935905",
           "published": "2026-12-18T06:06:13.000Z"
-        },
-        {
-          "publisher": "Anadolu Ajansı",
-          "title": "Japonya merkez bankası politika faizini 31 yılın en yüksek seviyesine çıkardı",
-          "url": "https://www.aa.com.tr/tr/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4163308",
-          "published": "2026-12-18T04:14:32.000Z"
         },
         {
           "publisher": "CNBC",
@@ -549,53 +496,210 @@
       ]
     },
     {
-      "category": "Türkiye",
-      "title": "Taksilerde mali cihaz dönemi başlıyor",
-      "text": "Taksilerde zorunlu olacak mali cihaz uygulamasıyla yolculuk ücretleri cihaza otomatik aktarılacak ve ödemeler belgelendirilecek.",
+      "category": "Dünya",
+      "title": "Avrupa Merkez Bankası faiz artırdı",
+      "text": "Avrupa Merkez Bankası, kalıcı hale gelen enerji şoku ve enflasyon baskıları nedeniyle üç temel politika faizini 25'er baz puan artırdı.",
       "sources": [
         {
-          "publisher": "Habertürk",
-          "title": "Taksicilere yeni vergi usulü",
-          "url": "https://www.haberturk.com/ekonomi/taksicilerin-hasilat-esasli-vergilemeden-yararlanmasina-iliskin-teblig-resmi-gazete-de-3935904",
-          "published": "2026-12-18T06:41:58.000Z"
+          "publisher": "CNBC",
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "published": "2026-12-17T15:09:51.000Z"
         },
         {
-          "publisher": "TRT Haber",
-          "title": "Taksilerde yeni dönem: Mali cihaz ve yeni vergi sistemi",
-          "url": "https://www.trthaber.com/haber/turkiye/taksilerde-yeni-donem-mali-cihaz-ve-yeni-vergi-sistemi-966930.html",
-          "published": "2026-12-17T09:27:00.000Z"
+          "publisher": "DW",
+          "title": "ECB raises interest rates again amid Iran war energy inflation",
+          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
+          "published": "2026-12-17T14:54:00.000Z"
         },
         {
           "publisher": "Anadolu Ajansı",
-          "title": "Taksicilerin hasılat esaslı vergilemeden yararlanmasına ilişkin tebliğ Resmi Gazete'de",
-          "url": "https://www.aa.com.tr/tr/ekonomi/taksicilerin-hasilat-esasli-vergilemeden-yararlanmasina-iliskin-teblig-resmi-gazetede/4163326",
-          "published": "2026-12-18T05:47:14.000Z"
+          "title": "ECB, enflasyon baskılarına karşı üç temel politika faizini 25'er baz puan artırdı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/ecb-enflasyon-baskilarina-karsi-uc-temel-politika-faizini-25er-baz-puan-artirdi/4162807",
+          "published": "2026-12-17T13:21:41.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Avrupa Merkez Bankası'ndan yılın son toplantısında faiz artışı kararı",
+          "url": "https://www.bloomberght.com/avrupa-merkez-bankasi-ndan-yilin-son-toplantisinda-faiz-artisi-karari-3798059",
+          "published": "2026-12-17T13:06:31.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "İngiltere Merkez Bankası faizi sabit bıraktı",
+      "text": "İngiltere Merkez Bankası yılın son toplantısında politika faizini yüzde 4'te sabit bırakırken, Şubat ayında artış sinyali verdi.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+          "published": "2026-12-17T15:34:08.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Çin ile ABD arasında yapay zeka çiplerinde kedi fare oyunu",
+          "url": "https://www.donanimhaber.com/cin-ile-abd-arasinda-yapay-zeka-ciplerinde-kedi-fare-oyunu--214314",
+          "published": "2026-12-17T12:07:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Faizi değiştirmeyen İngiltere'den Şubat sinyali",
+          "url": "https://www.bloomberght.com/faizi-degistirmeyen-ingiltere-den-subat-sinyali-3798044",
+          "published": "2026-12-17T11:56:42.000Z"
         }
       ]
     },
     {
       "category": "Ekonomi",
-      "title": "Sahte indirimlere 47 milyon liradan fazla ceza",
-      "text": "Ticaret Bakanlığı Reklam Kurulu, 2026 yılında indirimli satış reklamlarında mevzuata aykırılık tespit edilen dosyalara 47 milyon lirayı aşan ceza kesti.",
+      "title": "Trafikteki elektrikli otomobil sayısı 515 bini geçti",
+      "text": "Türkiye'de trafiğe kayıtlı elektrikli otomobil sayısı, kasım itibarıyla yıllık bazda yüzde 47,7 artarak 515 bin 359'a ulaştı.",
       "sources": [
         {
-          "publisher": "DonanımHaber",
-          "title": "Aldatıcı indirim reklamlarına 47 milyon TL'yi aşan ceza kesildi",
-          "url": "https://www.donanimhaber.com/aldatici-indirim-reklamlarina-47-milyon-tl-yi-asan-ceza-kesildi--214329",
-          "published": "2026-12-17T20:30:00.000Z"
+          "publisher": "TRT Haber",
+          "title": "Trafiğe kayıtlı elektrikli otomobil sayısı 515 bini aştı",
+          "url": "https://www.trthaber.com/haber/ekonomi/trafige-kayitli-elektrikli-otomobil-sayisi-515-bini-asti-966928.html",
+          "published": "2026-12-17T09:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Google'dan yapay zekasız arama seçeneği",
+      "text": "Google, 1 milyar dolarlık FTC uzlaşması kapsamında çocukların ve okulların arama motorundaki yapay zeka özelliklerini kapatmasına izin verecek.",
+      "sources": [
+        {
+          "publisher": "9to5Google",
+          "title": "Google will soon let parents and schools block AI in search",
+          "url": "https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/",
+          "published": "2026-12-17T20:25:28.000Z"
         },
         {
+          "publisher": "The Register",
+          "title": "Google coughs up $1B payout after switching Gemini on for kids",
+          "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+          "published": "2026-12-17T13:14:00.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "Google'dan 1 milyar dolarlık uzlaşma sonrası okullara yapay zekasız arama seçeneği",
+          "url": "https://webrazzi.com/2026/12/17/google-dan-1-milyar-dolarlik-uzlasma-sonrasi-okullara-yapay-zekasiz-arama-secenegi/",
+          "published": "2026-12-17T10:00:00.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+          "published": "2026-12-16T22:01:42.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+          "published": "2026-12-16T21:15:58.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Ankara-Kırıkkale otoyolunda çalışmalar sürüyor",
+      "text": "Kırıkkale'de ulaşımı rahatlatacak olan Ankara-Kırıkkale-Delice Otoyolu Projesi'nde fiziki ilerleme yüzde 67 oranına ulaştı.",
+      "sources": [
+        {
           "publisher": "TRT Haber",
-          "title": "Aldatıcı indirim reklamlarına 47 milyon lirayı aşan ceza",
-          "url": "https://www.trthaber.com/haber/ekonomi/aldatici-indirim-reklamlarina-47-milyon-lirayi-asan-ceza-966879.html",
-          "published": "2026-12-17T05:41:00.000Z"
+          "title": "AnkaraKırıkkaleDelice Otoyolu Projesi'nde gerçekleşme oranı yüzde 67'ye ulaştı",
+          "url": "https://www.trthaber.com/haber/ekonomi/ankara-kirikkale-delice-otoyolu-projesinde-gerceklesme-orani-yuzde-67ye-ulasti-966937.html",
+          "published": "2026-12-17T10:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Konut fiyatlarında artış hızı yavaşladı",
+      "text": "Türkiye genelinde konut fiyatlarındaki nominal artış kasım ayında yıllık yüzde 19,5 oldu ve son 6,5 yılın en düşük seviyesine geriledi.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Konut fiyatlarındaki artış 6,5 senenin en düşük seviyesinde",
+          "url": "https://www.trthaber.com/haber/ekonomi/konut-fiyatlarindaki-artis-65-senenin-en-dusuk-seviyesinde-966916.html",
+          "published": "2026-12-17T08:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "ABD Kongresi'nden Çinli otomobillere yasak tasarısı",
+      "text": "ABD Kongresi, Çin, Rusya, İran ve Kuzey Kore ile bağlantılı otomobillerin satışını en az 15 yıl yasaklayacak tasarıyı kabul etti.",
+      "sources": [
+        {
+          "publisher": "CNBC",
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+          "published": "2026-12-17T19:58:18.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "ABD'de Çin bağlantılı otomobil yasağı Kongre'den geçti",
+          "url": "https://www.bloomberght.com/abd-de-cin-baglantili-otomobil-yasagi-kongre-den-gecti-3798150",
+          "published": "2026-12-17T18:19:29.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
+          "published": "2026-12-17T16:30:26.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Gözler şimdi Trump’ta: ABD Senatosu’ndan Çinli otomobillere 2042’ye kadar yasak",
+          "url": "https://www.donanimhaber.com/abd-senatosu-ndan-cinli-otomobillere-2042-ye-kadar-yasak--214311",
+          "published": "2026-12-17T10:23:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Türkiye turizmde dünya dördüncüsü oldu",
+      "text": "Birleşmiş Milletler Dünya Turizm Örgütü verilerine göre Türkiye, 2025'te 62 milyon turist ağırlayarak en çok turist çeken 4. ülke oldu.",
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Türkiye turizmde sıra atladı",
+          "url": "https://www.bloomberght.com/turkiye-turizmde-sira-atladi-3798107",
+          "published": "2026-12-17T14:03:17.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "İtalya, Japonya ve Yunanistan'ı geride bıraktı. Türkiye turizm liginde dünya dördüncüsü oldu",
+          "url": "https://www.ntv.com.tr/yasam/galeri-italya-japonya-ve-yunanistani-geride-birakti-turkiye-turizm-liginde-dunya-dorduncusu-oldu-1755997",
+          "published": "2026-12-17T12:21:42.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Avrupa ile Türkiye arasındaki fiyat farkı açıklandı",
+      "text": "Eurostat verilerine göre Türkiye, 53 fiyat düzeyi endeksiyle AB ortalamasının altında kaldı; Avrupa'da 100 avroluk sepet Türkiye'de 53 avroya doluyor.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Türkiye’de mi, Avrupa’da mı ucuz?",
+          "url": "https://www.haberturk.com/gundem/turkiyede-mi-avrupada-mi-ucuz-3935945",
+          "published": "2026-12-18T07:53:21.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "AB'de 100 avroluk sepet Türkiye'de 53 avroya doluyor",
+          "url": "https://www.aa.com.tr/tr/ekonomi/abde-100-avroluk-sepet-turkiyede-53-avroya-doluyor/4162599",
+          "published": "2026-12-17T10:50:34.000Z"
         }
       ]
     },
     {
       "category": "Türkiye",
       "title": "TPAO'ya Batman'da petrol arama ruhsatı",
-      "text": "Maden ve Petrol İşleri Genel Müdürlüğü, Türkiye Petrolleri Anonim Ortaklığı'na Batman'daki saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
+      "text": "Enerji ve Tabii Kaynaklar Bakanlığı, TPAO'ya Batman'daki 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
       "sources": [
         {
           "publisher": "TRT Haber",
@@ -618,9 +722,22 @@
       ]
     },
     {
+      "category": "Türkiye",
+      "title": "Denizli'de 2 bin yıllık koku şişesi bulundu",
+      "text": "Denizli'deki Kolossai Antik Kenti'nde yürütülen kazı çalışmalarında tarihin izlerini taşıyan yaklaşık 2 bin yıllık koku şişesi gün yüzüne çıkarıldı.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "Denizli'de bulundu. 2 bin yıllık koku şişesinin gizemi çözüldü",
+          "url": "https://www.ntv.com.tr/yasam/denizlide-bulundu-2-bin-yillik-koku-sisesinin-gizemi-cozuldu-1755989",
+          "published": "2026-12-17T11:50:23.000Z"
+        }
+      ]
+    },
+    {
       "category": "Dünya",
       "title": "Filipinler'de başkan yardımcısı görevden alındı",
-      "text": "Filipinli senatörler, yolsuzluk iddialarıyla yargılanan Devlet Başkanı Yardımcısı Sara Duterte'yi suçlu bularak görevden uzaklaştırdı ve kamu görevinden men etti.",
+      "text": "Filipinli senatörler, varlıkları açıklanamayan Sara Duterte'yi suçlu bularak görevinden uzaklaştırdı ve kamu görevinden men etti.",
       "sources": [
         {
           "publisher": "BBC",
@@ -638,51 +755,21 @@
     },
     {
       "category": "Dünya",
-      "title": "ABD Kongresi Çinli otomobilleri yasaklayan tasarıyı onayladı",
-      "text": "ABD Kongresi, Çin, Rusya, İran ve Kuzey Kore ile bağlantılı otomobillerin ülkedeki satışını en az 15 yıl yasaklayan tasarıyı kabul etti.",
+      "title": "Küba 700'den fazla mahkûmu serbest bırakıyor",
+      "text": "Küba yönetimi, artan ABD baskısı ve askeri tehditler karşısında aralarında siyasi tutukluların da bulunduğu 700'den fazla mahkûmu affetti.",
       "sources": [
         {
-          "publisher": "CNBC",
-          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-          "published": "2026-12-17T19:58:18.000Z"
-        },
-        {
-          "publisher": "Habertürk",
-          "title": "ABD'den Çin bağlantılı araçlara yasak",
-          "url": "https://www.haberturk.com/dunya/abd-kongresi-dort-ulkeyle-baglantili-araclari-yasaklayan-tasariyi-onayladi-3935846",
-          "published": "2026-12-17T19:07:56.000Z"
-        },
-        {
-          "publisher": "Bloomberg HT",
-          "title": "ABD'de Çin bağlantılı otomobil yasağı Kongre'den geçti",
-          "url": "https://www.bloomberght.com/abd-de-cin-baglantili-otomobil-yasagi-kongre-den-gecti-3798150",
-          "published": "2026-12-17T18:19:29.000Z"
-        },
-        {
-          "publisher": "BBC",
-          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
-          "published": "2026-12-17T16:30:26.000Z"
-        },
-        {
-          "publisher": "ShiftDelete",
-          "title": "ABD Çinli otomobil yasağı Senato'dan geçti",
-          "url": "https://shiftdelete.net/abd-cinli-otomobil-yasagi-senatodan-gecti",
-          "published": "2026-12-17T13:53:29.000Z"
-        },
-        {
-          "publisher": "DonanımHaber",
-          "title": "Gözler şimdi Trump’ta: ABD Senatosu’ndan Çinli otomobillere 2042’ye kadar yasak",
-          "url": "https://www.donanimhaber.com/abd-senatosu-ndan-cinli-otomobillere-2042-ye-kadar-yasak--214311",
-          "published": "2026-12-17T10:23:00.000Z"
+          "publisher": "NPR",
+          "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+          "published": "2026-12-16T23:35:16.000Z"
         }
       ]
     },
     {
       "category": "Dünya",
-      "title": "Banksy'nin yeni eseri Galler'de görüldü",
-      "text": "İngiliz sokak sanatçısı Banksy'nin Galler'in Newport şehrinde bir dükkan duvarına yaptığı yeni eseri ortaya çıktı.",
+      "title": "Banksy'nin yeni eseri Galler'de ortaya çıktı",
+      "text": "İngiliz sokak sanatçısı Banksy'nin Galler'in Newport kentinde elektrik tellerine dolanmış gülen yüzlü sıcak hava balonunu resmeden yeni eseri görücüye çıktı.",
       "sources": [
         {
           "publisher": "France 24",
@@ -694,8 +781,8 @@
     },
     {
       "category": "Dünya",
-      "title": "Milyonlarca kral kelebeği Meksika'ya ulaştı",
-      "text": "Kanada ve ABD'den yola çıkan milyonlarca kral kelebeği, kış mevsimini geçirmek üzere iki aylık yolculuğun ardından Meksika'ya vardı.",
+      "title": "Kral kelebekleri Meksika'ya ulaştı",
+      "text": "Kanada ve ABD'den yola çıkan milyonlarca kral kelebeği, iki aylık göç yolculuğunu tamamlayarak kışı geçirmek üzere Meksika'ya vardı.",
       "sources": [
         {
           "publisher": "BBC",
@@ -706,15 +793,59 @@
       ]
     },
     {
-      "category": "Bilim",
-      "title": "Evrenin en saf galaksilerinden biri keşfedildi",
-      "text": "Gökbilimciler, yıldızları ağırlıklı olarak hafif elementlerden oluşan ve evrenin erken dönemlerine ışık tutan sıra dışı bir galaksi keşfetti.",
+      "category": "Teknoloji",
+      "title": "YouTube Premium'a yeni özellikler eklendi",
+      "text": "YouTube Premium aboneleri artık ana ekran simgesini değiştirebiliyor, televizyonda video sırası oluşturabiliyor ve özel akış sınırını artırabiliyor.",
       "sources": [
         {
-          "publisher": "Wired",
-          "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
-          "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
-          "published": "2026-12-17T11:30:00.000Z"
+          "publisher": "ShiftDelete",
+          "title": "YouTube Premium'a 6 yeni özellik geldi",
+          "url": "https://shiftdelete.net/youtube-premium-yeni-ozellikler-uygulama-simgesi-ask-music",
+          "published": "2026-12-17T18:20:30.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "YouTube Premium'a yepyeni özellikler geldi",
+          "url": "https://www.donanimhaber.com/youtube-premium-a-yepyeni-ozellikler-geldi--214315",
+          "published": "2026-12-17T12:28:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "YouTube Music'e çoklu liste desteği geldi",
+      "text": "YouTube Music kullanıcıları artık beğendikleri bir şarkıyı tek işlemle birden fazla çalma listesine aynı anda ekleyebiliyor.",
+      "sources": [
+        {
+          "publisher": "Android Authority",
+          "title": "YouTube Music finally lets you save a song to multiple playlists at once",
+          "url": "https://www.androidauthority.com/youtube-music-save-to-multiple-playlists-3747596/",
+          "published": "2026-12-17T10:07:33.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Google Arama'da 3 sayfa sınırı getirildi",
+      "text": "Google, masaüstü kullanıcılarının oturum açmadan görüntüleyebileceği arama sonuçlarını ilk üç sayfayla sınırlandırdı; 4. sayfa için giriş şartı geldi.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Google Arama'da yeni dönem: Üç sayfadan sonra hesapla giriş yapmak gerekecek",
+          "url": "https://www.donanimhaber.com/google-arama-sonuclarini-goruntulemek-icin-hesap-sarti-getirdi--214331",
+          "published": "2026-12-17T16:00:00.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "Google Search now forces you to log in after 3 pages of results (Update: Google confirms)",
+          "url": "https://www.androidauthority.com/google-search-require-login-3747502/",
+          "published": "2026-12-17T07:47:16.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Google Arama, 4. sayfa için oturum istiyor",
+          "url": "https://shiftdelete.net/google-arama-oturum-acma-4-sayfa",
+          "published": "2026-12-17T09:18:07.000Z"
         }
       ]
     }

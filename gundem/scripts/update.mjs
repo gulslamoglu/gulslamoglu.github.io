@@ -13,7 +13,7 @@ const MAX_BRIEFS = 40;
 const BLOG_DAYS = [];
 const MAX_SOURCES = 5;
 const MAX_BACKGROUND = 2;
-const MAX_ATTEMPTS = 2;
+const MAX_ATTEMPTS = 3;
 const WORDS_PER_MINUTE = 180;
 
 export const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Istanbul" });
@@ -30,10 +30,33 @@ function pickItems(ids, byId) {
   return picked.slice(0, MAX_SOURCES);
 }
 
+// Seçicinin kaçırdığı, aynı olayı başka yayıncıdan veren haberleri başlık benzerliğiyle ekler.
+const words = (text) => new Set(text.toLocaleLowerCase("tr").replace(/[^\p{L}\p{N}\s]/gu, " ").split(/\s+/).filter((word) => word.length >= 4));
+export function addSimilar(event, items, max = 4) {
+  const chosen = event.item_ids.map((id) => items.find((item) => item.id === id)).filter(Boolean);
+  if (!chosen.length) return event;
+  const target = words(chosen.map((item) => item.title).join(" "));
+  const publishers = new Set(chosen.map((item) => item.publisher));
+  const extra = items
+    .filter((item) => !publishers.has(item.publisher))
+    .map((item) => {
+      const own = words(item.title);
+      const shared = [...own].filter((word) => target.has(word)).length;
+      return { item, shared, score: shared / Math.max(1, Math.min(own.size, target.size)) };
+    })
+    .filter(({ shared, score }) => shared >= 3 && score >= 0.4)
+    .sort((a, b) => b.score - a.score)
+    .filter(({ item }) => !publishers.has(item.publisher) && publishers.add(item.publisher))
+    .slice(0, max)
+    .map(({ item }) => item.id);
+  return { ...event, item_ids: [...event.item_ids, ...extra] };
+}
+
 async function newsSources(event, byId) {
   const main = await Promise.all(pickItems(event.item_ids, byId).map(withText));
-  // Olayın kendisi iki bağımsız kaynak ister; geri plan haberleri bu sayıya girmez.
-  if (countOrigins(assignOrigins(main)) < 2) return null;
+  if (!main.length) return null;
+  // Tek bağımsız kaynakta kalan olay da yazılır; her bilgisi kaynağın adıyla verilir ve "Tek kaynak" diye işaretlenir.
+  event.single = countOrigins(assignOrigins(main)) < 2;
   const background = event.background_ids.filter((id) => !event.item_ids.includes(id))
     .flatMap((id) => byId.get(id) ?? []).slice(0, MAX_BACKGROUND);
   return assignOrigins([...main, ...await Promise.all(background.map(withText))]);
@@ -48,7 +71,7 @@ async function createPost(kind, plan, sources, ai) {
   let feedback;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt += 1) {
     const draft = await ai.write(kind, plan, sources, feedback);
-    const { problems, claims } = verifyPost(draft, sources);
+    const { problems, claims } = verifyPost(draft, sources, { singleSource: Boolean(plan.single) });
     // Kod denetiminden geçmeyen taslak için model denetimine para harcama.
     if (!problems.length) problems.push(...await ai.check(draft, sources));
     if (!problems.length) return { ...draft, claims };
@@ -66,7 +89,8 @@ async function createPosts(kind, plans, max, findSources, ai) {
     console.log(`\n[${kind} / ${plan.category}] ${plan.subject}`);
     try {
       const sources = await findSources(plan);
-      if (!sources) { console.log("  Atlandı: iki bağımsız kaynak yok."); continue; }
+      if (!sources) { console.log("  Atlandı: kaynak metni alınamadı."); continue; }
+      if (plan.single) console.log("  Tek kaynak: her bilgi kaynağın adıyla yazılacak.");
       const post = await createPost(kind, plan, sources, ai);
       if (!post) { console.log("  Atlandı: doğrulamadan geçmedi."); continue; }
       const { title, summary, intro, sections, closing, claims } = post;
@@ -76,6 +100,7 @@ async function createPosts(kind, plans, max, findSources, ai) {
         category: plan.category, title, summary,
         minutes: Math.max(1, Math.round(bodyOf(post).split(/\s+/).length / WORDS_PER_MINUTE)),
         intro, sections, closing, claims,
+        ...(plan.single ? { single: true } : {}),
         sources: sources.map((source) => ({
           publisher: source.publisher, title: source.title, url: source.url,
           published: source.published, accessed: source.accessed,
@@ -114,7 +139,7 @@ export async function buildEdition({ items, ai, date, maxBlog = blogCount(date) 
   const titles = (days, kind) => days.flatMap((day) => day[kind].map((post) => post.title));
   const byId = new Map(items.map((item) => [item.id, item]));
 
-  const events = await ai.select(items, titles(past.slice(0, 5), "news"));
+  const events = (await ai.select(items, titles(past.slice(0, 5), "news"))).map((event) => addSimilar(event, items));
   const news = await createPosts("haber", events.map((event) => ({ ...event, subject: event.event })),
     MAX_NEWS, (event) => newsSources(event, byId), ai);
   if (!news.length) throw new Error("Bugün doğrulanmış haber üretilemedi; site son sayıda kaldı.");

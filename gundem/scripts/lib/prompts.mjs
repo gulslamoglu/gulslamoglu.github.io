@@ -165,7 +165,9 @@ const CHECK_PROMPT = `Bir yayının doğruluk ve anlaşılırlık denetçisisin.
 - iddia, plan veya onay bekleyen kararın kesinleşmiş gibi sunulması
 - tek kaynakta geçtiği hâlde kaynak adı verilmeden yazılmış bilgi
 - kaynaklara dayanmayan çıkarım veya tahmin, uydurulmuş kişisel deneyim
-- konuyu hiç bilmeyen birinin anlayamayacağı, açıklanmadan bırakılmış terim, kısaltma veya kurum adı; resmî haber diliyle yazılmış cümle; taraflı ifade
+- konuyu hiç bilmeyen birinin anlayamayacağı, açıklanmadan bırakılmış terim, kısaltma veya kurum adı; taraflı ifade
+
+Yazı bilerek samimi bir dille ve okura "sen" diye seslenerek yazıldı. Bunu, "hani … ya" gibi konuşma dili girişlerini ve anlamı değiştirmeyen kelime seçimlerini ("oldu" yerine "sürdürdü" gibi) sorun sayma.
 
 Bunların dışında üslup önerisi yapma. Kaynaklardan makul biçimde çıkan ifadeleri, bir kelimenin genel sözlük anlamını ve basit benzetmeleri sorun sayma. Sorun yoksa boş liste döndür.
 
@@ -175,6 +177,7 @@ const renderSources = (sources) => sources.map((source, index) =>
   `<kaynak no="${index + 1}" yayinci="${source.publisher}" koken="${source.origin}"${source.published ? ` tarih="${source.published}"` : ""}>\n${source.text}\n</kaynak>`).join("\n\n");
 
 const bullets = (lines) => lines.map((line) => `- ${line}`).join("\n") || "(yok)";
+const SINGLE_NOTE = "Bu olay için yalnızca tek bağımsız kaynak var. Her bilgiyi kaynağın adını vererek yaz (\"NTV'nin haberine göre\" gibi) ve olayı kesinleşmiş başka bilgilerle destekleniyormuş gibi sunma.";
 const SOURCE_NOTE = "Aynı koken numarasını taşıyan kaynaklar aynı metinden türemiştir ve tek kaynak sayılır.";
 
 // `ask(schema, system, content, role)` servise özgü çağrıdır. role: "write" yazı yazmak, "help" seçim ve denetim.
@@ -209,12 +212,12 @@ export function makeAi(ask) {
     },
 
     // `feedback` doluysa bir önceki taslak, bulunan sorunlara göre düzeltilir.
-    write(kind, { category, subject }, sources, feedback) {
+    write(kind, { category, subject, single }, sources, feedback) {
       const revision = feedback
         ? `\n\nÖnceki taslağın:\n${JSON.stringify(feedback.draft)}\n\nDenetimde bulunan sorunlar:\n${bullets(feedback.problems)}\n\nBu sorunları gider. Kaynakla desteklenmeyen bilgiyi yazıdan tamamen çıkar.`
         : "";
       return ask(Post, kind === "blog" ? BLOG_PROMPT : NEWS_PROMPT,
-        `Bölüm: ${category}\nKonu: ${subject}\n${SOURCE_NOTE}\n\n${renderSources(sources)}${revision}`, "write");
+        `Bölüm: ${category}\nKonu: ${subject}\n${single ? `${SINGLE_NOTE}\n` : ""}${SOURCE_NOTE}\n\n${renderSources(sources)}${revision}`, "write");
     },
 
     async check({ claims, ...post }, sources) {

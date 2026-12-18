@@ -103,7 +103,7 @@ export const bodyOf = (post) => [
  * `post.claims[].evidence[].source`, 1'den başlayan kaynak sırasıdır.
  * Dönen `problems` boş değilse yazı yayımlanmaz.
  */
-export function verifyPost(post, sources) {
+export function verifyPost(post, sources, { singleSource = false } = {}) {
   const problems = [];
   const body = bodyOf(post);
   const texts = sources.map((source) => normalize(source.text));
@@ -131,7 +131,9 @@ export function verifyPost(post, sources) {
     return { statement: claim.statement, sources: used, single };
   });
 
-  if (!claims.length || claims[0].single) {
+  // Tek kaynaklı yazıda her bilgi zaten kaynağın adıyla yazılmak zorunda (yukarıdaki kontrol).
+  if (!claims.length) problems.push("Yazıda doğrulanmış bilgi yok.");
+  else if (!singleSource && claims[0].single) {
     problems.push("Yazının ana bilgisi (ilk madde) en az iki bağımsız kaynakla doğrulanmalı.");
   }
   return { problems, claims };

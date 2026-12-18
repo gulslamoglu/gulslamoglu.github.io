@@ -12,7 +12,8 @@ const MODELS = {
 };
 // Ücretsiz planda dakikada birkaç istek hakkı var; istekler arasında bekleyerek sınıra takılmamaya çalışır.
 const GAP_MS = { write: 13_000, help: 5_000 };
-const MAX_RETRIES = 3;
+// Yazı modeli meşgulse uzun beklemek yerine bir denemeden sonra hafif modele geçilir.
+const MAX_RETRIES = { write: 1, help: 3 };
 
 // Günlük ücretsiz hak bittiğinde fırlatılır; akış o ana kadar hazırlananları kaydeder.
 export class QuotaError extends Error {
@@ -56,12 +57,12 @@ async function call(role, request) {
       signal: AbortSignal.timeout(2 * 60_000),
     });
     const body = await response.json().catch(() => null);
-    if (response.ok) return body;
+    if (response.ok) return { body, model: MODELS[role] };
     const retryable = response.status === 429 || response.status >= 500;
     if (response.status === 429 && isDaily(body)) {
       throw new QuotaError(`${MODELS[role]} için bugünkü ücretsiz hak bitti.`);
     }
-    if (!retryable || attempt > MAX_RETRIES) {
+    if (!retryable || attempt > MAX_RETRIES[role]) {
       throw new Error(`Gemini (${MODELS[role]}) HTTP ${response.status}: ${body?.error?.message ?? "yanıt yok"}`);
     }
     const delay = Math.min(retryDelay(body), 90_000);
@@ -83,7 +84,7 @@ async function callWithFallback(role, request) {
 }
 
 async function ask(schema, system, content, role = "help") {
-  const body = await callWithFallback(role, {
+  const { body, model } = await callWithFallback(role, {
     systemInstruction: { parts: [{ text: system }] },
     contents: [{ role: "user", parts: [{ text: content }] }],
     generationConfig: {
@@ -95,7 +96,7 @@ async function ask(schema, system, content, role = "help") {
   const candidate = body?.candidates?.[0];
   const text = candidate?.content?.parts?.filter((part) => !part.thought).map((part) => part.text ?? "").join("");
   const usage = body?.usageMetadata ?? {};
-  console.log(`  Gemini (${MODELS[role]}): ${usage.promptTokenCount ?? "?"} girdi, ${usage.candidatesTokenCount ?? "?"} çıktı belirteci`);
+  console.log(`  Gemini (${model}): ${usage.promptTokenCount ?? "?"} girdi, ${usage.candidatesTokenCount ?? "?"} çıktı belirteci`);
   if (!text) throw new Error(`Gemini yanıtı boş (finishReason: ${candidate?.finishReason ?? body?.promptFeedback?.blockReason ?? "?"})`);
   // Şemaya uymayan yanıt kullanılmaz.
   return schema.parse(JSON.parse(text));
