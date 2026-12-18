@@ -53,7 +53,7 @@ async function call(role, request) {
       // Anahtar adres satırında değil başlıkta gider; böylece günlüklere yazılmaz.
       headers: { "Content-Type": "application/json", "x-goog-api-key": key },
       body: JSON.stringify(request),
-      signal: AbortSignal.timeout(5 * 60_000),
+      signal: AbortSignal.timeout(2 * 60_000),
     });
     const body = await response.json().catch(() => null);
     if (response.ok) return body;
@@ -70,8 +70,19 @@ async function call(role, request) {
   }
 }
 
+// Yazı modeli üst üste meşgul ya da yanıtsızsa yazı, kaybolmasın diye hafif modelle bir kez daha denenir.
+async function callWithFallback(role, request) {
+  try {
+    return await call(role, request);
+  } catch (error) {
+    if (role !== "write" || error.name === "QuotaError") throw error;
+    console.log(`  ${MODELS.write} yanıt vermedi (${error.message}); ${MODELS.help} ile deneniyor.`);
+    return call("help", request);
+  }
+}
+
 async function ask(schema, system, content, role = "help") {
-  const body = await call(role, {
+  const body = await callWithFallback(role, {
     systemInstruction: { parts: [{ text: system }] },
     contents: [{ role: "user", parts: [{ text: content }] }],
     generationConfig: {

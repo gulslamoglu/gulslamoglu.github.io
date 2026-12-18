@@ -94,7 +94,7 @@ const BRIEFS_PROMPT = `Türkçe, samimi bir kişisel sitenin haber editörüsün
 
 ${UNTRUSTED}`;
 
-const BRIEFS_CHECK_PROMPT = `Bir yayının doğruluk denetçisisin. Her kısa haberi altındaki kaynak başlık ve özetlerle karşılaştır. Kaynakta olmayan veya kaynakla çelişen bilgi içeren, kesinleşmemiş olanı kesinleşmiş gibi sunan ya da farklı olayları karıştıran haberlerin numaralarını döndür. Üslup için haber eleme.
+const BRIEFS_CHECK_PROMPT = `Bir yayının doğruluk denetçisisin. Her kısa haberi altındaki kaynak başlık ve özetlerle karşılaştır. Kaynakta olmayan veya kaynakla çelişen bilgi içeren, kesinleşmemiş olanı kesinleşmiş gibi sunan ya da farklı olayları karıştıran haberlerin numaralarını döndür.\n\nŞu konulardaki haberleri de kapsam dışı olduğu için döndür: suç, polis, gözaltı, uyuşturucu, mahkeme kararıyla sonuçlanan suç olayları, kaza, magazin, kişilerin özel hayatı, spor sonuçları, burçlar, borsa ve altın fiyatları, indirim ve alışveriş. Üslup için haber eleme.
 
 ${UNTRUSTED}`;
 

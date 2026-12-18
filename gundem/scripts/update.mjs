@@ -9,7 +9,8 @@ import { assignOrigins, bodyOf, countOrigins, verifyBrief, verifyPost } from "./
 // Ücretsiz Gemini hakkına sığması için sayılar düşük tutuldu.
 const MAX_NEWS = 6;
 const MAX_BRIEFS = 25;
-const BLOG_DAYS = [1, 3, 5]; // Pazartesi, Çarşamba, Cuma birer blog yazısı
+// Blog şimdilik kapalı. Açmak için örneğin [1, 3, 5] yaz: Pazartesi, Çarşamba, Cuma birer yazı.
+const BLOG_DAYS = [];
 const MAX_SOURCES = 5;
 const MAX_BACKGROUND = 2;
 const MAX_ATTEMPTS = 2;

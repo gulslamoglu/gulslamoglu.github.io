@@ -41,6 +41,8 @@ const tint = (category) => `--c:${COLORS[category] ?? "var(--yellow)"}`;
 const tag = (category) => el("span", { className: "tag", style: tint(category) }, category);
 const link = (kind, date, post) => `#/${kind}/${date}/${post.slug}`;
 const external = (url, text) => el("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, text);
+// Blog şimdilik kapalı: menüde, ana sayfada ve arşivde görünmez; eski yazılar silinmedi. Açmak için true yap.
+const SHOW_BLOG = false;
 const blogEntries = (days) => days.flatMap(({ date, blog }) => blog.map((post) => ({ date, post })));
 
 // Yazının, aynı gün aynı bölümdeki haberler arasındaki sırası; çizimi bu belirler.
@@ -85,7 +87,7 @@ async function homePage(requested) {
   const { date } = days[at];
   const { news, briefs = [] } = await load(`days/${date}.json`);
   const [lead, ...rest] = news;
-  const blog = blogEntries(days.slice(at)).slice(0, 3);
+  const blog = SHOW_BLOG ? blogEntries(days.slice(at)).slice(0, 3) : [];
   const [newer, older] = [days[at - 1], days[at + 1]];
   const rates = at === 0 ? await ratesBox() : null;
   // Her bölümden iki kısa haber; tamamı Kısa kısa sayfasında.
@@ -103,9 +105,9 @@ async function homePage(requested) {
         el("div", { className: "strip-track" }, el("div", { className: "strip-run" }, run(false), run(true)))) : null,
       el("div", { className: "wrap" },
       el("div", { className: "today" }, el("h1", {}, dayName(date)),
-        el("ul", {}, count(news.length, "haber"), briefs.length ? count(briefs.length, "kısa haber") : null, count(blog.length, "blog yazısı"))),
+        el("ul", {}, count(news.length, "haber"), briefs.length ? count(briefs.length, "kısa haber") : null, blog.length ? count(blog.length, "blog yazısı") : null)),
       rates,
-      el("div", { className: "front" },
+      el("div", { className: blog.length ? "front" : "front no-blog" },
         tile(date, news, lead, "h2", "lead"),
         el("ul", { className: "stories side" }, rest.slice(0, 4).map((post) => story("haber", date, post))),
         blog.length ? el("section", { className: "from-blog" }, el("h2", {}, el("a", { href: "#/blog" }, "Blogdan")),
@@ -208,7 +210,7 @@ async function archivePage() {
       el("h2", {}, el("a", { href: `#/gun/${date}` }, dayName(date, { year: "numeric", weekday: "long" }))),
       el("ul", {},
         news.map((post) => el("li", {}, tag(post.category), el("a", { href: link("haber", date, post) }, post.title))),
-        blog.map((post) => el("li", {}, tag("Blog"), el("a", { href: link("blog", date, post) }, post.title))),
+        (SHOW_BLOG ? blog : []).map((post) => el("li", {}, tag("Blog"), el("a", { href: link("blog", date, post) }, post.title))),
         briefs.length ? el("li", {}, tag("Kısa kısa"), el("a", { href: `#/kisa/${date}` }, `${briefs.length} kısa haber`)) : null)))),
   };
 }
@@ -241,7 +243,7 @@ async function render(isNavigation) {
     if (!view) page = await homePage();
     else if (view === "gun") page = await homePage(date);
     else if (view === "haber" || view === "haberler") page = await readPage("haber", date, rest);
-    else if (view === "blog") page = await readPage("blog", date, rest);
+    else if (view === "blog") page = SHOW_BLOG ? await readPage("blog", date, rest) : notFound();
     else if (view === "kisa") page = await briefsPage(date, rest);
     else if (view === "arsiv") page = await archivePage();
     else page = notFound();
