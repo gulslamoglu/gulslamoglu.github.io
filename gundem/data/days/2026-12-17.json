@@ -1,0 +1,2591 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T13:48:22.023Z",
+  "news": [
+    {
+      "slug": "siri-artik-turkce-de-daha-akilli-ama-bir-siniri-var",
+      "category": "Yeni çıkanlar",
+      "title": "Siri artık Türkçe de daha akıllı, ama bir sınırı var",
+      "summary": "Yeni Siri önceki isteğini hatırlıyor ve ekranda ne olduğunu anlıyor. Çok soru sorarsan o gün için susabiliyor.",
+      "minutes": 1,
+      "intro": [
+        "Siri'ye \"alarm kur\" demek kolaydı ama biraz karışık bir şey isteyince işi sana bırakıyordu. iPhone'a gelen son güncellemeyle Siri'nin yapay zekâlı sürümü çıktı. ShiftDelete'e göre Türkçesi de herkese açık.",
+        "Artık bir önceki söylediğini hatırlıyor. Mesela alışveriş listene bakmasını, çay yoksa eklemesini isteyebiliyorsun. Yabancı dilde bir sayfa açıksa \"çevir\" demen yetiyor. Yalnız iPhone 15 Pro veya daha yeni bir telefon gerekiyor."
+      ],
+      "sections": [
+        {
+          "heading": "Günlük bir hakkın var",
+          "paragraphs": [
+            "Zor isteklerin bir sınırı var. Günlük hakkın biterse Siri o gün için bunlara cevap vermiyor. Daha fazlası için Apple'ın ücretli saklama alanı iCloud+ paketlerinden birini alman gerekiyor. Alarm kurmak gibi basit işler bu sınıra takılmıyor.",
+            "Peki hak kaç istek? CNBC'ye göre Apple bunu söylemiyor, yalnızca \"cömert\" diyor. ChatGPT'yi yapan OpenAI yapay zekâ için ayrı bir abonelik satıyor. Apple ise zaten sattığı paketi daha cazip hâle getirmeyi seçmiş.",
+            "Kısacası telefonun uygunsa denemek bedava. Çok kullanırsan bir yerde sınıra takılabilirsin."
+          ]
+        },
+        {
+          "heading": "Kimin işine yarar?",
+          "paragraphs": [
+            "Telefonla konuşarak iş yaptırmak, yazmakta veya görmekte zorlanan insanlar için büyük kolaylık. CNBC'nin konuştuğu Fabrice Rocchiccioli, görme engelliler için teknoloji anlatan bir program yapıyor. Siri'nin ekrandakini anlatabilmesini seviyor ama sınırın ne olduğunun açıkça söylenmesini istiyor.",
+            "ShiftDelete de sınırı doğru bulmamış. Yine de günlük kullanımda hiç takılmadıklarını yazıyorlar."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "iOS 27.3 ile yapay zekâlı Siri ve kullanım sınırı geldi",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "ShiftDelete'e göre Türkçe Siri AI herkese açıldı",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "İstekleri birleştiriyor; alışveriş listesi ve çeviri örnekleri (ShiftDelete)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "iPhone 15 Pro veya üstü gerekiyor (ShiftDelete)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Günlük hak bitince gelişmiş istekler duruyor, iCloud+ ile artıyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Basit işlerde sınır yok",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Apple ayrı abonelik yerine iCloud+'ı değerli kılıyor; OpenAI ayrı abonelik satıyor (CNBC)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Rocchiccioli'nin görüşü (CNBC)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Apple hakkı 'cömert' diye tanıtıyor ama sayıyı açıklamıyor (CNBC)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "ShiftDelete sınırı doğru bulmuyor ama günlük kullanımda takılmamış",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "iOS 27.3 ile Türkçe Siri AI geldi: Denedik",
+          "url": "https://shiftdelete.net/ios-27-3-turkce-siri-ai-inceleme",
+          "published": "2026-12-16T17:20:10.000Z"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+          "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+          "published": "2026-12-16T14:58:27.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "photoshopa-yapay-zekayi-kapatma-dugmesi-geldi",
+      "category": "Yeni çıkanlar",
+      "title": "Photoshop'a yapay zekâyı kapatma düğmesi geldi",
+      "summary": "Yapay zekâ istemeyenler artık tek bir ayarla hepsini kapatabiliyor. Bunu isteyenlerin başında fotoğrafçılar var.",
+      "minutes": 1,
+      "intro": [
+        "Photoshop, en bilinen fotoğraf düzenleme programı. Son yıllarda içine yapay zekâ araçları da eklendi. Mesela fotoğrafa aslında orada olmayan bir şey ekletebiliyorsun.",
+        "Herkes bunu sevmedi. Programı yapan Adobe da şimdi bu araçların hepsini birden kapatan bir ayar getirdi. Aynı ayar, fotoğraf programı Lightroom'a da geldi.",
+        "Kapatmak için programı güncelle, ayarlara gir ve \"Enable generative AI features\" yazan kutunun işaretini kaldır. Türkçesi \"yapay zekâyla üretme özelliklerini aç\" demek. Fotoğraftaki kişiyi seçmek gibi eski yardımcılar çalışmaya devam ediyor."
+      ],
+      "sections": [
+        {
+          "heading": "Fotoğrafçılar neden rahatsızdı?",
+          "paragraphs": [
+            "Photoshop'ta yapay zekâ kullanınca fotoğrafın içine bunu söyleyen gizli bir not ekleniyor. Not, fotoğrafın değiştirildiğini söylüyor ama neresinin değiştiğini söylemiyor. Hangi düğmenin yapay zekâ kullandığı da her zaman belli değildi. Yani fotoğrafçı, farkında olmadan bu etiketi alabiliyordu.",
+            "New York Times gazetesi bu yüzden dışarıdan çalıştığı fotoğrafçılardan yeni Photoshop'u kullanmamalarını istemişti.",
+            "Küçük bir ayrıntı: Özellikler açık geliyor, istemiyorsan kapatmak sana düşüyor. Adobe'nin çizim ve sayfa tasarımı programlarına ocakta, video programlarına ilkbaharda aynı ayar gelecek."
+          ]
+        },
+        {
+          "heading": "Seven de çok, istemeyen de",
+          "paragraphs": [
+            "Adobe'nin verdiği bilgiye göre Photoshop'ta yapay zekâyla doldurma aracı en çok kullanılan 5 araç arasında. Lightroom'da ise kullanıcıların yalnızca üçte biri yapay zekâ araçlarını kullanıyor.",
+            "İstemeyenlerin başka bir sebebi daha var. Gizmodo'nun hatırlattığı gibi pek çok yapay zekâ modeli, sanatçıların işleriyle izinsiz eğitildi. Adobe kendi modelinde izinli ve telifsiz görseller kullandığını söylüyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Adobe, Photoshop ve Lightroom'a üretken yapay zekâyı kapatan ayar ekledi",
+          "sources": [
+            1,
+            2,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Ayar kullanıcı tepkisi üzerine geldi",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Ayar 'Enable generative AI features' kutusundan kapatılıyor",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Nesne seçme gibi araçlar çalışıyor, yeni içerik üretmiyorlar",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Etiket neresinin değiştiğini göstermiyor",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Hangi aracın yapay zekâ olduğu belli değildi, yanlışlıkla etiket alınabiliyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "New York Times serbest fotoğrafçılardan yeni sürümü kullanmamalarını istedi",
+          "sources": [
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Birçok model izinsiz eğitildi; Adobe lisanslı ve kamu malı görsel kullandığını söylüyor (Gizmodo)",
+          "sources": [
+            4
+          ],
+          "single": true
+        },
+        {
+          "statement": "Lightroom kullanıcılarının üçte biri; Generative Fill ilk 5 araç arasında",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Varsayılan olarak açık",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Illustrator ve InDesign ocakta, Premiere ve After Effects ilkbaharda",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "MacRumors",
+          "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+          "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+          "published": "2026-12-16T23:24:17.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+          "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+          "published": "2026-12-16T17:10:53.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "Adobe, Photoshop ve Lightroom’da üretken yapay zekayı kapatma seçeneği sunacak",
+          "url": "https://webrazzi.com/2026/12/17/adobe-photoshop-ve-lightroomda-uretken-yapay-zekayi-kapatma-secenegi-sunacak/",
+          "published": "2026-12-17T09:00:00.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "Adobe Is Giving Artists an Off Switch for Its AI Obsession",
+          "url": "https://gizmodo.com/adobe-is-giving-artists-an-off-switch-for-its-ai-obsession-2000853477",
+          "published": "2026-12-16T19:55:07.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "market-poseti-yilbasinda-1-lira-30-kurus-oluyor",
+      "category": "Türkiye",
+      "title": "Market poşeti yılbaşında 1 lira 30 kuruş oluyor",
+      "summary": "Poşetin paralı olmasına alıştık ama fiyatı neden her yıl konuşuluyor? Arkasındaki fikir paradan çok alışkanlıkla ilgili.",
+      "minutes": 1,
+      "intro": [
+        "Markette poşet şu an 1 lira. 1 Ocak 2027'den itibaren 1 lira 30 kuruş olacak. Yani 10 poşet alırsan 10 lira yerine 13 lira ödeyeceksin. Yıl sonuna kadar eski fiyat geçerli.",
+        "Bu fiyatı marketler belirlemiyor. Çevreden sorumlu bakanlıkta bir komisyon toplanıyor ve karar oradan çıkıyor."
+      ],
+      "sections": [
+        {
+          "heading": "Poşet neden paralı?",
+          "paragraphs": [
+            "Poşet 2019'a kadar bedavaydı. O yıl 25 kuruş oldu. 2025'te 50 kuruşa, bu yıl da 1 liraya çıktı.",
+            "Amaç plastik çöpünü azaltmak. Bir şey bedavayken ne kadar aldığımızı pek düşünmüyoruz. Küçük de olsa bir fiyat konunca durup \"gerçekten lazım mı?\" diye soruyoruz.",
+            "Yani fiyat uzun süre yerinde durdu, son iki yılda ise hızla arttı. Peki işe yarıyor mu? Haberlerde kaç poşet daha az kullandığımıza dair bir sayı yok."
+          ]
+        },
+        {
+          "heading": "Başka bir artış daha olabilir",
+          "paragraphs": [
+            "Pil, lastik, elektronik eşya ve ambalaj gibi ürünler için ödenen bir geri dönüşüm payı var. Onun da yüzde 27,83 artması bekleniyor. Karar, devletin duyuru gazetesi Resmi Gazete'de yayımlanınca kesinleşecek. Bunun raftaki fiyatlara yansıyıp yansımayacağı şimdilik belli değil."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Poşet 1 Ocak 2027'den itibaren 1 lira 30 kuruş",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Şu an 1 lira",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "2019'da 25 kuruş, 2025'te 50 kuruş, 2026'da 1 lira",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Karar komisyonda alındı",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Geri kazanım payı yüzde 27,83 artması bekleniyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Tebliğin Resmi Gazete'de yayımlanması bekleniyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Amaç plastik atık kirliliğini önlemek",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Plastik poşete yeni yıl zammı yolda: Fiyatlar ne kadar olacak?",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/plastik-posete-yeni-yil-zammi-yolda-fiyatlar-ne-kadar-olacak-2565696",
+          "published": "2026-12-17T08:39:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Yeni yılda market poşetleri 1 lira 30 kuruş olacak",
+          "url": "https://www.trthaber.com/haber/turkiye/yeni-yilda-market-posetleri-1-lira-30-kurus-olacak-966852.html",
+          "published": "2026-12-17T03:14:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Plastik poşet fiyatı yeni yılda 1 lira 30 kuruş olacak",
+          "url": "https://www.aa.com.tr/tr/ekonomi/plastik-poset-fiyati-yeni-yilda-1-lira-30-kurus-olacak/4162093",
+          "published": "2026-12-17T03:03:15.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Market poşeti ne kadar? 2027 plastik poşet fiyatı",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/market-poseti-ne-kadar-2027-plastik-poset-fiyati-2565693",
+          "published": "2026-12-17T08:31:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "metanin-yapay-zekasi-muse-artik-video-da-yapiyor",
+      "category": "Yeni çıkanlar",
+      "title": "Meta'nın yapay zekâsı Muse artık video da yapıyor",
+      "summary": "Ne istediğini yazıyorsun, videoyu o hazırlıyor. Beğenmediğin yeri de yine yazarak değiştiriyorsun.",
+      "minutes": 1,
+      "intro": [
+        "Muse, Instagram ve WhatsApp'ın sahibi Meta'nın yapay zekâ yardımcısı. Ona bir şey yazıyorsun, senin için yapıyor. Artık video da hazırlayabiliyor.",
+        "Aklındaki sahneyi anlatman yeterli. Muse sana 30 saniyeye kadar, sesli bir video yapıyor. Daha uzun istersen birkaç sahneyi birleştiriyor.",
+        "Sonucu beğenmezsen yine yazarak düzeltiyorsun. TechCrunch'ın anlattığı tanıtımda bir adamın yüzüne buhar püskürüyor. Kullanıcı buharı konfetiyle değiştirmesini istiyor, Muse da değiştiriyor. Instagram'da bir fotoğrafını hareketli Hikâye'ye çevirmek de mümkün olacak."
+      ],
+      "sections": [
+        {
+          "heading": "Kolaylaşan yalnızca video yapmak değil",
+          "paragraphs": [
+            "Video düzenlemek normalde zaman ve bilgi ister. Bununla hiç bilmeyen biri de kısa bir video yapabilir. Küçük bir dükkânın reklam videosu gibi.",
+            "Öte yandan karşımıza çıkan videonun gerçek olup olmadığını anlamak zorlaşıyor. Engadget'a göre Muse ile yapılan her şeye, yapay zekâyla üretildiğini gösteren bir işaret konacak.",
+            "Muse bu konuda bir kez tökezlemişti. Yine Engadget'ın yazdığına göre ilk görsel aracı, herkese açık Instagram hesaplarındaki kişilerin görüntüsünü onlara sormadan kullanmaya izin veriyordu. Tepki gelince Meta bunu birkaç gün içinde kapattı."
+          ]
+        },
+        {
+          "heading": "Muse nereden çıktı?",
+          "paragraphs": [
+            "Muse henüz çok yeni. TechCrunch'a göre Meta onu bu yaz tanıttı, kasımda sevimli karakterler ekledi. Sonra üzerinde taşınan küçük bir cihaz çıkardı. Şimdi akıllı gözlüklerine de bağlıyor. Yani onu kullandığımız her yere yerleştirmeye çalışıyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Meta, Muse'a video ve görsel üretme özelliği ekledi",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Videolar sesli ve 30 saniyeye kadar",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Sahneleri birleştirip uzun video yapabiliyor",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Tanıtımda buhar konfetiye dönüşüyor (TechCrunch)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Instagram Hikâye ve WhatsApp",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Muse bu yaz çıktı, kasımda karakterler, ardından küçük cihaz ve gözlük (TechCrunch)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "İzinsiz görsel özelliği birkaç gün içinde kapatıldı (Engadget)",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Küçük işletmeler reklam için kullanabilir",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Üretilenlere filigran eklenecek (Engadget)",
+          "sources": [
+            3
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Meta",
+          "title": "Tell Your Story With New Muse Image and Video Features",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "published": "2026-12-16T10:00:38.000Z"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "published": "2026-12-17T01:09:22.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Muse can now create and edit longer videos",
+          "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+          "published": "2026-12-17T00:09:42.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "tiktoka-dev-ceza-cunku-birakmasi-cok-zor",
+      "category": "Dünya",
+      "title": "TikTok'a dev ceza: Çünkü bırakması çok zor",
+      "summary": "Avrupa Birliği, TikTok'un insanı ekrana bağladığını söylüyor. Cezası 1,91 milyar avro.",
+      "minutes": 1,
+      "intro": [
+        "Hani TikTok'a iki dakika bakıp çıkacakken videolar bir türlü bitmiyor ya, Avrupa Birliği tam olarak buna ceza kesti. Hem de 1,91 milyar avro.",
+        "Videolar hiç bitmiyor, kendiliğinden başlıyor ve tam senin seveceğin şeyler çıkıyor. Avrupa Birliği bunun özellikle çocuklara zarar verdiğini, TikTok'un da bunu görmezden geldiğini söylüyor. Avrupalı yetkili Henna Virkkunen uygulamayı bir kumar makinesine benzetti.",
+        "TikTok karara katılmıyor ve mahkemeye gidecek. Karar değişmezse Mayıs 2027'ye kadar uygulamayı nasıl değiştireceğini anlatması gerekiyor."
+      ],
+      "sections": [
+        {
+          "heading": "Sorun videolar değil, uygulamanın kendisi",
+          "paragraphs": [
+            "Eskiden daha çok uygulamalardaki kötü videolar konuşulurdu. Burada ise sorun olarak görülen şey, uygulamanın yapılma biçimi. CNBC'ye göre Avrupa bunu Şubat 2024'ten beri inceliyordu.",
+            "Karar değişmezse TikTok Avrupa'da farklı görünebilir. BBC'ye göre Avrupa Birliği videoların sonsuza kadar akmamasını istiyor. Gençler için gece sınırı ve mola da istiyor. Orada 189 milyon kişi TikTok kullanıyor.",
+            "Benzer bir değişiklik Instagram'a da geliyor. Gizmodo'nun haberine göre sahibi Meta, ABD'de gençlere şubatta günde 2 saat sınırı koyacak.",
+            "Sınır ancak anne baba izin verirse kalkacak. Gece yarısından sabah 6'ya kadar da akışa bakamayacaklar.",
+            "Cezanın büyüklüğüne gelince, CNBC bunun Avrupa'nın bu yasayla verdiği en yüksek ceza olduğunu yazıyor. Önceki rekor 550 milyon avroydu."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Avrupa Komisyonu TikTok'a 1,91 milyar avro ceza verdi",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Sonsuz kaydırma, otomatik oynatma, kişisel akış",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Çocuklara ve hassas kişilere etkisi göz ardı edildi",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Virkkunen kumar makinesine benzetti",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "TikTok itiraz edecek, önerilerinin dikkate alınmadığını söylüyor",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Plan için süre Mayıs 2027",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "İnceleme Şubat 2024'te başladı (CNBC)",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "En yüksek ceza; önceki 550 milyon avro (CNBC)",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Meta gençlere şubatta 2 saat ve gece sınırı getirecek (Gizmodo)",
+          "sources": [
+            4
+          ],
+          "single": true
+        },
+        {
+          "statement": "AB sonsuz akışın kapatılmasını, gece sınırını ve molayı istiyor (BBC)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "AB'de 189 milyon kullanıcı",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Avrupa Komisyonu",
+          "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+          "published": "2026-12-16T23:00:00.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+          "published": "2026-12-17T12:29:05.000Z"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+          "published": "2026-12-17T12:17:23.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "Meta Will Soon Limit Teens to Two Hours of Social Media Daily",
+          "url": "https://gizmodo.com/meta-will-soon-limit-teens-to-two-hours-of-social-media-daily-2000853460",
+          "published": "2026-12-16T21:53:42.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "yapay-zeka-parmagini-izleyip-telefon-sifreni-bulabilir-mi",
+      "category": "Teknoloji",
+      "title": "Yapay zekâ, parmağını izleyip telefon şifreni bulabilir mi?",
+      "summary": "Küçük bir deneyde 5 videonun 4'ünde bulmuş. Korkutucu görünüyor ama ortada cevapsız sorular var.",
+      "minutes": 1,
+      "intro": [
+        "Telefonuna şifreni girerken ekranını saklıyorsun diyelim. Küçük bir teknoloji şirketi, yapay zekânın şifreyi yine de bulabildiğini söylüyor. Ekranı görmesine gerek yok, parmağının nereye gittiğine bakıyor.",
+        "Şirket bunu ChatGPT'yi yapan OpenAI'ın yeni modeliyle denemiş. Videoları sıradan bir MacBook bilgisayarın kamerasıyla çekmiş. Yapay zekâ her video için 10 tahmin yapmış. 5 videonun 4'ünde doğru şifre bu tahminlerin içindeymiş. Paylaşım milyonlarca kez izlendi."
+      ],
+      "sections": [
+        {
+          "heading": "Korkmalı mıyız?",
+          "paragraphs": [
+            "Doğruysa ürkütücü. Kafede otururken veya görüntülü konuşurken biri seni fark ettirmeden böyle kaydedebilir.",
+            "Ama 5 video çok az. Şirket deneyi nasıl yaptığını da tam anlatmadı. Android Authority'nin öğrendiğine göre videolarda ses de varmış ve sessiz hâlleri hiç denenmemiş. Yani yapay zekâya belki tuş sesleri yardım etti, bunu bilmiyoruz.",
+            "Aynı sitenin hatırlattığı bir şey daha var: Pek çok telefon birkaç yanlış denemeden sonra seni bekletiyor veya kilitleniyor. Kısacası bu şimdilik ilginç bir iddia, kanıtlanmış bir tehlike değil."
+          ]
+        },
+        {
+          "heading": "Bu fikir yeni değil",
+          "paragraphs": [
+            "Şifreyi ekrana bakmadan çözmeyi başkaları da denedi. Android Authority'nin hatırlattığına göre 2023'teki bir araştırmada yapay zekâ, klavyeden çıkan sesi dinleyerek hangi tuşa basıldığını yüzde 95 doğrulukla bulmuştu.",
+            "Yeni deneydeki şifreler rastgele seçilmiş 4 haneli sayılarmış. Böyle bir şifrenin 10.000 ihtimali var. 4 videoda birden şansla tutturmak neredeyse imkânsız. Demek ki yapay zekâ videolarda gerçekten bir şey yakalamış."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Model 5 videonun 4'ünde şifreyi ilk 10 tahminde buldu",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Paylaşım milyonlarca kez izlendi",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Videolar MacBook kamerasıyla çekildi",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Amaç, fark edilmeden çekilebilecek görüntüyü taklit etmek",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "2023 araştırması klavye sesinden yüzde 95 (Android Authority)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Rastgele 4 haneli şifreler, 10.000 ihtimal (Android Authority)",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Videolarda ses vardı, sessiz hâli denenmedi (Android Authority)",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Yöntem tam açıklanmadı, kanıt sayılmaz",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Telefonlar yanlış denemelerden sonra bekletiyor (Android Authority)",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Android Authority",
+          "title": "Viral test claims GPT-6.3 Astra can guess your phone’s PIN just by watching you type",
+          "url": "https://www.androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103/",
+          "published": "2026-12-16T10:00:31.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "GPT-6.3 Astra, telefon şifresini yalnızca parmak hareketlerinden tahmin edebiliyor",
+          "url": "https://www.donanimhaber.com/gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor--214299",
+          "published": "2026-12-16T20:05:00.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "We got new details about GPT-6.3 Astra’s viral phone PIN-guessing trick",
+          "url": "https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449/",
+          "published": "2026-12-17T03:57:28.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "nasanin-yeni-teleskobu-roman-ne-ise-yariyor",
+      "category": "Bilim",
+      "title": "NASA'nın yeni teleskobu Roman ne işe yarıyor?",
+      "summary": "Uzaya yeni bir göz gönderildi. Görevi, gökyüzünün çok büyük bir bölümüne birden bakmak.",
+      "minutes": 1,
+      "intro": [
+        "Uzay teleskobu, uzaya gönderilen dev bir fotoğraf makinesi gibidir. ABD'nin uzay kurumu NASA 30 Ağustos'ta yenisini yolladı. Adı Roman ve bu ay ilk fotoğraflarını gönderdi.",
+        "Zaten James Webb adında ünlü bir teleskop vardı, yenisine ne gerek var diyebilirsin. Space.com farkı şöyle anlatıyor: Webb küçük bir yere bakıyor ama çok uzağı görüyor. Roman o kadar uzağı göremiyor ama çok daha geniş bir yere bakıyor. Webb'i dürbün, Roman'ı geniş açılı kamera gibi düşün."
+      ],
+      "sections": [
+        {
+          "heading": "Küçük kırmızı noktaların gizemi",
+          "paragraphs": [
+            "İkisi birlikte bir gizemi çözebilir. Webb, evrenin ilk zamanlarında küçük kırmızı noktalar bulmuştu. Space.com'a göre bunların ne olduğunu hâlâ kimse kesin olarak bilmiyor. Bazı bilim insanları, etrafı gazla sarılı ve hızla büyüyen kara delikler olduklarını düşünüyor. Kara delik, çekimi ışığı bile bırakmayacak kadar güçlü olan yer demek.",
+            "Roman geniş baktığı için ilginç yerleri bulacak, Webb de oralara yakından bakacak."
+          ]
+        },
+        {
+          "heading": "Sen de bakabileceksin",
+          "paragraphs": [
+            "NASA, bizimki gibi güneş sistemlerinin çok mu yoksa az mı olduğunu da öğrenmek istiyor. Roman'ın topladığı bilgiler herkese açık olacak. Asıl bilim çalışmaları birkaç hafta içinde başlıyor.",
+            "Adının da bir hikâyesi var. Teleskop adını, NASA'nın ilk astronomi şefi Nancy Grace Roman'dan alıyor.",
+            "İlk fotoğraflar için eğlenceli bir şey de yapmışlar: İsteyen, fotoğrafın tek bir noktasını seçip sahiplenebiliyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Roman ilk bilimsel görüntülerini gönderdi",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "30 Ağustos'ta fırlatıldı, bilim çalışmaları birkaç hafta içinde (NASA)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Adını NASA'nın ilk astronomi şefinden alıyor",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Veriler herkese açık, piksel sahiplenme (NASA)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Roman geniş alanı tarıyor, Webb daha derini görüyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Küçük kırmızı noktaların ne olduğu bilinmiyor (Space.com)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Bir görüş: gazla sarılı, hızla büyüyen kara delikler (Space.com)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Hedefler: karanlık madde ve güneş sistemleri (NASA)",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "NASA",
+          "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+          "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+          "published": "2026-12-16T21:08:26.000Z"
+        },
+        {
+          "publisher": "Space.com",
+          "title": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
+          "url": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
+          "published": "2026-12-16T11:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "lg-televizyonlar-test-edildigini-anlayip-daha-iyi-goruntu-veriyormus",
+      "category": "Teknoloji",
+      "title": "LG televizyonlar test edildiğini anlayıp daha iyi görüntü veriyormuş",
+      "summary": "Sınavda öğretmeni görünce düzelen öğrenci gibi. LG ise hile yaptığını kabul etmiyor.",
+      "minutes": 1,
+      "intro": [
+        "RTINGS, televizyonları test edip puan veren bir internet sitesi. Pek çok kişi televizyon almadan önce böyle sitelere bakıyor.",
+        "Site, bazı LG televizyonların test görüntüsünü tanıdığını söylüyor. Televizyon testi fark edince görüntüyü o an için düzeltiyormuş.",
+        "Her şey, sitenin kendi adını televizyonun yazılımında görmesiyle başlamış. ShiftDelete'in anlattığına göre test görüntüsünün siyah arka planını çok koyu griye çevirmişler. Gözle fark edilmesi zor bir değişiklik ama düzelme tamamen kaybolmuş."
+      ],
+      "sections": [
+        {
+          "heading": "LG ne diyor?",
+          "paragraphs": [
+            "LG hile yaptığını kabul etmiyor. Bu ayarların yalnızca testte iyi görünmek için olmadığını söylüyor. Bir güncelleme de yayınladı. RTINGS yeni sürümü denemiş, düzelme artık gerçek görüntülerde de çalışıyormuş.",
+            "Sitenin adı Samsung, TCL ve Hisense televizyonlarda da çıkmış. Ama Samsung'daki düzeltme gerçek görüntülerde de işe yarıyor.",
+            "Bu ilk kez de yaşanmıyor. DonanımHaber'in hatırlattığına göre 2022'de bir Samsung televizyonun da test ekranını tanıdığı ortaya çıkmış, şirket bunu güncellemeyle kaldırmıştı."
+          ]
+        },
+        {
+          "heading": "Bize ne?",
+          "paragraphs": [
+            "Televizyon almak pahalı bir iş, o yüzden puanlara güvenmek istiyoruz. Televizyon yalnızca testte iyi görünüyorsa, puan evde izleyeceğin görüntüyü anlatmaz. ShiftDelete'e göre aynı televizyon güncellemeden önce gerçek bir Netflix dizisinde testteki kadar iyi değilmiş.",
+            "RTINGS bundan sonra LG'yi değiştirilmiş bir görüntüyle test edecek. Yani sınav sorusunu artık önceden vermiyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "RTINGS'e göre LG televizyonlar test görüntüsünü tanıyıp daha iyi sonuç veriyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yazılımda RTINGS adı geçiyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Siyah arka plan koyu griye çevrilince iyileşme kayboldu (ShiftDelete)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "LG iddiayı kabul etmiyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "2022'de Samsung S95B örneği (DonanımHaber)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Samsung, TCL ve Hisense'te de RTINGS adı var; Samsung'unki gerçek görüntüde de çalışıyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Gerçek Netflix dizisinde aynı başarı yok (ShiftDelete)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Güncelleme gerçek içerikte de çalışıyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "RTINGS değiştirilmiş desen kullanacak, bazı ayrıntıları açıklamıyor (ShiftDelete)",
+          "sources": [
+            2
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "LG'nin televizyon testlerinde hile yaptığı ortaya çıktı: RTINGS sonuçlarını manipüle etti",
+          "url": "https://www.donanimhaber.com/lg-nin-televizyon-testlerinde-hile-yaptigi-ortaya-cikti--214300",
+          "published": "2026-12-16T20:55:00.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "LG televizyonlar RTINGS testinde farklı davrandı",
+          "url": "https://shiftdelete.net/lg-televizyon-rtings-test-algilama-judder",
+          "published": "2026-12-17T04:01:48.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "avrupanin-en-yogun-havalimani-istanbulda",
+      "category": "Türkiye",
+      "title": "Avrupa'nın en yoğun havalimanı İstanbul'da",
+      "summary": "Günde ortalama 1.318 uçuş. Paris, Madrid ve Londra geride kaldı, üstelik aradaki fark sandığın kadar büyük değil.",
+      "minutes": 1,
+      "intro": [
+        "Avrupa'da uçakların en çok inip kalktığı yer, aralığın ikinci haftasında İstanbul Havalimanı oldu. Günde ortalama 1.318 uçuş, yani neredeyse her dakikaya bir uçak.",
+        "Bunu Avrupa'nın göklerindeki trafiği izleyen kurum EUROCONTROL açıkladı. 7-13 Aralık haftasına bakmışlar. Sözcü'nün haberine göre Madrid 1.307 uçuşla ikinci, Paris'teki Charles de Gaulle 1.261 uçuşla üçüncü.",
+        "İstanbul'un öteki havalimanı Sabiha Gökçen de günde 740 uçuşla ilk 10'a girmiş."
+      ],
+      "sections": [
+        {
+          "heading": "\"En yoğun\" ne demek?",
+          "paragraphs": [
+            "Burada yolcular değil, uçuşlar sayılıyor. Büyük bir uçak da küçük bir uçak da tek uçuş demek. Yolcu sayısına göre yapılan bir liste başka çıkabilir.",
+            "Birinciyle ikinci arasındaki fark da günde bir avuç uçuş. Üstelik bu sonuç tek bir haftayı anlatıyor, bütün yılı değil.",
+            "Yine de aynı şehirden iki havalimanının birden ilk 10'da olması, İstanbul'un ne kadar büyük bir kavşak olduğunu gösteriyor."
+          ]
+        },
+        {
+          "heading": "Neden İstanbul?",
+          "paragraphs": [
+            "Haritaya bakınca tahmin etmek zor değil. Şehir Avrupa ile Asya'nın birleştiği yerde. Yolu bir kıtadan ötekine düşen uçakların buraya uğraması şaşırtıcı değil.",
+            "Yoğun bir havalimanı, oradan daha çok şehre ve daha sık uçuş bulabilmek demek. Listede Londra Heathrow 1.252, Amsterdam 1.248 uçuşla İstanbul'un arkasında."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "İstanbul Havalimanı 7-13 Aralık'ta günde ortalama 1.318 uçuşla Avrupa birincisi",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Raporu EUROCONTROL yayımladı, dönem 7-13 Aralık",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Madrid 1307, Paris 1261, Londra 1252, Amsterdam 1248 (Sözcü)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sabiha Gökçen 740 uçuşla ilk 10'da",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "İstanbul Havalimanı Avrupa'nın en yoğun havalimanı oldu",
+          "url": "https://www.ntv.com.tr/turkiye/istanbul-havalimani-avrupanin-en-yogun-havalimani-oldu-1755994",
+          "published": "2026-12-17T11:48:38.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Avrupa'nın en yoğun havalimanı belli oldu: Günde 1318 uçuşla zirvede",
+          "url": "https://www.sozcu.com.tr/avrupa-nin-en-yogun-havalimani-belli-oldu-gunde-1318-ucusla-zirvede-p390437",
+          "published": "2026-12-17T10:42:22.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "İstanbul Havalimanı günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-gunluk-ortalama-1318-ucusla-avrupanin-en-yogun-havalimani/4162569",
+          "published": "2026-12-17T10:34:45.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "avrupa-ve-hindistan-birbirine-daha-ucuza-mal-satacak",
+      "category": "Ekonomi",
+      "title": "Avrupa ve Hindistan birbirine daha ucuza mal satacak",
+      "summary": "Büyük bir ticaret anlaşması imzalandı. Başlaması için bir onay daha gerekiyor.",
+      "minutes": 1,
+      "intro": [
+        "Bir ülke, dışarıdan gelen ürünlerden vergi alır. Bu da o ürünleri pahalılaştırır. Avrupa Birliği ile Hindistan 16 Aralık'ta bu vergileri azaltmak için anlaştı.",
+        "BBC'nin verdiği örneklerle anlatayım. Hindistan, kaliteli Avrupa şaraplarından aldığı vergiyi yüzde 150'den yüzde 20'ye indirecek. Zeytinyağında hiç vergi kalmayacak. Avrupa arabaları da belli bir sayıya kadar daha kolay satılabilecek.",
+        "Ama hemen başlamıyor. BBC'ye göre önce Avrupa Parlamentosu'nun, yani Avrupa Birliği'nin meclisinin onay vermesi gerekiyor."
+      ],
+      "sections": [
+        {
+          "heading": "Neden \"bütün anlaşmaların anası\"?",
+          "paragraphs": [
+            "Anlaşmanın lakabı bu. BBC'ye göre yaklaşık 2 milyar insanı ilgilendiriyor ve hazırlanması 20 yıla yakın sürmüş.",
+            "Hindistan aynı günlerde ABD ve Kanada ile de anlaştı. Yani uzun süre temkinli duran bir ülke kapılarını hızla açıyor.",
+            "Vergi düşünce herkes hemen kazanacak diye bir şey yok. Uzmanlara göre iş, Hindistan'daki şirketlerin bu fırsatı ne kadar iyi kullanacağına bağlı."
+          ]
+        },
+        {
+          "heading": "Kim ne satacak?",
+          "paragraphs": [
+            "BBC'ye göre iki tarafın sattığı şeyler birbirinden farklı. Hindistan daha çok giysi, ilaç ve telefon satıyor. Avrupa ise makine ve uçak. Yani birbirlerinin işini elinden almaktan çok, eksiğini tamamlıyorlar.",
+            "Herkes memnun değil. Keşmir gibi bölgelerdeki elma üreticileri, ucuz Avrupa elmasının kendilerini zorlamasından endişe edebilir. Avrupa'nın çevre kuralları da yerinde duruyor, uymayan mal yine giremeyecek."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "AB ile Hindistan 16 Aralık'ta Brüksel'de ticaret anlaşması imzaladı",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "'Bütün anlaşmaların anası' deniyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Şarap vergisi yüzde 150'den 20'ye, zeytinyağı sıfıra (BBC)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Otomobil pazarı kotayla açılıyor (BBC)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Avrupa Parlamentosu onayı gerekiyor (BBC)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Hazırlığı yaklaşık 20 yıl (BBC)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "ABD ve Kanada ile de anlaştı",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yaklaşık 2 milyar kişi (BBC)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "İki ekonomi birbirini tamamlıyor; satılan ürünler (BBC)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Elma üreticileri zarar görebilir (BBC)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Kazanç şirketlerin fırsatı kullanmasına bağlı",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "AB kuralları geçerli kalıyor (BBC)",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+          "published": "2026-12-17T06:22:05.000Z"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+          "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+          "published": "2026-12-17T08:56:23.000Z"
+        },
+        {
+          "publisher": "Avrupa Komisyonu",
+          "title": "Joint press release following the EU-India Leaders' Meeting",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
+          "published": "2026-12-16T13:24:51.000Z"
+        }
+      ]
+    }
+  ],
+  "blog": [
+    {
+      "slug": "gokyuzu-neden-mavi",
+      "category": "Bilim",
+      "title": "Gökyüzü neden mavi?",
+      "summary": "Her çocuğun sorduğu, çoğu yetişkinin cevaplayamadığı soru. Cevabın içinde gökkuşağı, deniz dalgaları ve Mars var.",
+      "minutes": 3,
+      "intro": [
+        "Küçükken mutlaka sormuşsundur. Büyük ihtimalle de \"denizin rengi yansıyor\" gibi bir cevap almışsındır. Kulağa mantıklı geliyor ama yanlış. Denizden kilometrelerce uzakta, çölün ortasında da gökyüzü mavi.",
+        "Doğru cevap çok daha güzel. Üstelik bir kez öğrenince gün batımına da başka gözle bakıyorsun."
+      ],
+      "sections": [
+        {
+          "heading": "Beyaz ışığın içinde saklanan renkler",
+          "paragraphs": [
+            "Önce Güneş'ten başlayalım. Güneş ışığı bize beyaz görünür ama aslında gökkuşağının bütün renklerinin karışımıdır. Işığı üçgen bir camdan, yani prizmadan geçirirsen renkler birbirinden ayrılır.",
+            "Işık, denizdeki dalgalar gibi ilerler. Her rengin dalgası farklı boydadır. Kırmızının dalgaları uzun ve geniştir. Mavininki ise kısa ve sıktır. Bütün hikâye bu küçük farktan çıkıyor."
+          ]
+        },
+        {
+          "heading": "Havaya çarpan mavi",
+          "paragraphs": [
+            "Güneş ışığı Dünya'ya ulaşınca havadaki minicik gaz parçacıklarına çarpar. Havanın çoğu azot ve oksijenden oluşur. Bu parçacıklar ışığı her yöne saçar.",
+            "Ama her rengi aynı ölçüde değil. Kısa dalgalı mavi, uzun dalgalı kırmızıdan çok daha fazla saçılır. Kırmızı ışık yoluna neredeyse dümdüz devam ederken mavi ışık gökyüzünün her yanına dağılır. Sen de başını nereye çevirsen oradan gözüne mavi ışık gelir.",
+            "Bu olayın adı Rayleigh saçılması. Adını, onu açıklayan İngiliz fizikçi Lord Rayleigh'den alıyor."
+          ]
+        },
+        {
+          "heading": "O zaman neden mor değil?",
+          "paragraphs": [
+            "Dikkatli bir okur burada itiraz edebilir. Mor ışığın dalgası maviden de kısa. Öyleyse daha çok saçılır ve gökyüzünün mor olması gerekir.",
+            "Mor gerçekten de daha çok saçılıyor. Ama iki şey maviyi öne geçiriyor. Birincisi, Güneş'ten gelen ışığın içinde mor daha az. İkincisi, gözlerimiz maviye daha duyarlı. Yani gökyüzünün rengi biraz da bizim gözümüzde oluşuyor.",
+            "Gökyüzünün ufka doğru solduğunu da fark etmişsindir. Tepedeki canlı mavi, aşağı indikçe beyaza döner. Çünkü ufuktan gelen ışık daha çok havanın içinden geçer. Yolda defalarca saçılır, renkler yeniden birbirine karışır ve mavi soluklaşır."
+          ]
+        },
+        {
+          "heading": "Peki deniz neden mavi?",
+          "paragraphs": [
+            "Deniz göğe rengini vermiyor. O zaman gök mü denize veriyor? Greenwich Kraliyet Müzeleri buna da hayır diyor. Su, uzun dalgalı kırmızı ve turuncu ışığı yutuyor. Kısa dalgalı maviyi ise pek yutmuyor, geri gönderiyor. Yani ikisi de mavi ama sebepleri farklı."
+          ]
+        },
+        {
+          "heading": "Gün batımı ve Mars",
+          "paragraphs": [
+            "Akşam Güneş alçaldığında ışığı bize ulaşmak için havanın içinde daha uzun yol alır. Mavi ışık bu uzun yolda saçılıp kaybolur. Geriye turuncu ve kırmızı kalır. Gün batımının rengi, mavinin yolda dökülmüş hâlidir.",
+            "Mars'ta ise işler tersine dönüyor. Orada hava çok ince ve ince tozla dolu. Bu yüzden gündüz gökyüzü sarımsı, turuncumsu görünüyor. Güneş batarken ise çevresi mavimsi bir renk alıyor. Yani bir Marslı, mavi gün batımı izlerdi.",
+            "Ay'da ise gökyüzü gündüz bile simsiyah. Greenwich Kraliyet Müzeleri'nin anlattığına göre sebebi basit: Orada ışığı saçacak hava yok denecek kadar az."
+          ]
+        }
+      ],
+      "closing": [
+        "Demek ki gökyüzü boyalı bir tavan değil. Mavi, Güneş ışığı ile soluduğumuz havanın karşılaşmasından doğuyor. Hava olmasaydı öğle vakti bile kapkara bir göğün altında dururduk.",
+        "Bir sonraki gün batımında şunu hatırla: Senin gördüğün kırmızının mavisi, o sırada başka bir yerdeki insanların gündüz göğünü boyuyor."
+      ],
+      "claims": [
+        {
+          "statement": "Mavi ışık kısa dalgalı olduğu için daha çok saçılıyor, gökyüzü o yüzden mavi",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Deniz rengi yansıması değil",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Beyaz ışık bütün renklerin karışımı, prizma ayırıyor",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Işık dalga gibi ilerler; mavi kısa, kırmızı uzun",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Havanın çoğu azot ve oksijen",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Rayleigh saçılması adını Lord Rayleigh'den alıyor",
+          "sources": [
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Mor daha çok saçılıyor ama göz maviye duyarlı ve ışıkta mor az",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Gün batımında ışık daha çok havadan geçiyor, kırmızı kalıyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Mars'ta gündüz turuncu-sarı, gün batımı mavimsi",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Mars'ta hava ince ve tozlu",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Ufukta mavi soluyor",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Su kırmızı ve turuncuyu yutuyor, maviyi geri gönderiyor (Greenwich Kraliyet Müzeleri)",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Ay'da gökyüzü siyah (Greenwich Kraliyet Müzeleri)",
+          "sources": [
+            3
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "NASA",
+          "title": "Why Is the Sky Blue?",
+          "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+          "accessed": "2026-12-17T13:48:20.072Z"
+        },
+        {
+          "publisher": "İngiltere Meteoroloji Dairesi",
+          "title": "Why the sky is blue and sunsets red",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/why-is-the-sky-blue",
+          "accessed": "2026-12-17T13:48:20.075Z"
+        },
+        {
+          "publisher": "Greenwich Kraliyet Müzeleri",
+          "title": "Why is the sky blue?",
+          "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
+          "accessed": "2026-12-17T13:48:20.075Z"
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Rayleigh scattering",
+          "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
+          "accessed": "2026-12-17T13:48:20.075Z"
+        }
+      ]
+    },
+    {
+      "slug": "kahve-bir-zamanlar-neden-yasakti",
+      "category": "Günlük hayat",
+      "title": "Kahve bir zamanlar neden yasaktı?",
+      "summary": "Sabah içtiğin fincanın arkasında uykusuz dervişler, kapatılan dükkânlar ve 500 yıllık bir tartışma var.",
+      "minutes": 3,
+      "intro": [
+        "Sabah ilk kahveni içmeden konuşmak istemeyenlerden olabilirsin. Ya da misafir gelince cezveyi ocağa koyanlardan. Kahve o kadar sıradan ki bir geçmişi olduğu aklımıza bile gelmiyor.",
+        "Oysa bir zamanlar kahve içmek tartışmalı bir işti. Kahvehaneler kapatıldı, yasaklar kondu. Bir fincan içecek insanları neden bu kadar korkuttu?"
+      ],
+      "sections": [
+        {
+          "heading": "Önce uyanık kalmak içindi",
+          "paragraphs": [
+            "Yabani kahve bitkisi Etiyopya'dan geliyor. Ama onu bugünkü gibi bir içecek hâline getiren yer, Kızıldeniz'in karşı kıyısındaki Yemen. 15. yüzyılda oradaki dervişler kahveyi gece ibadetlerinde uyanık kalmak için içiyordu.",
+            "Bir de meşhur keçi hikâyesi var. Güya Kaldi adlı bir çoban, kırmızı meyveleri yiyen keçilerinin coştuğunu görüp kahveyi keşfetmiş. Güzel hikâye ama Wikipedia'ya göre Kaldi adı, 20. yüzyılda sonradan eklenmiş gibi görünüyor. Yani bunu masal olarak sevmek daha doğru."
+          ]
+        },
+        {
+          "heading": "İstanbul kahveyle tanışıyor",
+          "paragraphs": [
+            "Kahve 16. yüzyılın başlarında Mekke'ye ve Kahire'ye, ortalarına doğru da İstanbul'a ulaştı. Kentin ilk kahvehaneleri için eski kaynaklar 1553 ile 1555 arasını gösteriyor. Wikipedia'nın tarihçi Peçevi'den aktardığına göre açanlar biri Halepli, biri Şamlı iki tüccardı. Yer ise Tahtakale.",
+            "Kahvehane o zamanlar yepyeni bir fikirdi. İnsanlar evin, caminin ve dükkânın dışında oturup sohbet edebilecekleri bir yer bulmuştu. TDV İslam Ansiklopedisi'nin aktardığına göre aynı yüzyılın sonuna doğru İstanbul'daki kahvehane sayısı 600'ü bulmuştu.",
+            "Talep o kadar büyüktü ki kahve yetmiyordu. Aynı kaynağa göre kıtlık zamanlarında kahve yerine leblebi, nohut, hatta kuru kestane kavrulup kullanılıyordu. Yani \"kahve bulamadım, nohut kahvesi içiyorum\" demek o günlerin gerçeğiydi."
+          ]
+        },
+        {
+          "heading": "Korkutan şey kahve değil, sohbetti",
+          "paragraphs": [
+            "İtirazlar da gecikmedi. Wikipedia'ya göre Mekke'de 1511'de yasaklandı. Bazı din adamları kahveyi sarhoşluk veren bir şey gibi gördü. Çoğunluk ise içilmesinde sakınca bulmadı.",
+            "Asıl mesele fincanın içindeki değil, çevresindekilerdi. Kahvehanede insanlar bir araya geliyor, konuşuyor, haber alıyordu. TDV İslam Ansiklopedisi, buraların bazen halkın isyana kışkırtıldığı yerler olduğunu da yazıyor. Yöneticilerin gözünden bakınca korkunun sebebi anlaşılıyor.",
+            "En sert yasak 1633'te, IV. Murad zamanında geldi. TDV İslam Ansiklopedisi'ne göre İstanbul'un önemli bir bölümünü etkileyen bir yangının suçu, kahvehanelerde tütün içenlere yüklendi. Bütün Osmanlı şehirlerinde kahvehaneler kapatıldı. Yasak kalıcı olmadı. İnsanlar kahveden vazgeçmedi."
+          ]
+        },
+        {
+          "heading": "Yemen'den bütün dünyaya",
+          "paragraphs": [
+            "Uzun süre dünyanın kahvesi Yemen'den geldi. Wikipedia'ya göre 17. yüzyılın sonuna kadar dışarıya açılan tek kapı, Yemen'in Moka limanıydı. Liman zamanla kahvenin kendisiyle anılır olmuş.",
+            "Sonra Avrupalılar kahveyi sömürgelerinde yetiştirmeye başladı. Yeni kahve daha ucuzdu ve Yemen'inkini gölgede bıraktı. Wikipedia'ya göre Brezilya 1852'den beri dünyanın en büyük üreticisi."
+          ]
+        },
+        {
+          "heading": "Bir kelimenin yolculuğu",
+          "paragraphs": [
+            "Kahve 17. yüzyılda Avrupa'ya yayıldı ve adını da yanında götürdü. Wikipedia'ya göre İngilizcedeki \"coffee\", Fransızcadaki \"café\" ve İtalyancadaki \"caffè\" hep Türkçedeki \"kahve\"den geliyor. Biz de kelimeyi Arapçadan almışız.",
+            "Türk kahvesi 2013'te UNESCO'nun kültür mirası listesine girdi. UNESCO'nun anlatımında içeceğin kendisi kadar çevresindekiler de var: dost sohbeti, nişan törenleri, bayramlar, fal."
+          ]
+        }
+      ],
+      "closing": [
+        "Kahvenin hikâyesinde tanıdık bir şey var. İnsanların bir araya gelip konuştuğu her yeni yer, önce birilerini tedirgin ediyor. Dün kahvehaneydi. Bugün benzer tartışmaları internet için yapıyoruz.",
+        "Bir dahaki fincanında aklında olsun: Birine \"gel bir kahve içelim\" dediğinde aslında kahveden söz etmiyorsun. 500 yıldır da öyleydi."
+      ],
+      "claims": [
+        {
+          "statement": "Kahve Yemen'de içecek oldu; dervişler uyanık kalmak için içiyordu",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Bitki Etiyopya (Habeşistan) kökenli",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kaldi adı 20. yüzyılda eklenmiş görünüyor (Wikipedia)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "16. yüzyılda Mekke, Kahire, İstanbul",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kıtlıkta leblebi ve nohut kullanılıyordu (TDV)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Moka tek kapıydı, ad kahveyle özdeşleşti; Brezilya 1852'den beri birinci (Wikipedia)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Yeni kahve daha ucuzdu ve Yemen kahvesini unutturdu",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "İlk kahvehaneler 1553-1555; Halepli ve Şamlı iki tüccar, Tahtakale (Peçevi)",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "İstanbul'da 600 dolayında kahvehane (TDV)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Mekke'de 1511'de yasaklandı",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kimileri sarhoş edici saydı, çoğunluk sakınca görmedi (TDV)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Kahvehanelerde halk bazen isyana kışkırtıldı (TDV)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "IV. Murad 1633'te yangın sonrası bütün şehirlerde kapattı; sonra kaldırıldı (TDV)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "17. yüzyılda Avrupa'ya yayıldı",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Coffee kelimesi Osmanlı Türkçesinden, o da Arapçadan (Wikipedia)",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Türk kahvesi 2013'te UNESCO listesinde (UNESCO)",
+          "sources": [
+            3
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "TDV İslam Ansiklopedisi",
+          "title": "KAHVE - TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/kahve",
+          "accessed": "2026-12-17T13:48:20.621Z"
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "History of coffee",
+          "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+          "accessed": "2026-12-17T13:48:20.621Z"
+        },
+        {
+          "publisher": "UNESCO",
+          "title": "Turkish coffee culture and tradition - UNESCO Intangible Cultural Heritage",
+          "url": "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645",
+          "accessed": "2026-12-17T13:48:20.621Z"
+        }
+      ]
+    },
+    {
+      "slug": "ayasofyanin-kubbesi-nasil-ayakta-kaldi",
+      "category": "Tarih",
+      "title": "Ayasofya'nın kubbesi nasıl ayakta kaldı?",
+      "summary": "Yaklaşık 1500 yıllık bir yapı, sayısız deprem ve onu kurtarmaya çalışan mimarlar. Sultanahmet'teki o dev kubbenin hikâyesi.",
+      "minutes": 3,
+      "intro": [
+        "Ayasofya'ya ilk kez giren hemen herkes aynı şeyi yapar: Başını kaldırıp susar. Üstünde, sanki hiçbir yere dayanmadan duran kocaman bir kubbe vardır.",
+        "Ama o kubbe her zaman orada durmadı. Yapıldıktan kısa süre sonra çöktü. Sonra yeniden yapıldı, çatladı, yine onarıldı. Ayasofya'nın bugün ayakta olması biraz şans, biraz da yüzyıllar süren bir inat."
+      ],
+      "sections": [
+        {
+          "heading": "İki kilise yandı, üçüncüsü geldi",
+          "paragraphs": [
+            "Bugün gördüğümüz yapı, aynı yere yapılan üçüncü kilise. İlk ikisi ayaklanmalarda yandı. İkincisi 532 yılında, Nika ayaklanması denen büyük isyanda yok oldu.",
+            "Bizans İmparatoru I. Justinianus, yerine öncekilerden çok daha büyüğünü istedi. İşi alanlar Anadolulu iki isimdi: Aydınlı Anthemios ve Miletli Isidoros. İkisi de aslında matematik ve geometriyle uğraşıyordu.",
+            "İnşaat inanılmaz hızlı bitti. 532'de başladı, 537'de kapılar açıldı. Sırrı biraz da hazır malzemede. Sütunların bir bölümü Efes'teki Artemis Tapınağı gibi daha eski yapılardan getirildi. Yani Ayasofya'nın içinde, ondan çok daha yaşlı parçalar var."
+          ]
+        },
+        {
+          "heading": "Kare bir odaya yuvarlak çatı",
+          "paragraphs": [
+            "Yuvarlak bir kubbeyi yuvarlak duvarların üstüne koymak kolaydır. Ama mimarlar onu kare bir alanın üstüne oturtmak istiyordu. Kare ile daire birbirine değmez, köşelerde boşluk kalır.",
+            "Çözüm, köşelere yelkene benzeyen kavisli üçgenler koymak oldu. Mimarlıkta buna pandantif deniyor. Bu üçgenler kubbenin ağırlığını alıp dört büyük ayağa indiriyor. Ayasofya, bu yöntemi böyle büyük ölçekte kullanan ilk yapılardan.",
+            "TDV İslam Ansiklopedisi, o çapta bir yapıyı bu kadar büyük bir kubbeyle örtmenin büyük cesaret olduğunu yazıyor. Hemen ardından da ekliyor: Yapı bu ağırlığı çok zor taşıyordu."
+          ]
+        },
+        {
+          "heading": "558'de gelen çöküş",
+          "paragraphs": [
+            "Depremler kubbeyi yordu. 7 Mayıs 558'de, açılıştan yalnızca 21 yıl sonra kubbe çöktü. Kaynaklar tamamının mı yoksa yalnızca doğu tarafının mı yıkıldığı konusunda ayrılıyor.",
+            "Onarım, ilk mimarlardan birinin yeğenine verildi. Onun adı da Isidoros'tu. Dersini almıştı: Yeni kubbeyi eskisinden yaklaşık 6 metre daha yüksek yaptı. Yapı 562'de yeniden açıldı.",
+            "Hikâye burada bitmedi. TDV İslam Ansiklopedisi'ne göre kubbenin bir kısmı 986 depreminde yine çöktü. Bu kez onarımı Ermeni mimar Tiridat yaptı ve iş 6 yıl sürdü. 1346'da bir parça daha düştü. O sırada Bizans iyice yoksullaşmıştı, onarım parası halktan toplanan yardımla bulundu."
+          ]
+        },
+        {
+          "heading": "Sinan'ın koltuk değnekleri",
+          "paragraphs": [
+            "1453'te İstanbul'u alan Fatih Sultan Mehmed, yapıyı camiye çevirdi. Yüz yıldan biraz fazla zaman sonra bina yine yorgunluk belirtileri gösteriyordu. Bu kez işin başında Mimar Sinan vardı.",
+            "Sinan, dışarıdan duvarlara yaslanan dev destekler ekledi. Bunlara payanda deniyor. Koltuk değneği gibi düşünebilirsin. Bugün Ayasofya'ya dışarıdan bakınca gördüğün o kaba, ağır kütlelerin bir bölümü onun işi. Pek zarif durmuyorlar ama yapının hâlâ ayakta olmasında payları büyük."
+          ]
+        },
+        {
+          "heading": "Sıvanın altındaki resimler",
+          "paragraphs": [
+            "Duvarlarda, minik renkli taşlardan yapılmış eski resimler de var. Bunlara mozaik deniyor. TDV İslam Ansiklopedisi'ne göre cami döneminde üzerleri yavaş yavaş örtüldü ve 18. yüzyılda hepsi gözden kayboldu.",
+            "1847'de Sultan Abdülmecid büyük bir onarım başlattı. İşin başındaki İsviçreli mimar Fossati, sıvaları açınca mozaiklerle karşılaştı ve resimlerini çizdi. Bugün bazıları görünüyor. Aynı kaynak, bir bölümünün belki hâlâ sıvanın altında durduğunu yazıyor."
+          ]
+        }
+      ],
+      "closing": [
+        "Ayasofya kilise oldu, cami oldu, 1935'te müze oldu, 2020'de yeniden cami oldu. Bu değişikliklerin her biri çok konuşuldu. Daha az konuşulan şey ise onu her dönemde birilerinin onarmış olması.",
+        "Onu yapanlar da kurtaranlar da farklı dinlerden, farklı dillerden insanlardı. Çoğunun tek ortak noktası, o kubbenin yıkılmasına gönüllerinin razı olmamasıydı. Bir dahaki ziyaretinde kubbeye baktıktan sonra dışarı çık ve o kaba desteklere de bir selam ver."
+      ],
+      "claims": [
+        {
+          "statement": "Kubbe 7 Mayıs 558'de çöktü",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Aynı yere yapılan üçüncü kilise; ilk ikisi isyanlarda yıkıldı",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Mimarlar Anthemios (Aydın) ve Isidoros (Milet)",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "532-537 arasında yapıldı",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Artemis Tapınağı'ndan sütun getirildi",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kubbe pandantiflerle taşınıyor; ilk örneklerden",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Büyük cesaret ama ağırlığı zor taşıyordu (TDV)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Yeğen Isidoros kubbeyi 6,25 metre yükseltti; 562'de açıldı",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Sonraki depremlerde de parça düştü",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Mozaikler örtüldü, Fossati 1847'de açıp çizdi (TDV)",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "1453'te camiye çevrildi",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Mimar Sinan payanda ekledi",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "1935 müze, 2020 cami",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "TDV İslam Ansiklopedisi",
+          "title": "AYASOFYA - TDV İslâm Ansiklopedisi",
+          "url": "https://islamansiklopedisi.org.tr/ayasofya",
+          "accessed": "2026-12-17T13:48:21.995Z"
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Ayasofya",
+          "url": "https://tr.wikipedia.org/wiki/Ayasofya",
+          "accessed": "2026-12-17T13:48:21.995Z"
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Hagia Sophia",
+          "url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+          "accessed": "2026-12-17T13:48:21.995Z"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "category": "Türkiye",
+      "title": "İstanbul'un yeni metrosu hafta sonu açılıyor",
+      "text": "M12 Ümraniye-Ataşehir-Göztepe hattı 19 Aralık'ta hizmete giriyor. Yılbaşına kadar ücretsiz olacak.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "M12 Ümraniye-Ataşehir-Göztepe metrosu yılbaşına kadar ücretsiz",
+          "url": "https://www.ntv.com.tr/turkiye/m12-umraniye-atasehir-goztepe-metrosu-yilbasina-kadar-ucretsiz-1755942",
+          "published": "2026-12-17T08:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Türkiye en çok turist çeken 4. ülke oldu",
+      "text": "Birleşmiş Milletler'in turizm kurumuna göre 2025'te 62 milyon yabancı turist geldi. İlk üçte Fransa, İspanya ve ABD var.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Türkiye turizmde dünya dördüncüsü",
+          "url": "https://www.haberturk.com/ekonomi/turkiye-turizmde-dunya-dorduncusu-3935762",
+          "published": "2026-12-17T12:48:52.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Taksilerde fiş dönemi başlıyor",
+      "text": "25 Aralık'tan itibaren taksilerde mali cihaz zorunlu. Ücret taksimetreden cihaza kendiliğinden geçecek, nakit de kart da ödesen belgesi olacak.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Taksilerde yeni dönem: Mali cihaz ve yeni vergi sistemi",
+          "url": "https://www.trthaber.com/haber/turkiye/taksilerde-yeni-donem-mali-cihaz-ve-yeni-vergi-sistemi-966930.html",
+          "published": "2026-12-17T09:27:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "20 il için kuvvetli kar uyarısı var",
+      "text": "Meteoroloji 17-23 Aralık tahminini yayımladı. 5 ilde okullar tatil edildi.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "20 ilde kuvvetli kar uyarısı. İşte kar beklenen iller",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-20-ilde-kuvvetli-kar-uyarisi-iste-kar-beklenen-iller-1755922",
+          "published": "2026-12-17T07:25:49.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "İstanbul'un barajları toparlandı",
+      "text": "Doluluk yüzde 77,18'e çıktı. Uzmanlar yine de bunun yanıltıcı olabileceğini söylüyor ve suyu dikkatli kullanmamızı istiyor.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "İstanbul barajları neredeyse doldu ancak uzmanlar uyarıyor. \"Bu seviyeler yanıltmasın\"",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-istanbul-barajlari-neredeyse-doldu-ancak-uzmanlar-uyariyor-bu-seviyeler-yaniltmasin-1755941",
+          "published": "2026-12-17T08:06:31.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Yollarda 515 binden fazla elektrikli otomobil var",
+      "text": "Sayı bir yılda yüzde 47,7 arttı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Elektrikli otomobil sayısı 515 bini aştı",
+          "url": "https://www.haberturk.com/ekonomi/turkiye-yollarindaki-elektrikli-otomobil-sayisi-515-bini-asti-3935690",
+          "published": "2026-12-17T09:32:22.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Trafiğe kayıtlı elektrikli otomobil sayısı 515 bini aştı",
+          "url": "https://www.trthaber.com/haber/ekonomi/trafige-kayitli-elektrikli-otomobil-sayisi-515-bini-asti-966928.html",
+          "published": "2026-12-17T09:24:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Türkiye yollarındaki elektrikli otomobil sayısı 515 bini aştı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-yollarindaki-elektrikli-otomobil-sayisi-515-bini-asti/4162266",
+          "published": "2026-12-17T08:02:12.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Sahte indirimlere 47 milyon liradan fazla ceza",
+      "text": "Reklam Kurulu bu yıl 159 dosyada indirim reklamlarının kurallara uymadığına karar verdi ve reklamları durdurdu.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Aldatıcı indirim reklamlarına 47 milyon lirayı aşan ceza",
+          "url": "https://www.trthaber.com/haber/ekonomi/aldatici-indirim-reklamlarina-47-milyon-lirayi-asan-ceza-966879.html",
+          "published": "2026-12-17T05:41:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Mevzuata aykırı indirimli satış reklamlarına yıl başından beri 47 milyon lirayı aşan ceza",
+          "url": "https://www.aa.com.tr/tr/ekonomi/mevzuata-aykiri-indirimli-satis-reklamlarina-yil-basindan-beri-47-milyon-lirayi-asan-ceza/4162156",
+          "published": "2026-12-17T06:30:43.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "KPSS tercihleri başladı",
+      "text": "Bazı kamu kurumlarının kadroları için adaylar tercihlerini ÖSYM'ye yapıyor.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Bazı kamu kurum ve kuruluşlarının kadrolarına yerleştirmeler için KPSS tercihleri başladı",
+          "url": "https://www.aa.com.tr/tr/gundem/bazi-kamu-kurum-ve-kuruluslarinin-kadrolarina-yerlestirmeler-icin-kpss-tercihleri-basladi/4162719",
+          "published": "2026-12-17T12:21:32.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Bazı kamu kurum ve kuruluşlarının kadrolarına yerleştirmeler için KPSS tercihleri başladı",
+          "url": "https://www.haberturk.com/gundem/bazi-kamu-kurum-ve-kuruluslarinin-kadrolarina-yerlestirmeler-icin-kpss-tercihleri-basladi-3935759",
+          "published": "2026-12-17T12:51:43.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Ankara-Kırıkkale yolu 43 dakikaya inecek",
+      "text": "Ankara-Kırıkkale-Delice Otoyolu'nun yüzde 67'si tamamlandı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Kırıkkale-Ankara arası 43 dakikaya inecek",
+          "url": "https://www.haberturk.com/ekonomi/42-ili-ilgilendiren-karar-kirikkale-ankara-arasi-43-dakikaya-inecek-3935733",
+          "published": "2026-12-17T12:11:51.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "42 ili birbirine bağlayacak: Yolculuk süresi 43 dakikaya düşecek",
+          "url": "https://www.sozcu.com.tr/42-ili-birbirine-baglayacak-yolculuk-suresi-43-dakikaya-dusecek-p390443",
+          "published": "2026-12-17T10:57:25.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "AnkaraKırıkkaleDelice Otoyolu Projesi'nde gerçekleşme oranı yüzde 67'ye ulaştı",
+          "url": "https://www.trthaber.com/haber/ekonomi/ankara-kirikkale-delice-otoyolu-projesinde-gerceklesme-orani-yuzde-67ye-ulasti-966937.html",
+          "published": "2026-12-17T10:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Sigortasız moped muayeneye alınmayacak",
+      "text": "Kural 1 Ocak 2027'de başlıyor ve en az 1,5 milyon mopedi ilgilendiriyor.",
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "Motorlu bisiklet muayenesinde sigorta aranacak",
+          "url": "https://shiftdelete.net/motorlu-bisiklet-muayenesi-trafik-sigortasi-kontrolu-tuvturk",
+          "published": "2026-12-17T08:09:30.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "İstanbul'un havası geçen yıldan temiz",
+      "text": "İTÜ'nün çalışmasına göre kasımda hava kirliliği bir yıl öncesine göre yüzde 38 azaldı. En büyük düşüş Bağcılar'da.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "İstanbul'da hava kirliliği azaldı: İşte en temiz ve en kirli ilçeler",
+          "url": "https://www.trthaber.com/haber/cevre/istanbulda-hava-kirliligi-azaldi-iste-en-temiz-ve-en-kirli-ilceler-966762.html",
+          "published": "2026-12-16T08:41:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Milli Savunma Bakanlığı'ndan F-35 açıklaması",
+      "text": "Bakanlık ABD ile görüşmelerin sürdüğünü, uçakların ne zaman geleceğinin bu görüşmelere göre belli olacağını söyledi.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "MSB: F35'lerin teslimat takvimi süreç ve tedarik görüşmeleri neticesinde şekillenecek",
+          "url": "https://www.trthaber.com/haber/gundem/msb-f-35lerin-teslimat-takvimi-surec-ve-tedarik-gorusmeleri-neticesinde-sekillenecek-966917.html",
+          "published": "2026-12-17T09:00:00.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "MSB'den S-400, CAATSA, F-35 ve F-16 açıklaması",
+          "url": "https://www.haberturk.com/gundem/son-dakika-msb-den-s-400-caatsa-f-35-ve-f-16-aciklamasi-3935682",
+          "published": "2026-12-17T09:15:30.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "MSB'den F-35 açıklaması. \"ABD ile temaslar sürüyor\"",
+          "url": "https://www.ntv.com.tr/turkiye/msbden-f-35-aciklamasi-abd-ile-temaslar-suruyor-1755965",
+          "published": "2026-12-17T09:35:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Denizli'de 2 bin yıllık koku şişesi bulundu",
+      "text": "Şişe, Honaz'daki Kolossai Antik Kenti'nde yapılan kazılarda ortaya çıktı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Denizli'de 2 bin yıllık keşif",
+          "url": "https://www.haberturk.com/yasam/kolossai-antik-kenti-nde-2-bin-yillik-koku-sisesi-bulundu-3935707",
+          "published": "2026-12-17T12:17:34.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Denizli'de bulundu. 2 bin yıllık koku şişesinin gizemi çözüldü",
+          "url": "https://www.ntv.com.tr/yasam/denizlide-bulundu-2-bin-yillik-koku-sisesinin-gizemi-cozuldu-1755989",
+          "published": "2026-12-17T11:50:23.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Çanakkale'nin batıklarını dalmadan gezebilirsin",
+      "text": "Çanakkale Onsekiz Mart Üniversitesi'ndeki sanal müze, savaştan kalan batıkları sanal gerçeklik gözlüğüyle gösteriyor.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Çanakkale Savaşları'nın batıkları sanal gerçeklikle keşfediliyor",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/canakkale-savaslarinin-batiklari-sanal-gerceklikle-kesfediliyor/4160969",
+          "published": "2026-12-16T08:45:23.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Konut fiyatları daha yavaş artıyor",
+      "text": "Kasımda yıllık artış yüzde 19,5 oldu. Bu, son 6,5 yılın en düşüğü.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Konut fiyatlarındaki artış 6,5 senenin en düşük seviyesinde",
+          "url": "https://www.trthaber.com/haber/ekonomi/konut-fiyatlarindaki-artis-65-senenin-en-dusuk-seviyesinde-966916.html",
+          "published": "2026-12-17T08:26:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Konut fiyatlarındaki yıllık artış 6,5 senenin en düşüğünde",
+          "url": "https://www.aa.com.tr/tr/ekonomi/konut-fiyatlarindaki-yillik-artis-6-5-senenin-en-dusugunde/4162314",
+          "published": "2026-12-17T08:30:07.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Konut fiyatlarında reel düşüş sürüyor",
+          "url": "https://www.haberturk.com/ekonomi/konut-fiyatlarinda-reel-dusus-suruyor-3935317",
+          "published": "2026-12-17T10:00:08.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Avrupa'da 100 avroluk sepet Türkiye'de 53 avro",
+      "text": "Bu, 2025 fiyatlarını karşılaştıran bir hesap. Yani aynı ürünler Türkiye'de daha ucuz, ama hesap maaşları göstermiyor.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "AB'de 100 avroluk sepet Türkiye'de 53 avroya doluyor",
+          "url": "https://www.aa.com.tr/tr/ekonomi/abde-100-avroluk-sepet-turkiyede-53-avroya-doluyor/4162599",
+          "published": "2026-12-17T10:50:34.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "AB'de 100 Euro'luk sepet Türkiye'de 53 Euro'ya doluyor",
+          "url": "https://www.haberturk.com/ekonomi/ab-de-100-euro-luk-sepet-turkiye-de-53-euro-ya-doluyor-3935747",
+          "published": "2026-12-17T12:47:53.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Avrupa Merkez Bankası faizi artırdı",
+      "text": "Mevduat faizi yüzde 2,75'e çıktı. Sebep, enerji fiyatlarıyla birlikte artan enflasyon.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Avrupa Merkez Bankası, piyasa beklentileri doğrultusunda 3 temel politika faizini 25 baz puan artırdı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/avrupa-merkez-bankasi-piyasa-beklentileri-dogrultusunda-3-temel-politika-faizini-25-baz-puan-artirdi/4162807",
+          "published": "2026-12-17T13:21:41.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Avrupa Merkez Bankası'ndan faiz artırımı",
+          "url": "https://www.haberturk.com/ekonomi/avrupa-merkez-bankasi-ndan-faiz-artirimi-3935767",
+          "published": "2026-12-17T13:18:52.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Avrupa Merkez Bankası'ndan yılın son toplantısında faiz artışı kararı",
+          "url": "https://www.bloomberght.com/avrupa-merkez-bankasi-ndan-yilin-son-toplantisinda-faiz-artisi-karari-3798059",
+          "published": "2026-12-17T13:06:31.000Z"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "European Central Bank follows Fed with interest rate hike",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "published": "2026-12-17T13:24:48.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "İngiltere faize dokunmadı",
+      "text": "Faiz yüzde 4'te kaldı. 5 üye \"kalsın\", 4 üye \"artsın\" dedi. Şubatta artış gelebilir.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "İngiltere Merkez Bankası politika faizini yüzde 4'te sabit bıraktı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/ingiltere-merkez-bankasi-politika-faizini-yuzde-4te-sabit-birakti/4162698",
+          "published": "2026-12-17T12:03:18.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+          "published": "2026-12-17T12:18:37.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "İngiltere Merkez Bankası faize dokunmadı",
+          "url": "https://www.haberturk.com/ekonomi/ingiltere-merkez-bankasi-faize-dokunmadi-3935740",
+          "published": "2026-12-17T12:53:48.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Avrupa kendi malına öncelik vermek istiyor",
+      "text": "\"Made in EU\" kuralları için Avrupa Parlamentosu görüşmelerin başlamasını onayladı. Kural henüz kesinleşmedi.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Avrupa Parlamentosu'ndan 'Made in EU' onayı",
+          "url": "https://www.haberturk.com/ekonomi/avrupa-parlamentosu-ndan-made-in-eu-onayi-3935726",
+          "published": "2026-12-17T12:26:08.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Avrupa Parlamentosu 'Made in Europe' tasarısını kabul etti",
+          "url": "https://www.sozcu.com.tr/avrupa-parlamentosu-made-in-europe-tasarisini-kabul-etti-p390452",
+          "published": "2026-12-17T11:57:20.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "AP, 'Made in Europe' için müzakere yetkisini onayladı",
+          "url": "https://www.bloomberght.com/ap-made-in-europe-duzenlemesine-onay-verdi-3798032",
+          "published": "2026-12-17T11:27:48.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Türk salçası 131 ülkeye gidiyor",
+      "text": "Domates salçası ocak-kasım arasında 199 milyon dolar kazandırdı. Geçen yıla göre yüzde 12 artış var.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Türk salçası 131 ülkenin mutfağında: 199 milyon dolarlık gelir",
+          "url": "https://www.trthaber.com/haber/ekonomi/turk-salcasi-131-ulkenin-mutfaginda-199-milyon-dolarlik-gelir-966740.html",
+          "published": "2026-12-16T07:21:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Yeni çıkanlar",
+      "title": "YouTube'da televizyona video sıralayabileceksin",
+      "text": "Yalnızca ücretli Premium üyeler için. Yeni uygulama simgeleri de geldi.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "YouTube Premium'a yepyeni özellikler geldi",
+          "url": "https://www.donanimhaber.com/youtube-premium-a-yepyeni-ozellikler-geldi--214315",
+          "published": "2026-12-17T12:28:00.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "YouTube Premium subscribers can now add videos to the queue from their TVs",
+          "url": "https://www.androidauthority.com/youtube-premium-perks-queue-tv-app-3747309/",
+          "published": "2026-12-16T18:35:47.000Z"
+        },
+        {
+          "publisher": "9to5Google",
+          "title": "YouTube brings video queues to TV but only for Premium users",
+          "url": "https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/",
+          "published": "2026-12-16T16:03:25.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Yeni çıkanlar",
+      "title": "YouTube Music'te bir şarkıyı birden çok listeye ekleyebilirsin",
+      "text": "Favori şarkın için tek bir liste seçmek zorunda değilsin.",
+      "sources": [
+        {
+          "publisher": "Android Authority",
+          "title": "YouTube Music finally lets you save a song to multiple playlists at once",
+          "url": "https://www.androidauthority.com/youtube-music-save-to-multiple-playlists-3747596/",
+          "published": "2026-12-17T10:07:33.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Yeni çıkanlar",
+      "title": "Google'da 3 sayfadan sonrası için giriş şart",
+      "text": "Hesabınla giriş yapmadan arama yapıyorsan dördüncü sayfayı göremiyorsun. Türkiye'de de böyle.",
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "Google Arama, 4. sayfa için oturum istiyor",
+          "url": "https://shiftdelete.net/google-arama-oturum-acma-4-sayfa",
+          "published": "2026-12-17T09:18:07.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "Google Search now forces you to log in after 3 pages of results (Update: Google confirms)",
+          "url": "https://www.androidauthority.com/google-search-require-login-3747502/",
+          "published": "2026-12-17T07:47:16.000Z"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Google is limiting Search results for users who aren’t signed in",
+          "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+          "published": "2026-12-17T11:26:21.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Yeni çıkanlar",
+      "title": "App Store'da toplu abonelik geldi",
+      "text": "Bir kişi ödüyor, 100 kişiye kadar davet edebiliyor. Davet edilenler para vermiyor.",
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "App Store grup abonelikleri kullanıma açıldı",
+          "url": "https://shiftdelete.net/app-store-grup-abonelikleri-group-purchases",
+          "published": "2026-12-16T16:53:13.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "Apple, App Store'da grup aboneliklerini kullanıma sundu",
+          "url": "https://webrazzi.com/2026/12/16/apple-app-storeda-grup-aboneliklerini-kullanima-sundu/",
+          "published": "2026-12-16T09:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Yeni çıkanlar",
+      "title": "WhatsApp'a yeni yıl temaları geliyor",
+      "text": "Sohbet ekranı için iki tema var: Happy New Year ve 2027. Şimdilik Android'in deneme sürümünde.",
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "WhatsApp'a 2027 yeni yıl temaları geliyor",
+          "url": "https://shiftdelete.net/whatsapp-yeni-yil-temasi-2027-android",
+          "published": "2026-12-17T07:29:07.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Yeni çıkanlar",
+      "title": "Google notlarını müzikli podcast'e çeviriyor",
+      "text": "Gemini Notebook'un hazırladığı sesli özetlere müzik ve ses efektleri eklendi. 10 kişiye kadar konuşmacı olabiliyor.",
+      "sources": [
+        {
+          "publisher": "9to5Google",
+          "title": "Gemini Notebook rolling out Immersive Audio Overviews with music, up to 10 speakers",
+          "url": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
+          "published": "2026-12-16T18:06:43.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "Google adds music and sound effects to Gemini Notebook’s AI podcasts",
+          "url": "https://www.androidauthority.com/immersive-audio-overviews-gemini-notebook-rollout-3747370/",
+          "published": "2026-12-16T19:55:54.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Google çocuklar için 1 milyar dolar ödeyecek",
+      "text": "Yapay zekâyı anne babalara sormadan çocukların hesabında açtığı iddia ediliyordu. Artık okullar ve aileler bunu kapatabilecek.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+          "published": "2026-12-16T21:15:58.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+          "published": "2026-12-16T23:19:17.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
+          "url": "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html",
+          "published": "2026-12-16T21:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "ABD'de 4 eyalet yapay zekâ şirketlerine dava açtı",
+      "text": "OpenAI, Anthropic, Google ve Meta da listede. Eyaletler daha sıkı güvenlik kuralları istiyor.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+          "published": "2026-12-17T01:19:32.000Z"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "published": "2026-12-16T19:15:44.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+          "published": "2026-12-16T13:00:03.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Meta gençlere mola hatırlatacak",
+      "text": "ABD'de başlıyor. Anne babalar da çocuğunun akışını kısmen yönetebilecek.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Meta launches changes for teens in US following $18bn settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o",
+          "published": "2026-12-16T13:31:55.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
+          "url": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
+          "published": "2026-12-16T13:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Apple'ın pahalı gözlüğü mağazalardan kayboluyor",
+      "text": "Vision Pro, ABD'deki Apple mağazalarının çoğunda artık yok. Bloomberg'in haberine göre çalışanlar ona \"ölü ürün\" diyor.",
+      "sources": [
+        {
+          "publisher": "MacRumors",
+          "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
+          "url": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
+          "published": "2026-12-16T18:49:55.000Z"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+          "published": "2026-12-17T01:25:21.000Z"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "published": "2026-12-16T20:21:56.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "New York Times, Google ile yapay zekâ anlaşması yaptı",
+      "text": "Google, gazetenin haberlerini yapay zekâ ürünlerinde kullanabilecek.",
+      "sources": [
+        {
+          "publisher": "Webrazzi",
+          "title": "The New York Times, yapay zeka modellerinin eğitimi için Google ile içerik lisanslama anlaşması imzaladı",
+          "url": "https://webrazzi.com/2026/12/16/the-new-york-times-yapay-zeka-modellerinin-egitimi-icin-google-ile-icerik-lisanslama-anlasmasi-imzaladi/",
+          "published": "2026-12-16T13:00:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ABD merkezli The New York Times gazetesi, Google ile yapay zeka anlaşması yaptı",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-merkezli-the-new-york-times-gazetesi-google-ile-yapay-zeka-anlasmasi-yapti/4160785",
+          "published": "2026-12-16T06:31:49.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "ABD, Çin arabalarını yasaklamaya yaklaştı",
+      "text": "Senato teklifi kabul etti. Yasalaşırsa yasak en az 2042'ye kadar sürecek. Ama henüz kesin değil.",
+      "sources": [
+        {
+          "publisher": "CNBC",
+          "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+          "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+          "published": "2026-12-17T13:22:18.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "US Senate approves ban on cars made by Chinese automakers",
+          "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+          "published": "2026-12-17T03:41:54.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "ABD Senatosu Çin otomobillerine yasağı onayladı",
+          "url": "https://www.bloomberght.com/abd-senatosu-cin-otomobillerine-yasagi-onayladi-3797964",
+          "published": "2026-12-17T05:08:25.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Trump, Epstein belgeleri yasasını veto etti",
+      "text": "Yasa, daha çok belgenin açıklanmasını istiyordu. Kongre'nin vetoyu aşmak için oylama yapması bekleniyor.",
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+          "published": "2026-12-17T05:45:15.000Z"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+          "published": "2026-12-17T07:29:23.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Trump daha fazla Epstein belgesi yayımlanmasını isteyen tasarıyı son dakikada veto etti",
+          "url": "https://www.bbc.com/turkce/articles/cm3wgg13x1vwo",
+          "published": "2026-12-17T06:48:05.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Filipinler'de başkan yardımcısı görevden alındı",
+      "text": "Senato, Sara Duterte'yi kaynağını açıklayamadığı serveti yüzünden suçlu buldu. Siyaset yapması da yasaklandı.",
+      "sources": [
+        {
+          "publisher": "NPR",
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "published": "2026-12-17T10:22:33.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+          "published": "2026-12-17T09:04:16.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+          "published": "2026-12-17T11:20:14.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Birleşmiş Milletler yeni başkanını seçemiyor",
+      "text": "11. oylamadan da sonuç çıkmadı. António Guterres'in görevi yıl sonunda bitiyor.",
+      "sources": [
+        {
+          "publisher": "DW",
+          "title": "BM'de liderlik krizi: Guterres'in halefi seçilemiyor",
+          "url": "https://www.dw.com/tr/bm-de-liderlik-krizi-guterres-in-halefi-se%C3%A7ilemiyor/a-80248534",
+          "published": "2026-12-17T10:16:00.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "With time running out, UN Security Council fails to break deadlock over UN chief",
+          "url": "https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief",
+          "published": "2026-12-17T10:50:36.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Küba 700'den fazla mahkûmu serbest bırakıyor",
+      "text": "Karar, ABD'nin Küba'ya baskısının arttığı bir dönemde geldi.",
+      "sources": [
+        {
+          "publisher": "NPR",
+          "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+          "published": "2026-12-17T09:21:11.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
+          "published": "2026-12-16T17:45:34.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Fransa'ya Çin'den iki yeni panda",
+      "text": "Ziyu 4, Xingyun 3 yaşında. Beauval Hayvanat Bahçesi'nden ayrılan iki pandanın yerine geliyorlar.",
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "China to send two new pandas, Ziyu and Xingyun, to French zoo",
+          "url": "https://www.france24.com/en/france/20261217-china-to-send-two-new-pandas-ziyu-and-xingyun-to-french-zoo",
+          "published": "2026-12-17T07:56:35.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Banksy'nin yeni eseri Galler'de çıktı",
+      "text": "\"Ofis Partisi\" adlı duvar resmi, Newport'ta bir dükkânın duvarında.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Banksy'nin yeni eseri Galler'de bir dükkan duvarında ortaya çıktı",
+          "url": "https://www.bbc.com/turkce/articles/cxm2m3qn8gdzo",
+          "published": "2026-12-16T13:30:24.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Milyonlarca kral kelebeği Meksika'ya vardı",
+      "text": "Kanada'dan yola çıkıp iki ay boyunca uçtular. Kışı Meksika'da geçirecekler.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+          "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o",
+          "published": "2026-12-16T21:19:43.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Bilim",
+      "title": "Mercanlar için büyük uyarı",
+      "text": "Deniz suyu ısınıyor. Bilim insanları Avustralya, Asya ve Afrika'daki mercanların yüzde 90'dan fazlasının önümüzdeki altı ayda renk kaybedebileceğini söylüyor.",
+      "sources": [
+        {
+          "publisher": "Phys.org",
+          "title": "Scientists warn coral reefs on brink of new bleaching event",
+          "url": "https://phys.org/news/2026-12-scientists-coral-reefs-brink-event.html",
+          "published": "2026-12-17T10:21:11.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
+          "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
+          "published": "2026-12-17T02:00:14.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Bilim",
+      "title": "Evrenin en \"saf\" galaksilerinden biri bulundu",
+      "text": "Neredeyse yalnızca hidrojen ve helyumdan oluşuyor. İlk yıldızların nasıl doğduğuna dair bildiklerimizi değiştirebilir.",
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Araştırma: Gökbilimciler tesadüfen şimdiye kadar görülen en ilkel galaksiyi keşfetti",
+          "url": "https://www.cumhuriyet.com.tr/yasam/arastirma-gokbilimciler-tesadufen-simdiye-kadar-gorulen-en-ilkel-galaksiyi-kesfetti-2565705",
+          "published": "2026-12-17T09:06:00.000Z"
+        },
+        {
+          "publisher": "Wired",
+          "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
+          "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+          "published": "2026-12-17T11:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Bilim",
+      "title": "İki garip yıldız ilk kez yan yana görüldü",
+      "text": "Biri ömrünü bitirmiş bir yıldız, öteki yıldız olmayı başaramamış bir gök cismi.",
+      "sources": [
+        {
+          "publisher": "Space.com",
+          "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
+          "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
+          "published": "2026-12-17T11:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Bilim",
+      "title": "Bu ay dolunay biraz daha büyük görünecek",
+      "text": "Ay, Dünya'ya yakın bir noktadayken dolunay oluyor. Buna süper ay deniyor.",
+      "sources": [
+        {
+          "publisher": "Phys.org",
+          "title": "Before you wish on a star, check out December's supermoon",
+          "url": "https://phys.org/news/2026-12-star-december-supermoon.html",
+          "published": "2026-12-17T00:40:06.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Bilim",
+      "title": "Asteroit örneklerinde yaşamın yapı taşları çıktı",
+      "text": "NASA'nın Dünya'ya getirdiği parçalarda, canlılar için önemli olan fosforlu bileşikler bulundu.",
+      "sources": [
+        {
+          "publisher": "Space.com",
+          "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
+          "url": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
+          "published": "2026-12-16T13:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}

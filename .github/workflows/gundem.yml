@@ -1,0 +1,62 @@
+name: Gündem günlük güncelleme
+
+on:
+  schedule:
+    - cron: "23 4 * * *" # Her gün 07:23 (Türkiye). GitHub yoğunlukta geciktirebilir.
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Bugünün sayısı varsa yeniden üret
+        type: boolean
+        default: false
+
+permissions:
+  contents: write # yeni sayıyı commit'lemek için
+  pages: write # Pages derlemesini başlatmak için
+
+concurrency:
+  group: gundem
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    defaults:
+      run:
+        working-directory: gundem
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: gundem/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - name: Günün sayısını üret
+        run: npm run update -- ${{ inputs.force && '--force' || '' }}
+        env:
+          # Anahtarlar yalnızca bu adımda bulunur, siteye veya commit'e yazılmaz.
+          # Ücretsiz Gemini anahtarı varsa o kullanılır; ücretli Claude anahtarı isteğe bağlıdır.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_HELPER_MODEL: ${{ vars.GEMINI_HELPER_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+      - name: Kaydet ve yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Gündem: $(TZ=Europe/Istanbul date +%F)"
+          git pull --rebase
+          git push
+          # GITHUB_TOKEN ile atılan commit Pages'i kendiliğinden tetiklemeyebilir.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

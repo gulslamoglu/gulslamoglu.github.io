@@ -1,0 +1,192 @@
+{
+  "days": [
+    {
+      "date": "2026-12-18",
+      "news": [
+        {
+          "slug": "tiktokun-sonsuz-kaydirmasina-avrupadan-rekor-ceza",
+          "category": "Ekonomi",
+          "title": "TikTok'un sonsuz kaydırmasına Avrupa'dan rekor ceza",
+          "summary": "Avrupa Birliği, bağımlılık yaratan tasarımı nedeniyle TikTok'a 1,91 milyar euro ceza kesti. Şirketten sonsuz kaydırma ve otomatik oynatma gibi özellikleri kaldırması isteniyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "yapay-zeka-parmak-hareketinden-telefon-sifresini-buldu",
+          "category": "Teknoloji",
+          "title": "Yapay zeka parmak hareketinden telefon şifresini buldu",
+          "summary": "Yeni bir testte OpenAI'ın GPT-6.3 Astra modeli, ekranı hiç görmeden yalnızca parmak hareketlerini izleyerek telefon şifrelerini tahmin etti. Beş videonun dördünde doğru şifre ilk 10 tahmin arasında çıktı.",
+          "minutes": 1
+        },
+        {
+          "slug": "istanbul-havalimani-avrupada-yine-zirvede",
+          "category": "Türkiye",
+          "title": "İstanbul Havalimanı Avrupa'da Yine Zirvede",
+          "summary": "İstanbul Havalimanı, günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı oldu. Sabiha Gökçen Havalimanı da ilk 10 arasına girdi.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "Google, çocukların gizliliği için 1 milyar dolar ödeyecek",
+        "ABD Kongresi Trump'ın vetosunu deldi",
+        "Kredi kartı ve ihtiyaç kredilerine yapılandırma geldi",
+        "Türkiye en çok turist çeken 4. ülke oldu",
+        "Mevduat sigortası üst limiti yükseltildi",
+        "Japonya Merkez Bankası faiz artırdı",
+        "Taksilerde mali cihaz dönemi başlıyor",
+        "Sahte indirimlere 47 milyon liradan fazla ceza",
+        "Taksi bagajında binlerce sentetik hap ele geçirildi",
+        "TPAO'ya Batman'da petrol arama ruhsatı",
+        "Filipinler'de başkan yardımcısı görevden alındı",
+        "ABD Kongresi Çinli otomobilleri yasaklayan tasarıyı onayladı",
+        "Banksy'nin yeni eseri Galler'de görüldü",
+        "Milyonlarca kral kelebeği Meksika'ya ulaştı",
+        "Evrenin en saf galaksilerinden biri keşfedildi"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "news": [
+        {
+          "slug": "siri-artik-turkce-de-daha-akilli-ama-bir-siniri-var",
+          "category": "Yeni çıkanlar",
+          "title": "Siri artık Türkçe de daha akıllı, ama bir sınırı var",
+          "summary": "Yeni Siri önceki isteğini hatırlıyor ve ekranda ne olduğunu anlıyor. Çok soru sorarsan o gün için susabiliyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "photoshopa-yapay-zekayi-kapatma-dugmesi-geldi",
+          "category": "Yeni çıkanlar",
+          "title": "Photoshop'a yapay zekâyı kapatma düğmesi geldi",
+          "summary": "Yapay zekâ istemeyenler artık tek bir ayarla hepsini kapatabiliyor. Bunu isteyenlerin başında fotoğrafçılar var.",
+          "minutes": 1
+        },
+        {
+          "slug": "market-poseti-yilbasinda-1-lira-30-kurus-oluyor",
+          "category": "Türkiye",
+          "title": "Market poşeti yılbaşında 1 lira 30 kuruş oluyor",
+          "summary": "Poşetin paralı olmasına alıştık ama fiyatı neden her yıl konuşuluyor? Arkasındaki fikir paradan çok alışkanlıkla ilgili.",
+          "minutes": 1
+        },
+        {
+          "slug": "metanin-yapay-zekasi-muse-artik-video-da-yapiyor",
+          "category": "Yeni çıkanlar",
+          "title": "Meta'nın yapay zekâsı Muse artık video da yapıyor",
+          "summary": "Ne istediğini yazıyorsun, videoyu o hazırlıyor. Beğenmediğin yeri de yine yazarak değiştiriyorsun.",
+          "minutes": 1
+        },
+        {
+          "slug": "tiktoka-dev-ceza-cunku-birakmasi-cok-zor",
+          "category": "Dünya",
+          "title": "TikTok'a dev ceza: Çünkü bırakması çok zor",
+          "summary": "Avrupa Birliği, TikTok'un insanı ekrana bağladığını söylüyor. Cezası 1,91 milyar avro.",
+          "minutes": 1
+        },
+        {
+          "slug": "yapay-zeka-parmagini-izleyip-telefon-sifreni-bulabilir-mi",
+          "category": "Teknoloji",
+          "title": "Yapay zekâ, parmağını izleyip telefon şifreni bulabilir mi?",
+          "summary": "Küçük bir deneyde 5 videonun 4'ünde bulmuş. Korkutucu görünüyor ama ortada cevapsız sorular var.",
+          "minutes": 1
+        },
+        {
+          "slug": "nasanin-yeni-teleskobu-roman-ne-ise-yariyor",
+          "category": "Bilim",
+          "title": "NASA'nın yeni teleskobu Roman ne işe yarıyor?",
+          "summary": "Uzaya yeni bir göz gönderildi. Görevi, gökyüzünün çok büyük bir bölümüne birden bakmak.",
+          "minutes": 1
+        },
+        {
+          "slug": "lg-televizyonlar-test-edildigini-anlayip-daha-iyi-goruntu-veriyormus",
+          "category": "Teknoloji",
+          "title": "LG televizyonlar test edildiğini anlayıp daha iyi görüntü veriyormuş",
+          "summary": "Sınavda öğretmeni görünce düzelen öğrenci gibi. LG ise hile yaptığını kabul etmiyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "avrupanin-en-yogun-havalimani-istanbulda",
+          "category": "Türkiye",
+          "title": "Avrupa'nın en yoğun havalimanı İstanbul'da",
+          "summary": "Günde ortalama 1.318 uçuş. Paris, Madrid ve Londra geride kaldı, üstelik aradaki fark sandığın kadar büyük değil.",
+          "minutes": 1
+        },
+        {
+          "slug": "avrupa-ve-hindistan-birbirine-daha-ucuza-mal-satacak",
+          "category": "Ekonomi",
+          "title": "Avrupa ve Hindistan birbirine daha ucuza mal satacak",
+          "summary": "Büyük bir ticaret anlaşması imzalandı. Başlaması için bir onay daha gerekiyor.",
+          "minutes": 1
+        }
+      ],
+      "blog": [
+        {
+          "slug": "gokyuzu-neden-mavi",
+          "category": "Bilim",
+          "title": "Gökyüzü neden mavi?",
+          "summary": "Her çocuğun sorduğu, çoğu yetişkinin cevaplayamadığı soru. Cevabın içinde gökkuşağı, deniz dalgaları ve Mars var.",
+          "minutes": 3
+        },
+        {
+          "slug": "kahve-bir-zamanlar-neden-yasakti",
+          "category": "Günlük hayat",
+          "title": "Kahve bir zamanlar neden yasaktı?",
+          "summary": "Sabah içtiğin fincanın arkasında uykusuz dervişler, kapatılan dükkânlar ve 500 yıllık bir tartışma var.",
+          "minutes": 3
+        },
+        {
+          "slug": "ayasofyanin-kubbesi-nasil-ayakta-kaldi",
+          "category": "Tarih",
+          "title": "Ayasofya'nın kubbesi nasıl ayakta kaldı?",
+          "summary": "Yaklaşık 1500 yıllık bir yapı, sayısız deprem ve onu kurtarmaya çalışan mimarlar. Sultanahmet'teki o dev kubbenin hikâyesi.",
+          "minutes": 3
+        }
+      ],
+      "briefs": [
+        "İstanbul'un yeni metrosu hafta sonu açılıyor",
+        "Türkiye en çok turist çeken 4. ülke oldu",
+        "Taksilerde fiş dönemi başlıyor",
+        "20 il için kuvvetli kar uyarısı var",
+        "İstanbul'un barajları toparlandı",
+        "Yollarda 515 binden fazla elektrikli otomobil var",
+        "Sahte indirimlere 47 milyon liradan fazla ceza",
+        "KPSS tercihleri başladı",
+        "Ankara-Kırıkkale yolu 43 dakikaya inecek",
+        "Sigortasız moped muayeneye alınmayacak",
+        "İstanbul'un havası geçen yıldan temiz",
+        "Milli Savunma Bakanlığı'ndan F-35 açıklaması",
+        "Denizli'de 2 bin yıllık koku şişesi bulundu",
+        "Çanakkale'nin batıklarını dalmadan gezebilirsin",
+        "Konut fiyatları daha yavaş artıyor",
+        "Avrupa'da 100 avroluk sepet Türkiye'de 53 avro",
+        "Avrupa Merkez Bankası faizi artırdı",
+        "İngiltere faize dokunmadı",
+        "Avrupa kendi malına öncelik vermek istiyor",
+        "Türk salçası 131 ülkeye gidiyor",
+        "YouTube'da televizyona video sıralayabileceksin",
+        "YouTube Music'te bir şarkıyı birden çok listeye ekleyebilirsin",
+        "Google'da 3 sayfadan sonrası için giriş şart",
+        "App Store'da toplu abonelik geldi",
+        "WhatsApp'a yeni yıl temaları geliyor",
+        "Google notlarını müzikli podcast'e çeviriyor",
+        "Google çocuklar için 1 milyar dolar ödeyecek",
+        "ABD'de 4 eyalet yapay zekâ şirketlerine dava açtı",
+        "Meta gençlere mola hatırlatacak",
+        "Apple'ın pahalı gözlüğü mağazalardan kayboluyor",
+        "New York Times, Google ile yapay zekâ anlaşması yaptı",
+        "ABD, Çin arabalarını yasaklamaya yaklaştı",
+        "Trump, Epstein belgeleri yasasını veto etti",
+        "Filipinler'de başkan yardımcısı görevden alındı",
+        "Birleşmiş Milletler yeni başkanını seçemiyor",
+        "Küba 700'den fazla mahkûmu serbest bırakıyor",
+        "Fransa'ya Çin'den iki yeni panda",
+        "Banksy'nin yeni eseri Galler'de çıktı",
+        "Milyonlarca kral kelebeği Meksika'ya vardı",
+        "Mercanlar için büyük uyarı",
+        "Evrenin en \"saf\" galaksilerinden biri bulundu",
+        "İki garip yıldız ilk kez yan yana görüldü",
+        "Bu ay dolunay biraz daha büyük görünecek",
+        "Asteroit örneklerinde yaşamın yapı taşları çıktı"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "gundem",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "test": "node --test scripts/test.mjs",
+    "rates": "node scripts/rates.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "@mozilla/readability": "^0.6.0",
+    "linkedom": "^0.18.15",
+    "rss-parser": "^3.13.0",
+    "zod": "^4.6.7"
+  }
+}

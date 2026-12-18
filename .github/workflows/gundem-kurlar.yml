@@ -1,0 +1,45 @@
+name: Gündem kurlar
+
+# Merkez Bankası bülteni hafta içi 15.30 civarında yayımlanır. Yapay zekâ ve anahtar kullanılmaz.
+on:
+  schedule:
+    - cron: "17 13 * * 1-5" # Hafta içi 16:17 (Türkiye)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: gundem
+  cancel-in-progress: false
+
+jobs:
+  rates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: gundem
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Kurları al
+        run: npm run rates
+      - name: Kaydet ve yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/kurlar.json
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Gündem kurlar: $(TZ=Europe/Istanbul date +%F)"
+          git pull --rebase
+          git push
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
