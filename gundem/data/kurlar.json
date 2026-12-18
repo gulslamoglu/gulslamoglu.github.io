@@ -1,6 +1,7 @@
 {
   "source": "TCMB",
   "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
+  "gold": "https://api.gold-api.com/price/XAU",
   "history": [
     {
       "date": "2026-12-17",
@@ -22,6 +23,13 @@
           "name": "Sterlin",
           "buying": 65.3236,
           "selling": 65.6642
+        },
+        {
+          "code": "XAU",
+          "name": "Gram altın",
+          "selling": 6050.593806486609,
+          "ounce": 3668.129883,
+          "at": "2026-12-18T08:34:38Z"
         }
       ]
     },

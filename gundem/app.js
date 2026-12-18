@@ -76,7 +76,10 @@ async function ratesBox() {
         el("b", {}, `${money(rate.selling)} ₺`),
         label ? el("span", { className: `rate-change ${direction}`, title: "Bir önceki bültene göre" }, label) : null);
     })),
-    el("p", {}, `Merkez Bankası döviz satış kuru, ${dayName(latest.date)}. `, external("https://www.tcmb.gov.tr/kurlar/today.xml", "Kaynak")));
+    el("p", {}, `Merkez Bankası döviz satış kuru, ${dayName(latest.date)}. `, external("https://www.tcmb.gov.tr/kurlar/today.xml", "Kaynak"),
+      latest.rates.some((rate) => rate.code === "XAU")
+        ? [" · Gram altın, dünya ons fiyatından bu dolar kuruyla hesaplandı; kuyumcu fiyatı biraz farklı olabilir. ", external("https://gold-api.com", "Ons fiyatı")]
+        : null));
 }
 
 // Maçlar (API-Football); dosya yoksa spor hiç gösterilmez.
@@ -88,10 +91,7 @@ const matchRow = (match) => el("li", { className: `match ${match.state}` },
   el("span", { className: "match-status" }, match.label),
   el("span", { className: "team home" }, match.home),
   el("b", { className: "match-score" }, match.score ? `${match.score[0]} - ${match.score[1]}` : "-"),
-  el("span", { className: "team away" }, match.away),
-  match.goals?.length ? el("div", { className: "goals" }, ["home", "away"].map((side) => el("ul", { className: side },
-    match.goals.filter((goal) => goal.side === side).map((goal) =>
-      el("li", {}, `${goal.minute}${goal.minute ? "' " : ""}${goal.player}${goal.kind === "pen" ? " (P)" : goal.kind === "og" ? " (KK)" : ""}`))))) : null);
+  el("span", { className: "team away" }, match.away));
 const leagueBlock = (league, matches = league.matches) => el("section", { className: "league" },
   el("h3", {}, league.name), el("ul", {}, matches.map(matchRow)));
 const updatedAt = (iso) => new Date(iso).toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Istanbul" });
@@ -143,7 +143,7 @@ async function sportsPage() {
         el("h2", {}, `${index === 0 ? "Bugün" : "Dün"}, ${dayName(day.date, {})}`),
         matchCount(day) ? el("div", { className: "leagues" }, day.leagues.map((league) => leagueBlock(league)))
           : el("p", { className: "note" }, "Takip ettiğimiz liglerde maç yok."))),
-      el("p", { className: "sports-note" }, `Süper Lig, Avrupa kupaları ve beş büyük Avrupa ligi. (P) penaltı, (KK) kendi kalesine gol. Kaynak: API-Football. Son güncelleme: ${updatedAt(data.updated)}.`)),
+      el("p", { className: "sports-note" }, `Süper Lig, Avrupa kupaları ve beş büyük Avrupa ligi. Kaynak: API-Football. Son güncelleme: ${updatedAt(data.updated)}.`)),
   };
 }
 

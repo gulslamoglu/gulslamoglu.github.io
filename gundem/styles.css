@@ -242,15 +242,16 @@ a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-rad
 
 /* Kurlar */
 .rates { margin: 0 0 2rem; }
-.rates ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: var(--edge); border-radius: 18px; background: #fff; box-shadow: 4px 4px 0 var(--shadow); overflow: hidden; }
+.rates ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); border: var(--edge); border-radius: 18px; background: #fff; box-shadow: 4px 4px 0 var(--shadow); overflow: hidden; }
 .rates li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; padding: .8rem 1.1rem; }
-.rates li + li { border-left: 1px solid var(--line); }
+.rates li { box-shadow: -1px 0 0 var(--line), 0 -1px 0 var(--line); }
 .rate-name { width: 100%; color: var(--muted); font-weight: 700; font-size: .875rem; }
 .rates b { font-family: var(--display); font-size: 1.35rem; letter-spacing: -.02em; }
 .rate-change { font-weight: 700; font-size: .875rem; color: var(--muted); }
 .rate-change.up, .rate-change.down { color: var(--ink); }
 .rates p { margin: .5rem 0 0; color: var(--muted); font-size: .8125rem; }
 @media (max-width: 640px) {
+  .rates ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .rates li { padding: .65rem .7rem; }
   .rates b { font-size: 1.05rem; }
   .rate-change { font-size: .75rem; }
@@ -289,7 +290,3 @@ a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-rad
 .sports-head h2 { margin-right: .5rem; }
 .leagues[hidden] { display: none; }
 .single-note { margin-bottom: 1.5rem; padding: .8rem 1rem; border: 2px dashed var(--frame); border-radius: 12px; background: var(--soft); font-size: 1rem; }
-.goals { grid-column: 2 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 3.7rem; color: var(--muted); font-size: .8125rem; }
-.goals ul { margin: 0; padding: 0; list-style: none; }
-.goals .home { text-align: right; }
-@media (max-width: 640px) { .goals { gap: 0 3.15rem; font-size: .75rem; } }

@@ -113,16 +113,12 @@ test("aynı olayı veren başka yayıncının haberi başlıktan eklenir", async
   assert.deepEqual(addSimilar({ item_ids: [1], background_ids: [] }, items).item_ids, [1, 2]);
 });
 
-test("golcüler skorla tutarsa alınır", async () => {
-  const { parseGoals } = await import("./lib/sports.mjs");
-  const goal = (team, name, elapsed, detail = "Normal Goal", extra = null) =>
-    ({ type: "Goal", detail, team: { id: team }, player: { name }, time: { elapsed, extra } });
-  const fixture = (id, score, events) => ({ fixture: { id }, teams: { home: { id: 10 }, away: { id: 20 } }, goals: score, events });
-  const goals = parseGoals({ errors: [], response: [
-    fixture(1, { home: 2, away: 1 }, [goal(10, "A. Oyuncu", 12), goal(20, "B. Oyuncu", 45, "Penalty", 2), goal(20, "C. Oyuncu", 80, "Own Goal"), goal(20, "D", 90, "Missed Penalty")]),
-    fixture(2, { home: 1, away: 0 }, []),
-  ] });
-  assert.deepEqual(goals.get(1).map((g) => [g.minute, g.player, g.side, g.kind]),
-    [["12", "A. Oyuncu", "home", null], ["45+2", "B. Oyuncu", "away", "pen"], ["80", "C. Oyuncu", "home", "og"]]);
-  assert.equal(goals.has(2), false);
+test("gram altın ons fiyatı ve dolar kurundan hesaplanır", async () => {
+  const { gramGold } = await import("./lib/rates.mjs");
+  const now = Date.parse("2026-12-18T12:00:00Z");
+  const body = { symbol: "XAU", currency: "USD", price: 3110.34768, updatedAt: "2026-12-18T11:00:00Z" };
+  assert.equal(gramGold(body, 50, now).selling.toFixed(4), "5000.0000");
+  assert.throws(() => gramGold({ ...body, price: 0 }, 50, now));
+  assert.throws(() => gramGold({ ...body, updatedAt: "2026-12-01T00:00:00Z" }, 50, now));
+  assert.throws(() => gramGold({ ...body, currency: "EUR" }, 50, now));
 });

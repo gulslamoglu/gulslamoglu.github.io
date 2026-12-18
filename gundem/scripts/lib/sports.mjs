@@ -49,28 +49,3 @@ export function parseFixtures(body) {
     id, name, matches: leagues.get(id).sort((a, b) => a.kickoff.localeCompare(b.kickoff) || a.id - b.id),
   }));
 }
-
-// Maç ayrıntısından golleri çıkarır. Gol sayısı skorla tutmazsa (servis henüz güncellemediyse) o maç atlanır.
-export function parseGoals(body) {
-  const errors = body?.errors && Object.values(body.errors).filter(Boolean);
-  if (errors?.length) throw new Error(`API-Football: ${errors.join("; ")}`);
-  const result = new Map();
-  for (const { fixture, teams, goals: score, events = [] } of body?.response ?? []) {
-    const goals = events
-      .filter((event) => event.type === "Goal" && event.detail !== "Missed Penalty" && event.player?.name)
-      .map((event) => ({
-        minute: event.time?.extra ? `${event.time.elapsed}+${event.time.extra}` : String(event.time?.elapsed ?? ""),
-        player: event.player.name,
-        side: event.team?.id === teams?.home?.id ? "home" : "away",
-        kind: event.detail === "Penalty" ? "pen" : event.detail === "Own Goal" ? "og" : null,
-      }));
-    // Kendi kalesine gol, servise göre golü atan oyuncunun ya da golden yararlanan takımın hanesine yazılabilir;
-    // iki okumadan skorla tutan kullanılır, hiçbiri tutmazsa golcüler gösterilmez.
-    const flip = (goal) => (goal.kind === "og" ? { ...goal, side: goal.side === "home" ? "away" : "home" } : goal);
-    for (const reading of [goals, goals.map(flip)]) {
-      const home = reading.filter((goal) => goal.side === "home").length;
-      if (home === score?.home && reading.length - home === score?.away) { result.set(fixture.id, reading); break; }
-    }
-  }
-  return result;
-}

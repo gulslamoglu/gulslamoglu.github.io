@@ -43,3 +43,19 @@ export function addBulletin(history, bulletin, keep = 30) {
     .sort((a, b) => b.date.localeCompare(a.date))
     .slice(0, keep);
 }
+
+// Gram altın: dünya piyasasındaki ons fiyatı (dolar) bültenin dolar satış kuruyla TL'ye çevrilir.
+// Kuyumcu fiyatı işçilik ve makas yüzünden biraz farklı olabilir; sitede bu yazılır.
+export const GOLD_URL = "https://api.gold-api.com/price/XAU";
+export const OUNCE_GRAMS = 31.1034768;
+
+export function gramGold(body, usdTry, now = Date.now()) {
+  const ounce = Number(body?.price);
+  if (body?.symbol !== "XAU" || body?.currency !== "USD") throw new Error("Altın fiyatı beklenen biçimde değil.");
+  // Saçma ya da bayat bir değer siteye yazılmasın.
+  if (!Number.isFinite(ounce) || ounce < 500 || ounce > 50_000) throw new Error(`Ons fiyatı makul değil: ${body?.price}`);
+  const at = Date.parse(body.updatedAt);
+  if (!Number.isFinite(at) || now - at > 3 * 86_400_000) throw new Error("Altın fiyatı güncel değil.");
+  if (!Number.isFinite(usdTry) || usdTry <= 0) throw new Error("Dolar kuru yok.");
+  return { code: "XAU", name: "Gram altın", selling: (ounce / OUNCE_GRAMS) * usdTry, ounce, at: body.updatedAt };
+}
