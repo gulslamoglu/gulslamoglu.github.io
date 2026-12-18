@@ -1,0 +1,301 @@
+{
+  "source": "API-Football",
+  "updated": "2026-12-18T08:01:32.955Z",
+  "days": [
+    {
+      "date": "2026-12-18",
+      "leagues": [
+        {
+          "id": 203,
+          "name": "Süper Lig",
+          "matches": [
+            {
+              "id": 1584502,
+              "kickoff": "2026-12-18T20:00:00+03:00",
+              "state": "scheduled",
+              "label": "20:00",
+              "home": "Amed",
+              "away": "Göztepe",
+              "score": null
+            },
+            {
+              "id": 1584507,
+              "kickoff": "2026-12-18T20:00:00+03:00",
+              "state": "scheduled",
+              "label": "20:00",
+              "home": "Kasımpaşa",
+              "away": "Fenerbahçe",
+              "score": null
+            }
+          ]
+        },
+        {
+          "id": 135,
+          "name": "İtalya Serie A",
+          "matches": [
+            {
+              "id": 1550241,
+              "kickoff": "2026-12-18T20:30:00+03:00",
+              "state": "scheduled",
+              "label": "20:30",
+              "home": "Frosinone",
+              "away": "Lazio",
+              "score": null
+            },
+            {
+              "id": 1550243,
+              "kickoff": "2026-12-18T22:45:00+03:00",
+              "state": "scheduled",
+              "label": "22:45",
+              "home": "Lecce",
+              "away": "Inter",
+              "score": null
+            }
+          ]
+        },
+        {
+          "id": 78,
+          "name": "Almanya Bundesliga",
+          "matches": [
+            {
+              "id": 1575257,
+              "kickoff": "2026-12-18T22:30:00+03:00",
+              "state": "scheduled",
+              "label": "22:30",
+              "home": "Bayern München",
+              "away": "Werder Bremen",
+              "score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "leagues": [
+        {
+          "id": 848,
+          "name": "Konferans Ligi",
+          "matches": [
+            {
+              "id": 1636380,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Ajax",
+              "away": "Getafe",
+              "score": [
+                1,
+                2
+              ]
+            },
+            {
+              "id": 1636384,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Atalanta",
+              "away": "Mjallby AIF",
+              "score": [
+                4,
+                0
+              ]
+            },
+            {
+              "id": 1636387,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Borac Banja Luka",
+              "away": "Riga",
+              "score": [
+                0,
+                6
+              ]
+            },
+            {
+              "id": 1636390,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "SC Braga",
+              "away": "Egnatia Rrogozhinë",
+              "score": [
+                4,
+                2
+              ]
+            },
+            {
+              "id": 1636398,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "FK Crvena Zvezda",
+              "away": "Trabzonspor",
+              "score": [
+                2,
+                1
+              ]
+            },
+            {
+              "id": 1636400,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "CSKA Sofia",
+              "away": "FC Thun",
+              "score": [
+                4,
+                1
+              ]
+            },
+            {
+              "id": 1636413,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Gent",
+              "away": "Brann",
+              "score": [
+                2,
+                0
+              ]
+            },
+            {
+              "id": 1636427,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Inter Club d'Escaldes",
+              "away": "Aarhus",
+              "score": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 1636432,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "FK Jablonec",
+              "away": "FC Iberia 1999",
+              "score": [
+                1,
+                0
+              ]
+            },
+            {
+              "id": 1636436,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Kauno Žalgiris",
+              "away": "SC Freiburg",
+              "score": [
+                0,
+                3
+              ]
+            },
+            {
+              "id": 1636446,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "FC Lugano",
+              "away": "St. Truiden",
+              "score": [
+                2,
+                0
+              ]
+            },
+            {
+              "id": 1636450,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "FC Midtjylland",
+              "away": "HNK Hajduk Split",
+              "score": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": 1636455,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Monaco",
+              "away": "Lincoln Red Imps FC",
+              "score": [
+                6,
+                0
+              ]
+            },
+            {
+              "id": 1636458,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "FC Nordsjaelland",
+              "away": "KuPS",
+              "score": [
+                5,
+                1
+              ]
+            },
+            {
+              "id": 1636461,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Pafos",
+              "away": "Heart Of Midlothian",
+              "score": [
+                0,
+                2
+              ]
+            },
+            {
+              "id": 1636463,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Panathinaikos",
+              "away": "Brighton",
+              "score": [
+                1,
+                1
+              ]
+            },
+            {
+              "id": 1636479,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Twente",
+              "away": "Kairat Almaty",
+              "score": [
+                1,
+                0
+              ]
+            },
+            {
+              "id": 1636481,
+              "kickoff": "2026-12-17T23:00:00+03:00",
+              "state": "finished",
+              "label": "Bitti",
+              "home": "Universitatea Craiova",
+              "away": "FC Copenhagen",
+              "score": [
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

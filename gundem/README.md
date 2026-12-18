@@ -9,6 +9,7 @@ Adres: https://gulslamoglu.github.io/gundem/
 ```
 .github/workflows/gundem.yml   Günlük iş akışı (GitHub yalnızca repo kökünde arar)
 .github/workflows/gundem-kurlar.yml   Hafta içi kur güncellemesi (anahtar gerekmez)
+.github/workflows/gundem-spor.yml    Saat başı maç ve skor güncellemesi
 gundem/
   index.html, styles.css, app.js   Arayüz
   themes.js                        Renk temaları (ziyaretçi üst menüdeki Tema düğmesiyle seçer)
@@ -17,6 +18,8 @@ gundem/
   data/days/YYYY-AA-GG.json        Günlük sayılar
   data/kurlar.json                 Merkez Bankası kurları (son 30 bülten)
   scripts/rates.mjs, lib/rates.mjs Kur bültenini indirme ve okuma
+  data/spor.json                   Dünün ve bugünün maçları
+  scripts/sports.mjs, lib/sports.mjs Maçları indirme ve okuma (ligler lib/sports.mjs içindeki LEAGUES listesinde)
   scripts/update.mjs               Akışın tamamı
   scripts/lib/feeds.mjs            RSS kaynakları ve okuyucu
   scripts/lib/articles.mjs         Sayfa metnini çıkarma
@@ -45,9 +48,11 @@ Yazıları `gemini-flash-latest`, seçim ve denetimi `gemini-flash-lite-latest` 
 
 ## Maliyet ve sınırlar
 
-Gemini ücretsiz planında ödeme yok, ama günlük istek sınırı var. Bu yüzden her gün 6 uzun haber, en fazla 25 kısa haber ve Pazartesi, Çarşamba, Cuma birer blog yazısı hazırlanır (`scripts/update.mjs` başındaki sayılar). Sınıra takılınca akış bekleyip tekrar dener; günlük hak biterse o ana kadar hazırlananları kaydeder. Ücretsiz planda Google gönderilen metinleri modellerini geliştirmek için kullanabilir; gönderilen yalnızca herkese açık haber metinleridir.
+Gemini ücretsiz planında ödeme yok, ama günlük istek sınırı var. Her gün en fazla 10 uzun haber ve 40 kısa haber hazırlanır; blog şimdilik kapalı (`scripts/update.mjs` başındaki sayılar). Sınıra takılınca akış bekleyip tekrar dener; günlük hak biterse o ana kadar hazırlananları kaydeder. Ücretsiz planda Google gönderilen metinleri modellerini geliştirmek için kullanabilir; gönderilen yalnızca herkese açık haber metinleridir.
 
 Kurlar ücretsizdir: Merkez Bankası bülteninden (`https://www.tcmb.gov.tr/kurlar/today.xml`) olduğu gibi alınır, yapay zekâ kullanılmaz. Hafta içi 16.17’de güncellenir; elle çalıştırmak için `npm run rates`.
+
+Spor ücretsizdir: maç programı ve skorlar API-Football'dan olduğu gibi alınır, yapay zekâ kullanılmaz. https://dashboard.api-football.com adresinde ücretsiz hesap açıp anahtarı `APISPORTS_KEY` adıyla Secrets'a ekle. Ücretsiz planda günde 100 sorgu var; her saat başı çalışma 2 sorgu harcar. Anahtar yoksa spor iş akışı hata vermeden atlanır. Elle çalıştırmak için `npm run sports`.
 
 ## Doğruluk nasıl korunuyor?
 

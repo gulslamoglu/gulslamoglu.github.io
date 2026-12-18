@@ -70,3 +70,23 @@ test("kur bülteni okunur, bozuk değer reddedilir", async () => {
   assert.deepEqual(history.map((item) => item.date), ["2026-12-17", "2026-12-16"]);
   assert.equal(history[0], bulletin);
 });
+
+test("maç verisi okunur, istenmeyen ligler ve hatalar ayıklanır", async () => {
+  const { parseFixtures } = await import("./lib/sports.mjs");
+  const match = (id, league, short, goals, date = "2026-12-13T16:00:00+03:00", elapsed = null) => ({
+    fixture: { id, date, status: { short, elapsed } }, league: { id: league },
+    teams: { home: { name: `Ev ${id}` }, away: { name: `Dep ${id}` } }, goals,
+  });
+  const leagues = parseFixtures({ errors: [], response: [
+    match(1, 39, "FT", { home: 2, away: 1 }),
+    match(2, 203, "NS", { home: null, away: null }, "2026-12-13T20:00:00+03:00"),
+    match(3, 203, "2H", { home: 0, away: 0 }, "2026-12-13T17:00:00+03:00", 67),
+    match(4, 999, "FT", { home: 9, away: 9 }),
+  ] });
+  assert.deepEqual(leagues.map((league) => league.name), ["Süper Lig", "İngiltere Premier Lig"]);
+  const [live, later] = leagues[0].matches;
+  assert.deepEqual([live.state, live.label, live.score], ["live", "67'", [0, 0]]);
+  assert.deepEqual([later.state, later.label, later.score], ["scheduled", "20:00", null]);
+  assert.deepEqual(leagues[1].matches[0].score, [2, 1]);
+  assert.throws(() => parseFixtures({ errors: { plan: "Free plans do not have access" }, response: [] }), /Free plans/);
+});

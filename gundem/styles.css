@@ -255,3 +255,30 @@ a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-rad
   .rates b { font-size: 1.05rem; }
   .rate-change { font-size: .75rem; }
 }
+
+/* Spor */
+.sports { margin-top: 3rem; }
+.sports-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; }
+.sports-head h2, .sports-page h1 { font-family: var(--display); letter-spacing: -.03em; }
+.sports-head h2 { font-size: 1.9rem; }
+.leagues { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 1.25rem; align-items: start; }
+.league { border: var(--edge); border-radius: 18px; background: #fff; box-shadow: 4px 4px 0 var(--shadow); overflow: hidden; }
+.league h3 { margin: 0; padding: .6rem 1rem; background: var(--yellow); border-bottom: var(--edge); font-size: 1rem; }
+.league ul { margin: 0; padding: 0; list-style: none; }
+.match { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr) 3.2rem minmax(0, 1fr); align-items: center; gap: .5rem; padding: .65rem 1rem; font-size: .9375rem; }
+.match + .match { border-top: 1px solid var(--line); }
+.match-status { color: var(--muted); font-size: .8125rem; font-weight: 700; }
+.match.live .match-status { color: var(--ink); }
+.match.live .match-status::before { content: ""; display: inline-block; width: .5rem; height: .5rem; margin-right: .3rem; border-radius: 50%; background: var(--hot); }
+.team { overflow-wrap: anywhere; font-weight: 600; }
+.team.home { text-align: right; }
+.match-score { text-align: center; font-family: var(--display); font-size: 1rem; }
+.match.scheduled .match-score, .match.other .match-score { color: var(--muted); }
+.sports-page { padding-block: 2rem 3rem; }
+.sports-page h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.sports-day { margin-top: 2rem; }
+.sports-day h2 { margin-bottom: 1rem; font-size: 1.4rem; }
+.sports-note { margin-top: 2rem; color: var(--muted); font-size: .875rem; }
+@media (max-width: 640px) {
+  .match { grid-template-columns: 2.9rem minmax(0, 1fr) 2.8rem minmax(0, 1fr); gap: .35rem; padding-inline: .7rem; font-size: .875rem; }
+}

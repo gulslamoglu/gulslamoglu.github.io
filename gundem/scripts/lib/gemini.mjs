@@ -75,7 +75,8 @@ async function callWithFallback(role, request) {
   try {
     return await call(role, request);
   } catch (error) {
-    if (role !== "write" || error.name === "QuotaError") throw error;
+    // Günlük hak bittiyse de hafif modelle devam edilir; onun da hakkı biterse akış durur.
+    if (role !== "write") throw error;
     console.log(`  ${MODELS.write} yanıt vermedi (${error.message}); ${MODELS.help} ile deneniyor.`);
     return call("help", request);
   }

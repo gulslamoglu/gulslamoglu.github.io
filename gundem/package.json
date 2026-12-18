@@ -8,7 +8,8 @@
   "scripts": {
     "update": "node scripts/update.mjs",
     "test": "node --test scripts/test.mjs",
-    "rates": "node scripts/rates.mjs"
+    "rates": "node scripts/rates.mjs",
+    "sports": "node scripts/sports.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.22.0",

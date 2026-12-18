@@ -1,0 +1,57 @@
+name: Gündem spor
+
+# Maç programı ve skorlar gün içinde saatte bir güncellenir. Yapay zekâ kullanılmaz.
+# API-Football ücretsiz planı günde 100 sorgu verir; her çalışma 2 sorgu harcar (dün ve bugün).
+on:
+  schedule:
+    - cron: "7 7-22 * * *" # Her gün 10:07 ile 01:07 (Türkiye) arası saat başı
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: gundem
+  cancel-in-progress: false
+
+jobs:
+  sports:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # Anahtar yalnızca bu işte bulunur, siteye veya commit'e yazılmaz.
+      APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+    defaults:
+      run:
+        working-directory: gundem
+    steps:
+      - name: Anahtar yoksa atla
+        if: env.APISPORTS_KEY == ''
+        working-directory: .
+        run: echo "APISPORTS_KEY eklenmemiş; spor güncellenmedi."
+      - uses: actions/checkout@v7
+        if: env.APISPORTS_KEY != ''
+      - uses: actions/setup-node@v7
+        if: env.APISPORTS_KEY != ''
+        with:
+          node-version: 24
+      - name: Maçları al
+        if: env.APISPORTS_KEY != ''
+        run: npm run sports
+      - name: Kaydet ve yayınla
+        if: env.APISPORTS_KEY != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/spor.json
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Gündem spor: $(TZ=Europe/Istanbul date '+%F %H:%M')"
+          git pull --rebase
+          git push
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

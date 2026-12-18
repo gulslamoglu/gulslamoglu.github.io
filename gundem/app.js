@@ -79,6 +79,53 @@ async function ratesBox() {
     el("p", {}, `Merkez Bankası döviz satış kuru, ${dayName(latest.date)}. `, external("https://www.tcmb.gov.tr/kurlar/today.xml", "Kaynak")));
 }
 
+// Maçlar (API-Football); dosya yoksa spor hiç gösterilmez.
+async function loadSports() {
+  try { return await load("spor.json"); } catch { return null; }
+}
+const matchCount = (day) => day.leagues.reduce((sum, league) => sum + league.matches.length, 0);
+const matchRow = (match) => el("li", { className: `match ${match.state}` },
+  el("span", { className: "match-status" }, match.label),
+  el("span", { className: "team home" }, match.home),
+  el("b", { className: "match-score" }, match.score ? `${match.score[0]} - ${match.score[1]}` : "-"),
+  el("span", { className: "team away" }, match.away));
+const leagueBlock = (league, matches = league.matches) => el("section", { className: "league" },
+  el("h3", {}, league.name), el("ul", {}, matches.map(matchRow)));
+const updatedAt = (iso) => new Date(iso).toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Istanbul" });
+
+async function sportsBox() {
+  const data = await loadSports();
+  const day = data?.days.find((item) => matchCount(item) > 0);
+  if (!day) return null;
+  // Ana sayfada en fazla 8 maç; gerisi Spor sayfasında.
+  let room = 8;
+  const blocks = day.leagues.flatMap((league) => {
+    if (room <= 0) return [];
+    const shown = league.matches.slice(0, room);
+    room -= shown.length;
+    return [leagueBlock(league, shown)];
+  });
+  const heading = day === data.days[0] ? "Bugünün maçları" : `${dayName(day.date, {})} maçları`;
+  return el("section", { className: "sports" },
+    el("div", { className: "sports-head" }, el("h2", {}, heading),
+      el("a", { className: "button", href: "#/spor" }, `${matchCount(day)} maçın hepsi`)),
+    el("div", { className: "leagues" }, blocks));
+}
+
+async function sportsPage() {
+  const data = await loadSports();
+  if (!data) return message("Maç bilgisi henüz yok.");
+  return {
+    title: "Spor", nav: "spor",
+    node: el("div", { className: "wrap sports-page" }, el("h1", {}, "Spor"),
+      data.days.map((day, index) => el("section", { className: "sports-day" },
+        el("h2", {}, `${index === 0 ? "Bugün" : "Dün"}, ${dayName(day.date, {})}`),
+        matchCount(day) ? el("div", { className: "leagues" }, day.leagues.map((league) => leagueBlock(league)))
+          : el("p", { className: "note" }, "Takip ettiğimiz liglerde maç yok."))),
+      el("p", { className: "sports-note" }, `Süper Lig, Avrupa kupaları ve beş büyük Avrupa ligi. Kaynak: API-Football. Son güncelleme: ${updatedAt(data.updated)}.`)),
+  };
+}
+
 async function homePage(requested) {
   const { days } = await load("index.json");
   if (!days.length) return message("Henüz yazı yok.");
@@ -90,6 +137,7 @@ async function homePage(requested) {
   const blog = SHOW_BLOG ? blogEntries(days.slice(at)).slice(0, 3) : [];
   const [newer, older] = [days[at - 1], days[at + 1]];
   const rates = at === 0 ? await ratesBox() : null;
+  const sports = at === 0 ? await sportsBox() : null;
   // Her bölümden iki kısa haber; tamamı Kısa kısa sayfasında.
   const picks = ORDER.flatMap((category) => briefs.filter((brief) => brief.category === category).slice(0, 2));
 
@@ -112,7 +160,8 @@ async function homePage(requested) {
         el("ul", { className: "stories side" }, rest.slice(0, 4).map((post) => story("haber", date, post))),
         blog.length ? el("section", { className: "from-blog" }, el("h2", {}, el("a", { href: "#/blog" }, "Blogdan")),
           el("ul", { className: "stories" }, blog.map((entry) => story("blog", entry.date, entry.post)))) : null),
-      el("div", { className: "tiles" }, rest.slice(4).map((post) => tile(date, news, post, "h3", "small")))),
+      el("div", { className: "tiles" }, rest.slice(4).map((post) => tile(date, news, post, "h3", "small"))),
+      sports),
       briefs.length ? el("section", { className: "ticker" }, el("div", { className: "wrap" },
         el("div", { className: "ticker-head" }, el("h2", {}, "Kısa kısa"),
           el("a", { className: "button", href: `#/kisa/${date}` }, `${briefs.length} kısa haberin hepsi`)),
@@ -246,6 +295,7 @@ async function render(isNavigation) {
     else if (view === "blog") page = SHOW_BLOG ? await readPage("blog", date, rest) : notFound();
     else if (view === "kisa") page = await briefsPage(date, rest);
     else if (view === "arsiv") page = await archivePage();
+    else if (view === "spor") page = await sportsPage();
     else page = notFound();
   } catch (error) {
     console.error(error);

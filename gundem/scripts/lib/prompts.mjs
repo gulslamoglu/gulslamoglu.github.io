@@ -71,12 +71,13 @@ Bölümler:
 - Türkiye: Türkiye'de günlük hayata dokunan veya ilgi çeken gelişmeler; fiyat ve kural değişiklikleri, ulaşım, şehir, kültür, bilim, çevre. Ekonomiyle ilgili olsa da Türkiye'de geçen haber buraya girer.
 - Ekonomi ve Dünya: Türkiye dışında çok konuşulan veya günlük hayata dokunan gelişmeler.
 
-Sitede ilk 6 olay yayımlanacak. Listede uygun haber varsa ilk 6'nın en az 2'si Türkiye, en az 1'i Yeni çıkanlar, en az 1'i Bilim, en az 1'i Ekonomi veya Dünya olsun. Uygun haber yoksa bölümü boş bırak; doldurmak için zayıf haber seçme.
+Sitede ilk 10 olay yayımlanacak. Listede uygun haber varsa ilk 10'un en az 3'ü Türkiye, en az 2'si Yeni çıkanlar, en az 1'i Bilim, en az 2'si Ekonomi veya Dünya olsun. Uygun haber yoksa bölümü boş bırak; doldurmak için zayıf haber seçme.
 
 Kapsam dışı: suç ve polis haberleri, kazalar, afetlerdeki olay haberleri, çatışma ve saldırı haberleri, magazin, kişilerin özel hayatı, spor sonuçları, partiler arası siyasi tartışmalar, borsa ve altın fiyatları, yatırım turları, indirim ve alışveriş haberleri, görüş yazıları, sponsorlu içerik, doğrulanmamış sızıntı ve söylentiler.
 
 Kurallar:
-- En fazla 9 olay seç ve en ilgi çekiciden başlayarak sırala. İlgi çekici olması için abartma; olayın kendisi ilginç olsun.
+- 16-20 olay seç ve en ilgi çekiciden başlayarak sırala; bir kısmı iki kaynakla doğrulanamazsa yerine sonrakiler yazılır. İlgi çekici olması için abartma; olayın kendisi ilginç olsun.
+- Her olayda mümkün olduğunca çok yayıncının haberini item_ids'e koy.
 - item_ids: yalnızca gerçekten aynı gelişmeyi anlatan haberler. En az iki farklı yayıncı gerekir. Konu benzerliği yetmez. Şirketin veya kurumun kendi duyurusu varsa onu da ekle.
 - background_ids: aynı gelişmeyi anlatmayan ama öncesini veya geniş resmi açıklayan haberler.
 - Yakın günlerde yayımlanmış listedeki bir olayı, ancak ortada yeni bir gelişme varsa seç.
@@ -85,7 +86,7 @@ ${UNTRUSTED}`;
 
 const BRIEFS_PROMPT = `Türkçe, samimi bir kişisel sitenin haber editörüsün. Sana son saatlerin haber listesini vereceğim. Günün uzun yazıları ayrıca hazırlanıyor. Senin işin, okurun günü kaçırmaması için geri kalan haberleri kısa kısa yazmak.
 
-- 20-25 haber yaz. Seçici davranma: Türkiye'de ve dünyada günün konuşulan bütün önemli başlıkları yer alsın, ilgi çekici küçük haberler de olsun. Bütün bölümlerden haber bulunsun, en az 8'i Türkiye'den olsun. Önemliden başlayarak sırala.
+- 30-40 haber yaz. Seçici davranma: Türkiye'de ve dünyada günün konuşulan bütün önemli başlıkları yer alsın, ilgi çekici küçük haberler de olsun. Bütün bölümlerden haber bulunsun, en az 12'si Türkiye'den olsun. Önemliden başlayarak sırala.
 - Uzun yazısı hazırlanan olayları ve yakın günlerde çıkmış haberleri yazma.
 - Kapsam dışı: suç ve polis haberleri, kazalar, magazin, kişilerin özel hayatı, spor sonuçları, burçlar, borsa ve altın fiyatları, yatırım turları, indirim ve alışveriş haberleri, görüş yazıları, sponsorlu içerik, sızıntı ve söylentiler.
 - item_ids alanına aynı gelişmeyi anlatan bütün haberleri koy.

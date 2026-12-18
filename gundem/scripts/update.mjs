@@ -6,9 +6,9 @@ import { readReferences } from "./lib/references.mjs";
 import { readIndex, saveDay, slugify } from "./lib/store.mjs";
 import { assignOrigins, bodyOf, countOrigins, verifyBrief, verifyPost } from "./lib/verify.mjs";
 
-// Ücretsiz Gemini hakkına sığması için sayılar düşük tutuldu.
-const MAX_NEWS = 6;
-const MAX_BRIEFS = 25;
+// Ücretsiz Gemini hakkı biterse akış o ana kadar hazırlananları kaydeder.
+const MAX_NEWS = 10;
+const MAX_BRIEFS = 40;
 // Blog şimdilik kapalı. Açmak için örneğin [1, 3, 5] yaz: Pazartesi, Çarşamba, Cuma birer yazı.
 const BLOG_DAYS = [];
 const MAX_SOURCES = 5;
