@@ -6,10 +6,10 @@
     "node": ">=22"
   },
   "scripts": {
-    "update": "node scripts/update.mjs",
+    "update": "node --env-file-if-exists=.env scripts/update.mjs",
     "test": "node --test scripts/test.mjs",
     "rates": "node scripts/rates.mjs",
-    "sports": "node scripts/sports.mjs"
+    "sports": "node --env-file-if-exists=.env scripts/sports.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.22.0",

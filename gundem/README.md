@@ -42,6 +42,8 @@ Yazılar Google'ın ücretsiz Gemini planıyla hazırlanır; para ödenmez.
 
 Anahtar koda, siteye veya tarayıcıya girmez; yalnızca GitHub Actions içindeki üretim adımında kullanılır. Anahtar yoksa iş akışı hata verir, site son sayıyla yayında kalır.
 
+Kendi bilgisayarında çalıştırmak için `gundem/.env` dosyasına `GEMINI_API_KEY=anahtar` yaz (örnek: `.env.example`), sonra `npm run update`. `.env` GitHub'a gönderilmez.
+
 Yazıları `gemini-flash-latest`, seçim ve denetimi `gemini-flash-lite-latest` yapar. Google model adlarını değiştirirse aynı sayfadaki **Variables** sekmesine `GEMINI_MODEL` ve `GEMINI_HELPER_MODEL` ekle. Hangi modellerin ücretsiz olduğu ve günlük sınırlar AI Studio'da görünür.
 
 İstersen ücretli Claude da kullanılabilir: `GEMINI_API_KEY` yoksa `ANTHROPIC_API_KEY` aranır (model için `CLAUDE_MODEL`).

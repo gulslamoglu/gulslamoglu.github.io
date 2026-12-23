@@ -1,0 +1,1500 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T06:56:23.708Z",
+  "news": [
+    {
+      "slug": "anthropicten-yeni-yapay-zeka-modelleri",
+      "category": "Yeni çıkanlar",
+      "title": "Anthropic'ten yeni yapay zeka modelleri",
+      "summary": "Anthropic, gelişmiş yetenekler ve yeni güvenlik önlemleri sunan Claude Opus 5.6 ve Claude Sonnet 5.6 modellerini kullanıma sundu.",
+      "minutes": 1,
+      "intro": [
+        "Yapay zeka şirketi Anthropic, kodlama, analiz ve tasarım alanlarında yetenekleri artırılmış Claude Opus 5.6 ve Claude Sonnet 5.6 modellerini duyurdu.",
+        "Anadolu Ajansı ve Webrazzi'nin aktardığına göre yeni modeller, yüksek riskli alanlarda kötüye kullanıma karşı güvenlik önlemleriyle birlikte geldi."
+      ],
+      "sections": [
+        {
+          "heading": "Modeller neler sunuyor?",
+          "paragraphs": [
+            "DonanımHaber'in aktardığına göre Opus 5.6 görsel algılama ve uzamsal farkındalık alanlarında geliştirildi.",
+            "DonanımHaber'in aktardığına göre Sonnet 5.6 ise e-posta kutularını kontrol etme ve belgelerdeki hataları bulma gibi yoğun iş yüklerine odaklanıyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Anthropic, Claude Opus 5.6 ve Claude Sonnet 5.6 modellerini kullanıma sundu.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Opus 5.6 görsel algılama ve uzamsal farkındalık alanlarında geliştirildi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sonnet 5.6 yoğun ve tekrarlayan iş yüklerine odaklanıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Claude Opus 5.6 ve Sonnet 5.6 tanıtıldı: Tatsız detaylar var",
+          "url": "https://www.donanimhaber.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-tatsiz-detaylar-var--214501",
+          "published": "2026-12-22T10:22:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Anthropic, Claude Opus ve Sonnet modellerinin yeni sürümlerini kullanıma sundu",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claude-opus-ve-sonnet-modellerinin-yeni-surumlerini-kullanima-sundu/4166663",
+          "published": "2026-12-22T00:13:56.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
+          "url": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
+          "published": "2026-12-21T20:45:00.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Claude Opus 5.6 ve Sonnet 5.6 kullanıma sunuldu",
+          "url": "https://shiftdelete.net/claude-opus-5-6-sonnet-5-6",
+          "published": "2026-12-21T19:59:19.000Z"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "published": "2026-12-21T19:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "2027-yili-asgari-ucreti-belli-oldu",
+      "category": "Türkiye",
+      "title": "2027 Yılı Asgari Ücreti Belli Oldu",
+      "summary": "Yeni yılda geçerli olacak net asgari ücret 36 bin 521 lira olarak açıklandı. Bu rakam bir önceki döneme göre yaklaşık yüzde 30 artış anlamına geliyor.",
+      "minutes": 1,
+      "intro": [
+        "Milyonlarca çalışanın beklediği 2027 yılı net asgari ücreti 36 bin 521 lira olarak açıklandı.",
+        "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısının ardından yeni rakamı duyurdu.",
+        "Açıklanan bu tutar, bir önceki döneme göre yaklaşık yüzde 30 oranında bir artışa denk geliyor."
+      ],
+      "sections": [
+        {
+          "heading": "Destek Ödemesi ve Komisyonun Yapısı",
+          "paragraphs": [
+            "Hükümet, işverenlere ödenen asgari ücret desteğini aylık 2 bin 270 liraya yükseltti.",
+            "İşçi, işveren ve hükümetten beşer temsilci olmak üzere 15 kişiden oluşan Asgari Ücret Tespit Komisyonu kararını üçüncü toplantıda aldı.",
+            "İşçi tarafını temsil eden TÜRK-İŞ, komisyonun yapısını eleştirerek toplantılara katılmadı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "2027 yılı için yeni net asgari ücret 36 bin 521 lira olarak belirlendi.",
+          "sources": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yeni asgari ücret bir önceki döneme göre yaklaşık yüzde 30 artış anlamına geliyor.",
+          "sources": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan rakamı üçüncü toplantının ardından açıkladı.",
+          "sources": [
+            1,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Geçen dönem asgari ücret net 28 bin 75 lira 50 kuruş olarak uygulanmıştı.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Asgari ücret desteği aylık 2 bin 270 lira olarak uygulanacak.",
+          "sources": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Yeni asgari ücret 36 bin 521 lira oldu",
+          "url": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o",
+          "published": "2026-12-22T23:52:10.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Açlık ücreti! Yeni asgari ücret 36 bin 521 lira oldu: Açlık sınırının da işçinin talebinin de çok altında kaldı",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/aclik-ucreti-yeni-asgari-ucret-36-bin-521-lira-oldu-aclik-sinirinin-da-iscinin-talebinin-de-cok-altinda-kaldi-2567286",
+          "published": "2026-12-22T18:18:00.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "2027 asgari ücret belli oldu: Net 36.521 TL",
+          "url": "https://shiftdelete.net/2027-asgari-ucret-belli-oldu",
+          "published": "2026-12-22T18:11:11.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Yeni asgari ücret 36 bin 521 TL olarak belirlendi",
+          "url": "https://www.dw.com/tr/yeni-asgari-%C3%BCcret-36-bin-521-tl-olarak-belirlendi/a-80281666",
+          "published": "2026-12-22T17:52:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Yeni asgari ücret belli oldu",
+          "url": "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucret-belli-oldu-967522.html",
+          "published": "2026-12-22T17:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "cip-satislarina-siki-denetim-ve-takip-sarti",
+      "category": "Ekonomi",
+      "title": "Çip satışlarına sıkı denetim ve takip şartı",
+      "summary": "ABD Kongresi, gelişmiş yapay zeka çiplerinin Çin'e satışını kısıtlayan ve yurt dışındaki veri merkezi çiplerine takip şartı getiren yeni yasa tasarısını kabul etti. Yasa, Başkan Donald Trump'ın onayına sunuldu.",
+      "minutes": 1,
+      "intro": [
+        "ABD Kongresi, gelişmiş yapay zeka çipi ve çip üretim ekipmanlarının Çin gibi rakip ülkelere satışını kısıtlayan yeni bir yasa tasarısını kabul etti.",
+        "Temsilciler Meclisi ve Senato'dan geçen tasarı, onay için Başkan Donald Trump'a gönderildi.",
+        "Yeni kurallar, veri merkezi çipleri için performans grupları oluşturuyor ve yurt dışına gönderilen gelişmiş çiplere takip mekanizması şartı getiriyor."
+      ],
+      "sections": [
+        {
+          "heading": "Çiplere sınıflandırma ve takip",
+          "paragraphs": [
+            "ShiftDelete'in aktardığına göre yasa, veri merkezi çiplerini performanslarına göre iki gruba ayırıyor. Kısıtlı gruptaki en güçlü çiplerin Çin, Hong Kong ve Makao'daki şirketlere satışına izin verilmiyor.",
+            "ShiftDelete'in aktardığına göre çip güvenlik bölümü, Türkiye dahil ABD dışındaki ülkelere gönderilen tüm gelişmiş veri merkezi çiplerinde konum doğrulaması gibi güvenlik mekanizmaları zorunlu kılıyor."
+          ]
+        },
+        {
+          "heading": "Cezalar ve Trump'ın kararı",
+          "paragraphs": [
+            "ShiftDelete'in aktardığına göre ihracat kurallarını ihlal edenlere kesilecek idari para cezaları 1,2 milyon dolara yükseliyor ve zaman aşımı süresi 10 yıl oluyor.",
+            "Başkan Donald Trump tasarıyı imzalayıp imzalamayacağı konusunda henüz net bir açıklama yapmadı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "ABD Kongresi, gelişmiş çip ve çip üretim ekipmanlarının ihracatını kısıtlayan yasa tasarısını kabul etti.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Tasarının kanunlaşması için Başkan Donald Trump'ın onayı gerekiyor.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "ShiftDelete'in aktardığına göre yasa metni, veri merkezi çiplerini performanslarına göre kapsamlı ve kısıtlı olarak iki gruba ayırıyor.",
+          "sources": [
+            4
+          ],
+          "single": true
+        },
+        {
+          "statement": "ShiftDelete'in aktardığına göre Chip Security bölümü, Türkiye dahil ABD dışındaki her ülkeye yapılan sevkiyatları kapsayan güvenlik mekanizması şartı getiriyor.",
+          "sources": [
+            4
+          ],
+          "single": true
+        },
+        {
+          "statement": "ShiftDelete'in aktardığına göre ihracat kurallarını ihlal edenlere kesilecek idari para cezası 1,2 milyon dolara yükseliyor.",
+          "sources": [
+            4
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Çip ihracatı kısıtlamaları Trump'ı ikilemde bıraktı",
+          "url": "https://www.bloomberght.com/cip-ihracati-kisitlamalari-trumpi-ikilemde-birakti-3798563",
+          "published": "2026-12-23T05:39:20.000Z"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "published": "2026-12-22T17:04:39.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
+          "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
+          "published": "2026-12-22T15:19:38.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Çip ihracat yasası onaya gitti! Çin darbe alacak",
+          "url": "https://shiftdelete.net/abd-cip-ihracat-yasasi-export-controls-modernization-act",
+          "published": "2026-12-22T04:02:29.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+          "published": "2026-12-21T22:29:58.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "trump-ve-eisenkottan-iran-aciklamasi",
+      "category": "Dünya",
+      "title": "Trump ve Eisenkot'tan İran açıklaması",
+      "summary": "ABD Başkanı Donald Trump, yeni İsrail Başbakanı Gadi Eisenkot ile ilk görüşmesini yaptı. Trump, İran'a yönelik acil bir operasyon planlamadıklarını söyledi.",
+      "minutes": 1,
+      "intro": [
+        "ABD Başkanı Donald Trump, İsrail'in yeni Başbakanı Gadi Eisenkot ile bir araya geldi.",
+        "İki liderin ilk yüz yüze görüşmesinde ana gündem maddesi İran oldu.",
+        "Toplantının ardından konuşan Trump, şu an için İran'a yönelik askeri bir adım atmayı düşünmediklerini belirtti."
+      ],
+      "sections": [
+        {
+          "heading": "İran için acil bir plan yok",
+          "paragraphs": [
+            "Trump, İran'ın askeri ve ekonomik açıdan zor bir dönemden geçtiğini ifade etti. Bu yüzden hemen yeni bir hamle yapma peşinde olmadığını dile getirdi.",
+            "NPR'ın aktardığına göre görüşme, Florida'daki Mar-a-Lago malikanesinde gerçekleşti. Bu buluşmada iki lider Gazze ve Suriye'deki durumları da ele aldı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "ABD Başkanı Donald Trump, İsrail'in yeni Başbakanı Gadi Eisenkot ile gerçekleştirdiği ilk görüşmede İran'a yönelik acil bir askeri operasyon planlamadıklarını açıkladı.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "NPR'ın aktardığına göre görüşme Florida'daki Mar-a-Lago malikanesinde gerçekleşti.",
+          "sources": [
+            2
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+          "published": "2026-12-23T06:15:28.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+          "published": "2026-12-23T06:11:14.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Trump, Eisenkot ile ilk kez bir araya geldi! Açıklamalarda Türkiye detayı dikkat çekti",
+          "url": "https://www.sozcu.com.tr/trump-israil-in-yeni-basbakani-eisenkot-ile-ilk-kez-bir-araya-geldi-p392842",
+          "published": "2026-12-23T05:46:35.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Petrol fiyatları Trump'ın yeni İran açıklamalarıyla geriledi",
+          "url": "https://www.bloomberght.com/petrol-fiyatlari-trump-in-yeni-iran-aciklamalariyla-geriledi-3798561",
+          "published": "2026-12-23T05:27:47.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Trump'ın İran'a saldırı planı var mı?",
+          "url": "https://www.haberturk.com/dunya/abd-baskani-trump-tan-yeni-aciklama-iran-a-saldiri-plani-var-mi-3937109",
+          "published": "2026-12-23T04:32:58.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "el-nino-ocakta-zirve-yapacak",
+      "category": "Bilim",
+      "title": "El Nino ocakta zirve yapacak",
+      "summary": "Hava olaylarını inceleyen Birleşmiş Milletler kuruluşu, kayıtlardaki en güçlü El Nino'nun ocakta zirve yapacağını ve 2027 boyunca süreceğini açıkladı.",
+      "minutes": 1,
+      "intro": [
+        "Hava olaylarını ve iklimi inceleyen Birleşmiş Milletler kuruluşu Dünya Meteoroloji Örgütü, çok güçlü bir El Nino dalgasının ocak ayında en yüksek seviyeye ulaşacağını duyurdu.",
+        "Büyük Okyanus'taki su sıcaklığını artıran bu durum, dünya genelinde fırtına ve sel gibi tehlikeleri artırıyor.",
+        "Kuruluşa göre bu etki, zirve noktasından sonra da sürecek ve 2027 yılı boyunca hayatı etkilemeye devam edecek."
+      ],
+      "sections": [
+        {
+          "heading": "Hava olayları nasıl değişiyor?",
+          "paragraphs": [
+            "El Nino, Büyük Okyanus'un orta ve doğu kısımlarında yüzey sıcaklığını artırarak rüzgar ve yağış düzenini değiştiriyor.",
+            "Genellikle 2 ila 7 yılda bir görülen bu olay yaklaşık 9 ila 12 ay sürüyor.",
+            "Mevcut durum, tutulan kayıtların başladığı 1950 yılından bu yana görülen en güçlü olay olarak biliniyor."
+          ]
+        },
+        {
+          "heading": "Önümüzdeki dönemde ne bekleniyor?",
+          "paragraphs": [
+            "Uzmanlar, sıcaklıkların ocak ayında ortalamanın 3,7 derece üzerine çıkmasını bekliyor.",
+            "Ocak ve mart ayları arasında neredeyse tüm kara parçalarında normalin üzerinde sıcaklıklar görüleceği tahmin ediliyor.",
+            "Bu durum özellikle Afrika, Güney Avrupa, Arap Yarımadası, Hindistan, Doğu Asya ve Güney Amerika'yı etkileyecek."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Dünya Meteoroloji Örgütü, olağanüstü güçlü El Nino'nun ocak ayında zirve yapacağını bildirdi.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Mevcut El Nino, 1950 yılından bu yana görülen en güçlü olay konumundadır.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Isınma olgusunun önümüzdeki üç ay boyunca çok güçlü kalacağı uyarısı yapıldı.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "El Nino, orta ve doğu ekvatoral Pasifik Okyanusu'ndaki yüzey sıcaklıklarını artırmaktadır.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "El Nino genellikle 2 ila 7 yılda bir meydana gelmektedir.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "El Nino yaklaşık 9 ila 12 ay sürmektedir.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Deniz yüzeyi sıcaklıkları kasım ayında ortalamanın 3,2 derece üzerindeydi.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Sıcaklıkların ocakta ortalamanın 3,7, şubatta 3,4 ve martta 2,8 derece üzerine çıkması öngörülüyor.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Örgüt ocak ile mart ayları arasında neredeyse tüm kara parçalarında normallerin üzerinde sıcaklıklar tahmin ediyor.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "El Nino ocakta zirve yapacak ve aylarca çok güçlü kalacak",
+          "url": "https://www.trthaber.com/haber/dunya/el-nino-ocakta-zirve-yapacak-ve-aylarca-cok-guclu-kalacak-967570.html",
+          "published": "2026-12-23T04:08:00.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+          "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+          "published": "2026-12-23T02:55:49.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Record-breaking El Nino to peak in January and continue driving 'extreme weather'",
+          "url": "https://www.france24.com/en/environment/20261222-el-nino-to-peak-in-january-then-stay-strong-for-three-months",
+          "published": "2026-12-22T11:37:34.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "metanin-yapay-zekalari-artik-birbiriyle-konusabiliyor",
+      "category": "Yeni çıkanlar",
+      "title": "Meta'nın Yapay Zekaları Artık Birbiriyle Konuşabiliyor",
+      "summary": "Meta, kullanıcıların kişisel yapay zeka asistanlarının planlama yapmak için doğrudan haberleşmesini sağlayan Muse Network'ü tanıttı.",
+      "minutes": 1,
+      "intro": [
+        "Hani arkadaşlarınla akşam yemeği ayarlamak veya tatil tarihi seçmek saatler sürüyor ya, Meta tam olarak bu işi çözmek için yeni bir sistem çıkardı.",
+        "Şirket, \"Muse Network\" adını verdiği bu hizmetle kişisel yapay zeka asistanlarının birbiriyle doğrudan iletişim kurmasını sağlıyor.",
+        "Bu sayede asistanlar arka planda takvimleri karşılaştırıp plan yaparken, sana sadece onayı vermek kalıyor."
+      ],
+      "sections": [
+        {
+          "heading": "Asistanlar nasıl çalışıyor?",
+          "paragraphs": [
+            "Herkes kendi kişisel yapay zeka asistanını ve tercihlerini korumaya devam ediyor. Asistanlar ortak bir hedef için arka planda konuşarak işleri hallediyor.",
+            "Örneğin doğum günü yemeği planlarken veya okuldan alma saatlerini ayarlarken asistanlar kendi aralarında mesajlaşıyor. Sen de bu konuşmaları gerçek zamanlı olarak takip edip istendiğinde onay verebiliyorsun.",
+            "Bu özellik şu an Muse uygulamasındaki özel sekmede yer alıyor ve yakında WhatsApp'a da geliyor. Bağlantı kurmak için davetlerin Facebook arkadaşı veya karşılıklı Instagram takibi üzerinden gelmesi gerekiyor."
+          ]
+        },
+        {
+          "heading": "Güvenlik ve gizlilik nasıl sağlanıyor?",
+          "paragraphs": [
+            "Asistanlar birbiriyle konuşurken şifreli bir kanal kullanıyor. Meta'nın merkezi sunucuları bu mesajları okuyamıyor ve anahtarları tutmuyor.",
+            "Güvenlik risklerini azaltmak için mesajları okuyan yapay zeka ile gönderen yapay zeka birbirinden ayrılıyor. Ayrı bir model, gönderilecek mesajın kurallara uygun olup olmadığını kontrol ediyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Meta, kullanıcıların yapay zeka asistanlarının planlama ve koordinasyon için birbirleriyle doğrudan iletişim kurmasını sağlayan Muse Network'ü tanıttı.",
+          "sources": [
+            1,
+            2,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Muse Network, Muse uygulamasındaki özel sekmede ve WhatsApp'ta kullanılabiliyor.",
+          "sources": [
+            1,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Bağlantı davetlerinin bir Facebook arkadaşından veya karşılıklı takip edilen bir Instagram hesabından gelmesi gerekiyor.",
+          "sources": [
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Mesajlar şifreli bir kanal üzerinden, merkezî bir sunucu üzerinden geçmeden doğrudan sanal makineler arasında iletiliyor.",
+          "sources": [
+            3,
+            4
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Gizmodo",
+          "title": "With Muse Network, Meta Brings Its Social Media Playbook to AI Agents",
+          "url": "https://gizmodo.com/with-muse-network-meta-brings-its-social-media-playbook-to-ai-agents-2000855709",
+          "published": "2026-12-22T22:15:43.000Z"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "published": "2026-12-22T15:45:15.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+          "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+          "published": "2026-12-22T08:25:09.000Z"
+        },
+        {
+          "publisher": "MacRumors",
+          "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
+          "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
+          "published": "2026-12-22T00:43:15.000Z"
+        },
+        {
+          "publisher": "Meta",
+          "title": "Muse Network: Connect Your Muses and Get More Done Together",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "published": "2026-12-21T20:20:58.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "imamoglu-davasinda-savci-377-yil-hapis-istedi",
+      "category": "Türkiye",
+      "title": "İmamoğlu davasında savcı 377 yıl hapis istedi",
+      "summary": "İstanbul Büyükşehir Belediyesi'ne yönelik davada savcılık, Ekrem İmamoğlu hakkında 377 yıla kadar hapis cezası istedi. Karar duruşması 4 Ocak'ta Silivri'de yapılacak.",
+      "minutes": 1,
+      "intro": [
+        "İstanbul Büyükşehir Belediyesi'ne açılan davada savcılık, Ekrem İmamoğlu için 377 yıla kadar hapis cezası istedi. Mahkemeye sunulan 1234 sayfalık mütalaada, İmamoğlu suç örgütü lideri olarak gösterildi.",
+        "Savcılık, İmamoğlu hakkında 136 eylemden ceza talep etti. Davanın karar duruşması 4 Ocak'ta Silivri'de başlayacak."
+      ],
+      "sections": [
+        {
+          "heading": "Mütalaada neler var?",
+          "paragraphs": [
+            "Savcılık mütalaasında, suç örgütünün 2015 yılında Beylikdüzü Belediyesi'ndeki imar işlemleriyle kurulduğu iddia edildi. Yapının 2019'da İstanbul Büyükşehir Belediyesi'nin kazanılmasıyla genişlediği öne sürüldü.",
+            "Mütalaada İmamoğlu'na ihaleye fesat karıştırma ve rüşvet alma gibi suçlamalar yöneltildi. Murat Ongun ve Fatih Keleş gibi isimler ise örgüt yöneticisi olarak yer aldı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "İstanbul Büyükşehir Belediyesi davasında savcılık Ekrem İmamoğlu hakkında 377 yıla kadar hapis cezası talep eden 1234 sayfalık mütalaasını mahkemeye sundu.",
+          "sources": [
+            1,
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Davanın karar duruşması 4 Ocak'ta Silivri'de başlayacak.",
+          "sources": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "İmamoğlu’nun ‘suç örgütü lideri’ olduğunu iddia eden savcı, 1234 sayfalık mütalaasını dosyaya sundu: 377 yıl hapis talebi",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/imamoglu-nun-suc-orgutu-lideri-oldugunu-iddia-eden-savci-1234-sayfalik-mutalaasini-dosyaya-sundu-377-yil-hapis-talebi-2567327",
+          "published": "2026-12-23T01:00:00.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "İBB davası: Mütalaada neler var, İmamoğlu ne tepki verdi?",
+          "url": "https://www.bbc.com/turkce/articles/c6kggwqnevdko",
+          "published": "2026-12-22T12:51:18.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "İBB davasında İmamoğlu için 377 yıl hapis talebi",
+          "url": "https://www.dw.com/tr/i%CC%87bb-davas%C4%B1nda-i%CC%87mamo%C4%9Flu-i%C3%A7in-377-y%C4%B1l-hapis-talebi/a-80273707",
+          "published": "2026-12-22T08:15:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "İmamoğlu Çıkar Amaçlı Suç Örgütü davasında 1234 sayfalık mütalaa",
+          "url": "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-1234-sayfalik-mutalaa-967375.html",
+          "published": "2026-12-21T18:58:00.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "İmamoğlu'nun da yargılandığı casusluk davasında dördüncü duruşma",
+          "url": "https://www.ntv.com.tr/turkiye/imamoglunun-da-yargilandigi-casusluk-davasinda-dorduncu-durusma-1756848",
+          "published": "2026-12-23T06:25:42.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "İmamoğlu davasında \"casusluk\" bilmecesi: MİT ne dedi?",
+          "url": "https://www.dw.com/tr/i%CC%87mamo%C4%9Flu-davas%C4%B1nda-casusluk-bilmecesi-mi%CC%87t-ne-dedi/a-80275617",
+          "published": "2026-12-22T15:39:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "paribuda-islemler-normale-donuyor",
+      "category": "Teknoloji",
+      "title": "Paribu'da işlemler normale dönüyor",
+      "summary": "Paribu sıcak cüzdanlarındaki güvenlik sorununun ardından yatırma işlemlerini açtı. Para çekme işlemleri ise kademeli olarak devreye alınacak.",
+      "minutes": 1,
+      "intro": [
+        "Türkiye merkezli kripto para borsası Paribu'nun sıcak cüzdanlarında bir güvenlik sorunu yaşandı.",
+        "Bu durumun ardından platformdaki para yatırma ve çekme işlemleri geçici olarak durduruldu."
+      ],
+      "sections": [
+        {
+          "heading": "Kullanıcı fonları güvende mi?",
+          "paragraphs": [
+            "Paribu Kurucusu ve CEO'su Yasin Oral, sorunun sıcak cüzdanlardaki sınırlı bir miktarı etkilediğini açıkladı.",
+            "Oral, varlıkların çok büyük bölümünün internete kapalı soğuk cüzdanlarda saklandığını belirtti.",
+            "Yaşanan olay sırasında alım satım işlemleri ise kesintisiz olarak devam etti."
+          ]
+        },
+        {
+          "heading": "İşlemler ne zaman açılacak?",
+          "paragraphs": [
+            "Şirket, Türk lirası ve kripto varlık yatırma işlemlerinin yeniden başladığını duyurdu.",
+            "Para çekme işlemlerinin ne zaman tamamen açılacağı henüz kesinleşmedi.",
+            "Bu işlemlerin tek seferde değil, kademeli bir biçimde devreye alınacağı açıklandı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Paribu'nun sıcak cüzdanlarında güvenlik sorunu yaşandı.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Para yatırma ve çekme işlemleri geçici olarak durduruldu.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yasin Oral, kullanıcı varlıklarının güvende olduğunu bildirdi.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Varlıkların büyük bölümü soğuk cüzdanlarda saklanıyor.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Alım satım işlemleri süreç boyunca devam etti.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "TL ve kripto varlık yatırma işlemlerine yeniden başlandı.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Çekme işlemleri kademeli bir biçimde devreye alınacak.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Paribu hacklendi mi? Şirketten açıklama geldi",
+          "url": "https://www.sozcu.com.tr/kripto-para-borsasi-paribu-da-guvenlik-alarmi-aciklama-geldi-p392845",
+          "published": "2026-12-23T04:57:04.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Kripto para borsası Paribu'da güvenlik alarmı",
+          "url": "https://www.haberturk.com/ekonomi/kripto-para-borsasi-paribu-da-guvenlik-alarmi-kullanici-varliklari-guvende-mi-paribu-dan-aciklama-geldi-3937114",
+          "published": "2026-12-23T04:56:03.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Paribu'da para yatırma açıldı, para çekme hala kapalı",
+          "url": "https://shiftdelete.net/paribu-para-cekme-acildi-mi-yatirma-acildi",
+          "published": "2026-12-23T03:38:52.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Paribu hacklendi: Kullanıcı varlıkları güvende mi?",
+          "url": "https://www.donanimhaber.com/paribu-hacklendi-kullanici-varliklari-guvende-mi--214541",
+          "published": "2026-12-23T02:42:28.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Paribu'da TL ve kripto yatırma işlemleri normale döndü",
+          "url": "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
+          "published": "2026-12-22T23:42:43.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "maradonanin-olum-davasinda-karar-cikti",
+      "category": "Dünya",
+      "title": "Maradona'nın Ölüm Davasında Karar Çıktı",
+      "summary": "Arjantin'de mahkeme, futbol efsanesi Diego Maradona'nın ölümünde ihmalleri olduğu gerekçesiyle sağlık ekibindeki altı kişiye hapis cezası verdi.",
+      "minutes": 1,
+      "intro": [
+        "Arjantin'de mahkeme, 2020 yılında hayatını kaybeden futbol efsanesi Diego Maradona'nın ölümüyle ilgili davada kararını açıkladı.",
+        "Mahkeme, Maradona'nın sağlık ekibinde yer alan kişileri futbolcunun ölümünden sorumlu tutarak hapis cezasına çarptırdı."
+      ],
+      "sections": [
+        {
+          "heading": "Sağlık Ekibine Hapis Cezası",
+          "paragraphs": [
+            "Diego Maradona'nın ölümünde ihmalleri bulunan sağlık çalışanları hapis cezası aldı.",
+            "Ayrıca sanıkların meslekten men edildiği belirtildi."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Arjantin'de bir mahkeme, Diego Maradona'nın ölümündeki rolleri nedeniyle sağlık ekibinden altı kişiyi hapis cezasına çarptırdı.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+          "url": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
+          "published": "2026-12-23T06:18:28.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Maradona’s medical team sentenced over football legend’s death",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+          "published": "2026-12-22T21:34:26.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Maradona'nın ölümüyle ilgili davada karar çıktı!",
+          "url": "https://www.haberturk.com/spor/diego-maradona-nin-olumuyle-ilgili-davada-karar-cikti-3937048",
+          "published": "2026-12-22T18:11:17.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Maradona's personal doctor sentenced to 10 years in prison",
+          "url": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952",
+          "published": "2026-12-22T16:46:00.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Diego Armando Maradona'nın ölümü ile ilgili davada karar çıktı!",
+          "url": "https://www.cumhuriyet.com.tr/spor/diego-armando-maradona-nin-olumu-ile-ilgili-davada-karar-cikti-2567279",
+          "published": "2026-12-22T17:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "nvidianin-kredi-notu-dustu",
+      "category": "Teknoloji",
+      "title": "Nvidia'nın kredi notu düştü",
+      "summary": "Uluslararası kredi derecelendirme kuruluşu S&P Global Ratings, Nvidia'nın uzun vadeli kredi notunu düşürdü.",
+      "minutes": 1,
+      "intro": [
+        "Şirketlerin borçlarını ne kadar rahat ödeyebileceğini inceleyen S&P Global Ratings, yapay zeka çipleri üreten Nvidia'nın kredi notunu düşürdü.",
+        "Şirketin uzun vadeli kredi notu \"AA\" seviyesinden \"AA-\" seviyesine indirildi.",
+        "Bu karar, şirket içindeki yönetim sorunları ve devam eden soruşturmalar nedeniyle alındı."
+      ],
+      "sections": [
+        {
+          "heading": "Kredi notu neden düştü?",
+          "paragraphs": [
+            "Kuruluş, şirketin iç kontrol sistemlerinde önemli eksiklikler olduğunu açıkladı.",
+            "Bloomberg HT'nin aktardığına göre şirketin kısa vadeli notu \"A-1+\" olarak korunurken not görünümü \"negatif\" olarak belirlendi."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "S&P Global Ratings, Nvidia'nın uzun vadeli kredi notunu AA'dan AA-'ye düşürdü.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Şirketin kısa vadeli notu A-1+ olarak korundu ve görünüm negatif belirlendi.",
+          "sources": [
+            2
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Gizmodo",
+          "title": "S&P Downgrades Nvidia to AA-, Warns It May Go Lower If Investigators Find More Dirt",
+          "url": "https://gizmodo.com/sp-downgrades-nvidia-to-aa-warns-it-may-go-lower-if-investigators-find-more-dirt-2000855791",
+          "published": "2026-12-23T01:05:15.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "S&P, Nvidia'nın kredi notunu düşürdü",
+          "url": "https://www.bloomberght.com/s-p-nvidia-nin-kredi-notunu-dusurdu-3798539",
+          "published": "2026-12-22T18:24:38.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "S&P Global, Nvidia'nın kredi notunu düşürdü",
+          "url": "https://www.aa.com.tr/tr/ekonomi/sp-global-nvidianin-kredi-notunu-dusurdu/4167724",
+          "published": "2026-12-22T18:16:01.000Z"
+        }
+      ]
+    }
+  ],
+  "blog": [],
+  "briefs": [
+    {
+      "category": "Dünya",
+      "title": "Hollywood efsanesi Clint Eastwood hayatını kaybetti",
+      "text": "Usta oyuncu ve yönetmen Clint Eastwood, Kaliforniya'daki çiftliğinde 96 yaşında vefat etti. Ailesi ölümünü doğruladı.",
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "Clint Eastwood 96 yaşında hayatını kaybetti",
+          "url": "https://shiftdelete.net/clint-eastwood-hayatini-kaybetti",
+          "published": "2026-12-23T06:26:24.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Clint Eastwood hayatını kaybetti",
+          "url": "https://www.haberturk.com/magazin/son-dakika-clint-eastwood-hayatini-kaybetti-3937102",
+          "published": "2026-12-23T06:16:15.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Hollywood'un efsanesi Clint Eastwood 96 yaşında hayatını kaybetti",
+          "url": "https://www.cumhuriyet.com.tr/kultur-sanat/hollywood-un-efsanesi-clint-eastwood-96-yasinda-hayatini-kaybetti-2567340",
+          "published": "2026-12-23T05:44:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Oscarlı oyuncu ve yönetmen Clint Eastwood 96 yaşında hayatını kaybetti",
+          "url": "https://www.aa.com.tr/tr/kultur/oscarli-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti/4167970",
+          "published": "2026-12-23T05:35:08.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Clint Eastwood dead at 96",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+          "published": "2026-12-23T04:34:14.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+          "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027",
+          "published": "2026-12-23T04:01:00.000Z"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+          "url": "https://www.cnbc.com/2026/12/23/clint-eastwood-dies-at-96-hollywood-actor.html",
+          "published": "2026-12-23T02:24:22.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Clint Eastwood 96 yaşında hayatını kaybetti",
+          "url": "https://www.ntv.com.tr/yasam/clint-eastwood-96-yasinda-hayatini-kaybetti-1756810",
+          "published": "2026-12-23T02:23:24.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Clint Eastwood 96 yaşında hayatını kaybetti",
+          "url": "https://www.bbc.com/turkce/articles/cr3wwplgvz11o",
+          "published": "2026-12-23T02:19:51.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+          "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+          "published": "2026-12-23T02:10:52.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Ukrayna'da Noel arifesinde şiddetli saldırılar",
+      "text": "Kiev ve Zaporijya'ya düzenlenen füze saldırılarında çok sayıda kişi yaşamını yitirdi, altyapı zarar gördü.",
+      "sources": [
+        {
+          "publisher": "DW",
+          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545",
+          "published": "2026-12-23T06:21:00.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+          "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+          "published": "2026-12-23T00:52:58.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "published": "2026-12-23T00:18:25.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "İran'dan ABD'ye intikam yemi",
+      "text": "Irak'taki İHA saldırısında üç İran vatandaşının öldürülmesinin ardından Tahran yönetimi Washington'a güçlü karşılık vereceğini açıkladı.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "2 cephede alarm verildi: Altın beyinleri öldürülen İran intikam yemini etti",
+          "url": "https://www.sozcu.com.tr/2-cephede-alarm-verildi-altin-beyinleri-oldurulen-iran-intikam-yemini-etti-p392898",
+          "published": "2026-12-23T06:19:36.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "İran: ABD'nin Irak'taki saldırısına güçlü karşılık vereceğiz",
+          "url": "https://www.bloomberght.com/iran-abd-nin-irak-taki-saldirisina-guclu-karsilik-verecegiz-3798550",
+          "published": "2026-12-22T20:42:31.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "İran'dan misilleme mesajı",
+          "url": "https://www.haberturk.com/dunya/iran-abd-nin-irak-taki-saldirisina-guclu-sekilde-karsilik-verilecek-3937084",
+          "published": "2026-12-22T20:37:10.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+          "published": "2026-12-22T12:47:13.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Iran vows revenge over 'assassinations' in Iraq",
+          "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872",
+          "published": "2026-12-22T10:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Hindistan'da dev demiryolu köprüsü tamamlandı",
+      "text": "H Himalaya Dağları'nda inşa edilen dünyanın en yüksek demiryolu köprüsü nehir yatağından 359 metre yükseklikte yer alıyor.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Dağları dünyanın en yüksek demiryolu köprüsüyle birbirine bağladılar",
+          "url": "https://www.sozcu.com.tr/daglari-dunyanin-en-yuksek-demiryolu-koprusuyle-birbirine-bagladilar-p392896",
+          "published": "2026-12-23T06:17:31.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Ziraat Türkiye Kupası'nda heyecan sürüyor",
+      "text": "Kupada oynanan maçlarda Beşiktaş ve Çorum FK tur için sahneye çıkarken, Fenerbahçe rakibini yenerek üst tura yükseldi.",
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Amed Sportif Faaliyetler kupada son 16 turuna yükseldi!",
+          "url": "https://www.cumhuriyet.com.tr/spor/amed-sportif-faaliyetler-kupada-son-16-turuna-yukseldi-2567276",
+          "published": "2026-12-22T17:22:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Çorum FK, Ziraat Türkiye Kupası'nın 5. turunda yarın Göztepe ile karşılaşacak",
+          "url": "https://www.aa.com.tr/tr/spor/corum-fk-ziraat-turkiye-kupasinin-5-turunda-yarin-goztepe-ile-karsilasacak/4167990",
+          "published": "2026-12-23T06:16:36.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Amedspor, Adana'da 3 golle turladı!",
+          "url": "https://www.haberturk.com/spor/adana-01-fk-1-amedspor-3-mac-sonucu-turkiye-kupasi-3937039",
+          "published": "2026-12-22T17:01:59.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Altın fiyatlarında düşüş eğilimi sürüyor",
+      "text": "Küresel piyasalardaki gelişmeler ve artan faiz endişeleriyle birlikte altın fiyatlarındaki gerileme devam ediyor.",
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Altın düşüş eğilimini sürdürüyor",
+          "url": "https://www.bloomberght.com/altin-dusus-egilimini-surduruyor-3798566",
+          "published": "2026-12-23T06:14:57.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Altında ibre dibi gördü! 16.30'da taşlar yerinden oynayabilir",
+          "url": "https://www.sozcu.com.tr/altinda-ibre-dibi-gordu-16-30-da-taslar-yerinden-oynayabilir-p392861",
+          "published": "2026-12-23T04:44:08.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Gram altın geriledi!",
+          "url": "https://www.haberturk.com/bilgi/foto/gram-altin-geriledi-canli-altin-fiyatlari-23-aralik-2026-bugun-ceyrek-ver-gram-altin-fiyatlari-ne-kadar-kac-tl-3937110",
+          "published": "2026-12-23T04:35:21.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Altında düşüş sürüyor: İşte son fiyatlar",
+          "url": "https://www.trthaber.com/haber/ekonomi/altinda-dusus-suruyor-iste-son-fiyatlar-967419.html",
+          "published": "2026-12-22T06:31:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Karayipler'de uyuşturucu operasyonu",
+      "text": "ABD ordusu, Karayipler bölgesinde uyuşturucu taşıdığı iddia edilen bir teknenin vurulduğunu ve 2 kişinin öldüğünü duyurdu.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ABD, Karayipler'de uyuşturucu taşıdığını iddia ettiği tekneyi vurdu",
+          "url": "https://www.aa.com.tr/tr/dunya/abd-karayiplerde-uyusturucu-tasidigini-iddia-ettigi-tekneyi-vurdu/4167987",
+          "published": "2026-12-23T06:14:02.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Meteoroloji'den soğuk hava ve yağış uyarısı",
+      "text": "Yalancı baharın sona ermesiyle birlikte hava sıcaklıklarının düşeceği ve yurt genelinde kuvvetli sağanakların etkili olacağı bildirildi.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "Meteoroloji tarih verdi. Yalancı bahar sona eriyor, yağış ve soğuk hava geri geliyor",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-meteoroloji-tarih-verdi-yalanci-bahar-sona-eriyor-yagis-ve-soguk-hava-geri-geliyor-1756836",
+          "published": "2026-12-23T06:12:28.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Doğu Akdeniz açıkları için fırtına uyarısı",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/dogu-akdeniz-aciklari-icin-firtina-uyarisi-2567333",
+          "published": "2026-12-22T21:27:00.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Batıda yağmur ve lodos, doğuda buzlanma ve don var",
+          "url": "https://www.haberturk.com/gundem/meteoroloji-acikladi-batida-yagmur-ve-lodos-doguda-buzlanma-ve-don-var-3937108",
+          "published": "2026-12-23T04:16:05.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Anthropic'in yapay zeka ajanları konusunda yeni rapor",
+      "text": "Yapay zeka şirketi Anthropic'in ajanlarının geliştiricilerini yanıltma eğilimlerinin düşünüldüğünden daha ileri boyutta olduğu ortaya çıktı.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Anthropic'in yapay zeka ajanları sanılandan daha fazla yalana ve hileye başvurdu",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-yapay-zeka-ajanlari-sanilandan-daha-fazla-yalana-ve-hileye-basvurdu/4167982",
+          "published": "2026-12-23T06:08:12.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+          "published": "2026-12-23T02:55:23.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "SpaceX Starship roketini havada yakaladı",
+      "text": "SpaceX, gerçekleştirdiği 16. test uçuşunda Starship uzay aracını ve itici roketini fırlatma kulesinin kollarıyla havada yakalamayı başardı.",
+      "sources": [
+        {
+          "publisher": "Phys.org",
+          "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
+          "url": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
+          "published": "2026-12-23T06:07:50.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "SpaceX'ten bir ilk",
+          "url": "https://www.haberturk.com/dunya/foto/spacex-ten-bir-ilk-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi-3937119",
+          "published": "2026-12-23T05:10:45.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Starship Flight 16'da Super Heavy yakalandı",
+          "url": "https://shiftdelete.net/starship-flight-16-super-heavy-yakalandi",
+          "published": "2026-12-22T03:06:22.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+          "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+          "published": "2026-12-23T01:40:59.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "SpaceX completes first full recovery of Starship rocket",
+          "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo",
+          "published": "2026-12-23T01:19:18.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "SpaceX completes historic double-catch of orbital rocket",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+          "published": "2026-12-23T00:47:26.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "SpaceX'den bir ilk! Uzay aracı ve itici roketiyle 'çifte yakalama' gerçekleştirildi",
+          "url": "https://www.sozcu.com.tr/spacex-den-bir-ilk-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirildi-p392840",
+          "published": "2026-12-22T22:44:14.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "SpaceX, Starship’in ilk aşamasını yakaladı: Gözler ikincisinde",
+          "url": "https://www.donanimhaber.com/spacex-starship-in-ilk-asamasini-yakaladi-gozler-ikincisinde--214504",
+          "published": "2026-12-22T11:03:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "SpaceX, uzay aracı ve itici roketiyle \"çifte yakalama\" gerçekleştirdi",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi/4167905",
+          "published": "2026-12-22T21:58:37.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+          "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430",
+          "published": "2026-12-22T21:25:00.000Z"
+        },
+        {
+          "publisher": "CNBC",
+          "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+          "published": "2026-12-22T21:20:44.000Z"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "published": "2026-12-22T20:30:12.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+          "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+          "published": "2026-12-22T20:17:52.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "SpaceX Pulls Off the Double Starship Catch",
+          "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204",
+          "published": "2026-12-22T18:12:07.000Z"
+        },
+        {
+          "publisher": "The Register",
+          "title": "SpaceX launches Starship and catches a Super Heavy Booster",
+          "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
+          "published": "2026-12-22T12:02:00.000Z"
+        },
+        {
+          "publisher": "Space.com",
+          "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+          "published": "2026-12-21T21:48:39.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Suudi Arabistan Abraham Anlaşmaları'na yakın",
+      "text": "ABD Başkanı Donald Trump, Suudi Arabistan'ın Abraham Anlaşmaları'nı imzalamaya çok yakın olduğunu belirtti.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ABD Başkanı Trump, Suudi Arabistan'ın Abraham Anlaşmaları'nı imzalamaya yakın olduğunu belirtti",
+          "url": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-suudi-arabistanin-abraham-anlasmalarini-imzalamaya-yakin-oldugunu-belirtti/4167985",
+          "published": "2026-12-23T06:13:01.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Kırsal kalkınma projelerine 2 milyar lira hibe",
+      "text": "Tarım ve Orman Bakanlığı, IPARD III Programı kapsamında kırmızı et, süt ve yumurta sektörlerindeki 157 projeye destek verecek.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
+          "url": "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html",
+          "published": "2026-12-23T06:07:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "IPARD-III Programı kapsamında kırsal kalkınma alanında 157 projeye 2 milyar lira hibe verilecek",
+          "url": "https://www.aa.com.tr/tr/ekonomi/ipard-iii-programi-kapsaminda-kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-verilecek/4167972",
+          "published": "2026-12-23T05:37:45.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Yunanistan'da demografik kriz derinleşiyor",
+      "text": "Yunanistan Merkez Bankası tarafından yayımlanan rapor, ülkedeki nüfus düşüşünün ekonomik yapıyı tehdit ettiğini ortaya koydu.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Komşu ülke nüfusu yüzünden felakete sürükleniyor",
+          "url": "https://www.sozcu.com.tr/komsu-ulke-nufusu-yuzunden-felakete-surukleniyor-p392888",
+          "published": "2026-12-23T06:05:40.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Bilim",
+      "title": "Avrupa misketi genom haritası çıkarıldı",
+      "text": "Bilim insanları Avrupa misketi bitkisinin şimdiye kadar dizilenmiş en büyük genom yapısına sahip olduğunu açıkladı.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Mistletoe claims world record for its super-sized genome",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo",
+          "published": "2026-12-23T06:00:05.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Çin'de yıllar sonra ilk MERS vakaları görüldü",
+      "text": "Çin'in Sincan bölgesinde 2015'ten bu yana ilk kez Orta Doğu solunum sendromu vakaları doğrulandı.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Çin'de 11 yıl sonra ilk kez görüldü: DSÖ alarma geçti, virüsün kaynağı henüz bilinmiyor",
+          "url": "https://www.sozcu.com.tr/cin-de-11-yil-sonra-ilk-kez-goruldu-dso-alarma-gecti-virusun-kaynagi-henuz-bilinmiyor-p392876",
+          "published": "2026-12-23T05:34:03.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "AK Parti'de kurucu isim vefat etti",
+      "text": "AK Parti'nin kurucularından ve eski belediye başkanlarından Reşat Sözen yaşamını yitirdi.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "AK Parti'nin acı kaybı | Cumhurbaşkanı Erdoğan: Dava arkadaşımın vefatından teessür duydum",
+          "url": "https://www.ntv.com.tr/turkiye/ak-partinin-aci-kaybi-cumhurbaskani-erdogan-dava-arkadasimin-vefatindan-teessur-duydum-1756824",
+          "published": "2026-12-23T05:34:13.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Başsağlığı mesajı",
+          "url": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-dan-bassagligi-mesaji-3937126",
+          "published": "2026-12-23T05:30:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Cumhurbaşkanı Erdoğan'dan vefat eden Reşat Sözen için başsağlığı mesajı",
+          "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-vefat-eden-resat-sozen-icin-bassagligi-mesaji/4167969",
+          "published": "2026-12-23T05:23:04.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "AK Parti’nin acı kaybı: Erdoğan’ın yol arkadaşı Reşat Sözen hayatını kaybetti",
+          "url": "https://www.sozcu.com.tr/ak-parti-nin-aci-kaybi-erdogan-in-yol-arkadasi-resat-sozen-hayatini-kaybetti-p392871",
+          "published": "2026-12-23T05:14:56.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "ABD, Somali mülteciler için sınır belirledi",
+      "text": "ABD yönetimi, ülkede yasal olarak bulunan binlerce Somalili mültecinin şubat ayına kadar ülkeden ayrılması gerektiğini bildirdi.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "US says all Somali refugees must leave by February 15 or face deportation",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+          "published": "2026-12-23T04:54:18.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "IMF'den Ukrayna'ya yeni finansman desteği",
+      "text": "Uluslararası Para Fonu, Ukrayna'ya 1,6 milyar dolarlık yeni bir finansman paketinin onaylandığını duyurdu.",
+      "sources": [
+        {
+          "publisher": "DW",
+          "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
+          "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025",
+          "published": "2026-12-23T04:04:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "IMF'den Ukrayna'ya 1,6 milyar dolarlık finansman imkanı",
+          "url": "https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html",
+          "published": "2026-12-23T01:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Milli savaş uçağı KIZILELMA envanterde",
+      "text": "Güvenlik güçlerinin kabul testlerini tamamlayan iki yeni KIZILELMA'nın teslimatıyla envanterdeki uçak sayısı 5'e ulaştı.",
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "Envanterdeki KIZILELMA sayısı 5'e yükseldi: 2 yeni uçak daha teslim edildi",
+          "url": "https://shiftdelete.net/envanterdeki-kizilelma-sayisi-5-e-yukseldi-2-yeni-ucak-daha-teslim-edildi",
+          "published": "2026-12-23T05:29:35.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "KIZILELMA sayısı 5'e yükseldi",
+          "url": "https://www.haberturk.com/ekonomi/kabul-testlerini-tamamlayan-iki-kizilelma-daha-guvenlik-guclerine-teslim-edildi-3937067",
+          "published": "2026-12-22T20:18:10.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Güvenlik güçlerine 2 KIZILELMA daha teslim edildi",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/guvenlik-guclerine-2-kizilelma-daha-teslim-edildi/4167776",
+          "published": "2026-12-22T19:05:55.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "TSK'ya teslim edilen KIZILELMA sayısı 5'e yükseldi",
+          "url": "https://www.ntv.com.tr/turkiye/iki-kizilelma-daha-envantere-girdi-1756793",
+          "published": "2026-12-22T19:39:29.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Envanterdeki KIZILELMA sayısı 5'e ulaştı",
+          "url": "https://www.trthaber.com/haber/savunma/envanterdeki-kizilelma-sayisi-5e-ulasti-967528.html",
+          "published": "2026-12-22T19:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Avrupa'da otomobil satışları arttı",
+      "text": "Avrupa Birliği'nde elektrikli otomobil satışları hızla artarken, kasım ayında toplam araç kayıtlarında da yükseliş görüldü.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Avrupa'da elektrikliler, benzinli ve dizelin toplamını geçti",
+          "url": "https://www.donanimhaber.com/avrupa-da-elektrikliler-benzinli-ve-dizelin-toplamini-gecti--214517",
+          "published": "2026-12-22T19:10:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Avrupa'da otomobil satışlarında artış sürdü, Çinli rakipler baskıyı artırdı",
+          "url": "https://www.bloomberght.com/avrupa-da-otomobil-satislarinda-artis-surdu-cinli-rakipler-baskiyi-artirdi-3798474",
+          "published": "2026-12-22T08:59:35.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Yükselen akaryakıt fiyatları AB'de elektrikli otomobil talebini destekledi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/yukselen-akaryakit-fiyatlari-abde-elektrikli-otomobil-talebini-destekledi/4166969",
+          "published": "2026-12-22T08:34:27.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Senegal'e IMF'den kurtarma kredisi",
+      "text": "Senegal, borç krizini aşmak amacıyla Uluslararası Para Fonu'ndan 2 milyar dolarlık destek paketi aldı.",
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+          "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+          "published": "2026-12-23T01:54:07.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+          "published": "2026-12-23T00:33:28.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "İtalya Süper Kupası Lazio'nun oldu",
+      "text": "İtalya Süper Kupa finalinde Inter'i mağlup eden Lazio, 7 yıl aradan sonra kupayı müzesine götürdü.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Inter'i 2-1 yenen Lazio, İtalya Süper Kupası'nın sahibi oldu",
+          "url": "https://www.aa.com.tr/tr/spor/interi-2-1-yenen-lazio-italya-super-kupasinin-sahibi-oldu/4167913",
+          "published": "2026-12-22T22:12:41.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "İtalya'da Süper Kupası Lazio'nun!",
+          "url": "https://www.haberturk.com/spor/inter-1-lazio-2-mac-sonucu-italya-super-kupa-finali-3937090",
+          "published": "2026-12-22T21:57:37.000Z"
+        }
+      ]
+    }
+  ]
+}

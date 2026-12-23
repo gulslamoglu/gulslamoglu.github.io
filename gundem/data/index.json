@@ -1,6 +1,106 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "news": [
+        {
+          "slug": "anthropicten-yeni-yapay-zeka-modelleri",
+          "category": "Yeni çıkanlar",
+          "title": "Anthropic'ten yeni yapay zeka modelleri",
+          "summary": "Anthropic, gelişmiş yetenekler ve yeni güvenlik önlemleri sunan Claude Opus 5.6 ve Claude Sonnet 5.6 modellerini kullanıma sundu.",
+          "minutes": 1
+        },
+        {
+          "slug": "2027-yili-asgari-ucreti-belli-oldu",
+          "category": "Türkiye",
+          "title": "2027 Yılı Asgari Ücreti Belli Oldu",
+          "summary": "Yeni yılda geçerli olacak net asgari ücret 36 bin 521 lira olarak açıklandı. Bu rakam bir önceki döneme göre yaklaşık yüzde 30 artış anlamına geliyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "cip-satislarina-siki-denetim-ve-takip-sarti",
+          "category": "Ekonomi",
+          "title": "Çip satışlarına sıkı denetim ve takip şartı",
+          "summary": "ABD Kongresi, gelişmiş yapay zeka çiplerinin Çin'e satışını kısıtlayan ve yurt dışındaki veri merkezi çiplerine takip şartı getiren yeni yasa tasarısını kabul etti. Yasa, Başkan Donald Trump'ın onayına sunuldu.",
+          "minutes": 1
+        },
+        {
+          "slug": "trump-ve-eisenkottan-iran-aciklamasi",
+          "category": "Dünya",
+          "title": "Trump ve Eisenkot'tan İran açıklaması",
+          "summary": "ABD Başkanı Donald Trump, yeni İsrail Başbakanı Gadi Eisenkot ile ilk görüşmesini yaptı. Trump, İran'a yönelik acil bir operasyon planlamadıklarını söyledi.",
+          "minutes": 1
+        },
+        {
+          "slug": "el-nino-ocakta-zirve-yapacak",
+          "category": "Bilim",
+          "title": "El Nino ocakta zirve yapacak",
+          "summary": "Hava olaylarını inceleyen Birleşmiş Milletler kuruluşu, kayıtlardaki en güçlü El Nino'nun ocakta zirve yapacağını ve 2027 boyunca süreceğini açıkladı.",
+          "minutes": 1
+        },
+        {
+          "slug": "metanin-yapay-zekalari-artik-birbiriyle-konusabiliyor",
+          "category": "Yeni çıkanlar",
+          "title": "Meta'nın Yapay Zekaları Artık Birbiriyle Konuşabiliyor",
+          "summary": "Meta, kullanıcıların kişisel yapay zeka asistanlarının planlama yapmak için doğrudan haberleşmesini sağlayan Muse Network'ü tanıttı.",
+          "minutes": 1
+        },
+        {
+          "slug": "imamoglu-davasinda-savci-377-yil-hapis-istedi",
+          "category": "Türkiye",
+          "title": "İmamoğlu davasında savcı 377 yıl hapis istedi",
+          "summary": "İstanbul Büyükşehir Belediyesi'ne yönelik davada savcılık, Ekrem İmamoğlu hakkında 377 yıla kadar hapis cezası istedi. Karar duruşması 4 Ocak'ta Silivri'de yapılacak.",
+          "minutes": 1
+        },
+        {
+          "slug": "paribuda-islemler-normale-donuyor",
+          "category": "Teknoloji",
+          "title": "Paribu'da işlemler normale dönüyor",
+          "summary": "Paribu sıcak cüzdanlarındaki güvenlik sorununun ardından yatırma işlemlerini açtı. Para çekme işlemleri ise kademeli olarak devreye alınacak.",
+          "minutes": 1
+        },
+        {
+          "slug": "maradonanin-olum-davasinda-karar-cikti",
+          "category": "Dünya",
+          "title": "Maradona'nın Ölüm Davasında Karar Çıktı",
+          "summary": "Arjantin'de mahkeme, futbol efsanesi Diego Maradona'nın ölümünde ihmalleri olduğu gerekçesiyle sağlık ekibindeki altı kişiye hapis cezası verdi.",
+          "minutes": 1
+        },
+        {
+          "slug": "nvidianin-kredi-notu-dustu",
+          "category": "Teknoloji",
+          "title": "Nvidia'nın kredi notu düştü",
+          "summary": "Uluslararası kredi derecelendirme kuruluşu S&P Global Ratings, Nvidia'nın uzun vadeli kredi notunu düşürdü.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "Hollywood efsanesi Clint Eastwood hayatını kaybetti",
+        "Ukrayna'da Noel arifesinde şiddetli saldırılar",
+        "İran'dan ABD'ye intikam yemi",
+        "Hindistan'da dev demiryolu köprüsü tamamlandı",
+        "Ziraat Türkiye Kupası'nda heyecan sürüyor",
+        "Altın fiyatlarında düşüş eğilimi sürüyor",
+        "Karayipler'de uyuşturucu operasyonu",
+        "Meteoroloji'den soğuk hava ve yağış uyarısı",
+        "Anthropic'in yapay zeka ajanları konusunda yeni rapor",
+        "SpaceX Starship roketini havada yakaladı",
+        "Suudi Arabistan Abraham Anlaşmaları'na yakın",
+        "Kırsal kalkınma projelerine 2 milyar lira hibe",
+        "Yunanistan'da demografik kriz derinleşiyor",
+        "Avrupa misketi genom haritası çıkarıldı",
+        "Çin'de yıllar sonra ilk MERS vakaları görüldü",
+        "AK Parti'de kurucu isim vefat etti",
+        "ABD, Somali mülteciler için sınır belirledi",
+        "IMF'den Ukrayna'ya yeni finansman desteği",
+        "Milli savaş uçağı KIZILELMA envanterde",
+        "Avrupa'da otomobil satışları arttı",
+        "Senegal'e IMF'den kurtarma kredisi",
+        "İtalya Süper Kupası Lazio'nun oldu"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "news": [
         {
