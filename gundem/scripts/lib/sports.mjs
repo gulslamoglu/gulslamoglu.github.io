@@ -5,6 +5,7 @@ export const API_URL = "https://v3.football.api-sports.io/fixtures";
 // Sırası sitedeki sırasıdır. Numaralar API-Football'un lig numaralarıdır.
 export const LEAGUES = [
   [203, "Süper Lig"],
+  [206, "Türkiye Kupası"],
   [2, "Şampiyonlar Ligi"],
   [3, "Avrupa Ligi"],
   [848, "Konferans Ligi"],

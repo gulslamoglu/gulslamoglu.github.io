@@ -143,7 +143,7 @@ async function sportsPage() {
         el("h2", {}, `${index === 0 ? "Bugün" : "Dün"}, ${dayName(day.date, {})}`),
         matchCount(day) ? el("div", { className: "leagues" }, day.leagues.map((league) => leagueBlock(league)))
           : el("p", { className: "note" }, "Takip ettiğimiz liglerde maç yok."))),
-      el("p", { className: "sports-note" }, `Süper Lig, Avrupa kupaları ve beş büyük Avrupa ligi. Kaynak: API-Football. Son güncelleme: ${updatedAt(data.updated)}.`)),
+      el("p", { className: "sports-note" }, `Süper Lig, Türkiye Kupası, Avrupa kupaları ve beş büyük Avrupa ligi. Kaynak: API-Football. Son güncelleme: ${updatedAt(data.updated)}.`)),
   };
 }
 
