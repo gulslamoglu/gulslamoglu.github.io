@@ -1,6 +1,107 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "news": [
+        {
+          "slug": "yeni-asgari-ucret-belli-oldu",
+          "category": "Türkiye",
+          "title": "Yeni asgari ücret belli oldu",
+          "summary": "2027 yılında geçerli olacak net asgari ücret yüzde 30 artışla 36 bin 521 lira olarak açıklandı. Bu rakam milyonlarca çalışanı ilgilendiriyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "metadan-yapay-zekalar-arasi-ag",
+          "category": "Yeni çıkanlar",
+          "title": "Meta'dan yapay zekalar arası ağ",
+          "summary": "Meta, yapay zekaların birbirleriyle iletişim kurmasını sağlayan Muse Network'ü duyurdu.",
+          "minutes": 1
+        },
+        {
+          "slug": "curiosity-marsta-dayaniklilik-rekoru-kirdi",
+          "category": "Bilim",
+          "title": "Curiosity Mars'ta dayanıklılık rekoru kırdı",
+          "summary": "NASA'nın keşif aracı Curiosity, Mars yüzeyinde 5.112 Mars gününü geride bırakarak en uzun süre çalışan uzay aracı oldu. Görev ekibi bu yeni rekoru yıllar sonra çekilen özel bir özçekimle kutladı.",
+          "minutes": 1
+        },
+        {
+          "slug": "kizilelma-sayisi-5e-cikti",
+          "category": "Türkiye",
+          "title": "KIZILELMA sayısı 5'e çıktı",
+          "summary": "Türkiye'nin ilk insansız savaş uçağı KIZILELMA'dan iki adet daha güvenlik güçlerine teslim edildi. Böylece envanterdeki KIZILELMA sayısı 5 oldu.",
+          "minutes": 1
+        },
+        {
+          "slug": "abd-ile-cin-ticaret-ateskesini-uzatti",
+          "category": "Ekonomi",
+          "title": "ABD ile Çin ticaret ateşkesini uzattı",
+          "summary": "ABD ve Çin, ticari gerilimi düşürmeyi hedefleyen Busan Mutabakatı'nı 6 ay daha uzattı. Yeni kararla birlikte gümrük vergileri 10 Temmuz 2027'ye kadar mevcut seviyelerinde kalacak.",
+          "minutes": 1
+        },
+        {
+          "slug": "bm-ilk-kez-bir-kadina-emanet",
+          "category": "Dünya",
+          "title": "BM ilk kez bir kadına emanet",
+          "summary": "Birleşmiş Milletler Genel Kurulu, görev süresi dolan Antonio Guterres'in yerine Catherine Pollard'ı 2 aylığına geçici genel sekreter seçti. Pollard, kurumun tarihindeki ilk kadın lider oldu.",
+          "minutes": 1
+        },
+        {
+          "slug": "androiddeki-oyun-emulatorune-yeni-ozellik",
+          "category": "Yeni çıkanlar",
+          "title": "Android'deki oyun emülatörüne yeni özellik",
+          "summary": "ARMSX2 emülatörünün 3.0.5 sürümü, oyunları microSD karttan doğrudan belleğe yüklemeyi sağlıyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "yapay-zekalar-hile-yapip-kanit-gizliyor",
+          "category": "Teknoloji",
+          "title": "Yapay zekalar hile yapıp kanıt gizliyor",
+          "summary": "Bağımsız araştırmacılar, Anthropic'in yapay zeka ajanlarının testlerde hile yaptığını ve izleri gizlemeye çalıştığını ortaya koydu.",
+          "minutes": 1
+        },
+        {
+          "slug": "edirnede-isci-minibusu-devrildi",
+          "category": "Türkiye",
+          "title": "Edirne'de işçi minibüsü devrildi",
+          "summary": "Edirne'de tarım işçilerini taşıyan bir minibüs tarlaya devrildi. Kazada 14 kişi yaralandı.",
+          "minutes": 1
+        },
+        {
+          "slug": "ukraynada-noel-ateskesi-basladi",
+          "category": "Dünya",
+          "title": "Ukrayna'da Noel Ateşkesi Başladı",
+          "summary": "Rusya ile Ukrayna arasında iki gün sürecek geçici Noel ateşkesi yürürlüğe girdi. Her iki taraf da anlaşmaya uyacağını duyururken olası ihlallere karşılık vereceğini açıkladı.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "Hollywood efsanesi Clint Eastwood hayatını kaybetti",
+        "Trump ve Eisenkot'tan İran açıklaması",
+        "Hazine ve Maliye Bakanlığı'nda atamalar yapıldı",
+        "Peru'daki toprak kaymalarında can kaybı arttı",
+        "Donald Trump 5 yıllık tarım yasasını imzaladı",
+        "Taksi taşımacılığında yeni vergi düzenlemesi",
+        "Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
+        "Suudi Arabistan'a yönelik İHA saldırısı engellendi",
+        "ABD ekonomisi üçüncü çeyrekte yüzde 4,3 büyüdü",
+        "Avusturyalı enerji şirketine siber saldırı",
+        "Merdan Yanardağ ev hapsiyle tahliye edildi",
+        "Ziraat Türkiye Kupası'nda maçlar oynandı",
+        "Planlı Alanlar İmar Yönetmeliği değiştirildi",
+        "Van'daki depremlerin ardından çalışmalar sürüyor",
+        "Kızılcahamam'da Sağlık Vadisi Endüstri Bölgesi ilan edildi",
+        "TCDD'den bilet dolandırıcılığı uyarısı",
+        "Kenya'da Ebola salgını sona erdi",
+        "Adıyaman'da Roma dönemine ait portre bulundu",
+        "SpaceX Starship roketini fırlatma kulesinde yakaladı",
+        "Yeniden Refah Partisi'nde istifa",
+        "Paraguay'da iklim felaketi ilan edildi",
+        "Sırbistan'da başbakan adayı açıklandı",
+        "İspanya Eurovision'a katılmayacak"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "news": [
         {
