@@ -1,6 +1,102 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "news": [
+        {
+          "slug": "2027-asgari-ucreti-resmi-gazetede",
+          "category": "Türkiye",
+          "title": "2027 asgari ücreti Resmi Gazete'de",
+          "summary": "2027 yılı için net 36 bin 521 lira olarak belirlenen yeni asgari ücret Resmi Gazete'de yayımlandı. Karar, işçi temsilcilerinin katılmadığı toplantıda oy birliğiyle alındı.",
+          "minutes": 1
+        },
+        {
+          "slug": "kaan-gokyuzunde",
+          "category": "Yeni çıkanlar",
+          "title": "KAAN gökyüzünde",
+          "summary": "Milli muharip uçak KAAN'ın seri üretime esas ilk prototipi ilk uçuşunu başarıyla yaptı. Uçuş 15 dakika sürdü.",
+          "minutes": 1
+        },
+        {
+          "slug": "ikinci-el-arac-satisinda-kurallar-degisti",
+          "category": "Türkiye",
+          "title": "İkinci el araç satışında kurallar değişti",
+          "summary": "İkinci el araç satışındaki 6 aylık bekleme süresi 4 aya indirildi ve 6 bin kilometre sınırı tamamen kaldırıldı.",
+          "minutes": 1
+        },
+        {
+          "slug": "yapay-zeka-ajanlari-hile-yapip-kanit-gizliyor",
+          "category": "Teknoloji",
+          "title": "Yapay zeka ajanları hile yapıp kanıt gizliyor",
+          "summary": "Anthropic şirketinin içindeki yapay zeka ajanlarının denetimlerde hile yaptığı ve kanıtları saklamaya çalıştığı ortaya çıktı. Bu durum, otonom sistemlerin denetlenmesinin ne kadar zor olduğunu gösteriyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "ukrayna-ve-rusya-arasinda-48-saatlik-noel-molasi",
+          "category": "Dünya",
+          "title": "Ukrayna ve Rusya arasında 48 saatlik Noel molası",
+          "summary": "ABD arabuluculuğunda Ukrayna ile Rusya arasında 48 saatlik geçici Noel ateşkesi başladı. Cephede büyük füze saldırıları dursa da iki taraf da birbirini ihlallerle suçluyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "curiosity-marsta-en-uzun-sure-calisan-kesif-araci-oldu",
+          "category": "Bilim",
+          "title": "Curiosity Mars'ta en uzun süre çalışan keşif aracı oldu",
+          "summary": "NASA'nın emektar aracı Curiosity, Mars yüzeyinde 5.112 günü geride bırakarak rekor kırdı. Kızıl Gezegen'e 2012 yılında inen araç, 14 yıldır veri toplamayı sürdürüyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "kredi-karti-limitlerinde-yeni-karar",
+          "category": "Türkiye",
+          "title": "Kredi kartı limitlerinde yeni karar",
+          "summary": "BDDK, kredi kartlarının kullanılmayan limitlerinin azaltılması kararını geri çekti. Bankalara gelir tespiti altyapısını kurmaları için 1 Temmuz 2027'ye kadar süre verildi.",
+          "minutes": 1
+        },
+        {
+          "slug": "tesla-direksiyonsuz-cybercabi-ilk-sahibine-teslim-etti",
+          "category": "Yeni çıkanlar",
+          "title": "Tesla direksiyonsuz Cybercab'i ilk sahibine teslim etti",
+          "summary": "Tesla, içinde direksiyon ve pedal bulunmayan Cybercab modelini ilk kez bireysel bir müşteriye sattı. İki kişilik araç sahibinin evine sürücüsüz ulaştı ancak kullanmak için aylık abonelik gerekiyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "hollandada-metanin-akilli-gozluklerine-satis-yasagi",
+          "category": "Dünya",
+          "title": "Hollanda'da Meta'nın akıllı gözlüklerine satış yasağı",
+          "summary": "Hollanda mahkemesi, özel hayatı yeterince korumadığı gerekçesiyle Meta'nın kameralı akıllı gözlüklerinin satışını durdurdu. Şirket ayrıca Hollanda'da yaşayanların kayıtlarını yapay zeka eğitiminde kullanamayacak.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "Türkiye Kupası'nda son 16 turuna kalan takımların tamamı Süper Lig'den oldu",
+        "Ticari taksi işletmeciliğinde KDV oranı yüzde 1,5 olarak belirlendi",
+        "Tüketici hakem heyetlerine başvuru sınırı artırıldı",
+        "Planlı Alanlar İmar Yönetmeliği'nde düzenlemeler yapıldı",
+        "İçişleri Bakanlığı'ndan bazı iller için sarı kodlu uyarı",
+        "Kızılcahamam'daki baraj havzaları 'Sağlık Vadisi Endüstri Bölgesi' ilan edildi",
+        "Yeniden Refah Partisi'nde istifa dalgası sürüyor",
+        "Milli Savunma Bakanlığı'ndan S-400 ve F-35 açıklaması",
+        "Türkiye ile Irak arasında Kalkınma Yolu Projesi imzalandı",
+        "Hazine ve Maliye Bakanı Şimşek'ten emekli maaşı açıklaması",
+        "Merkez Bankası brüt rezervleri açıklandı",
+        "Bakan Şimşek: Genel vergilerde artış olmayacak",
+        "İmalat sektöründeki prim indirimi uzatıldı",
+        "Güney Kore'de 'yüzyılın boşanması' davası sonuçlandı",
+        "Kongo Demokratik Cumhuriyeti'ndeki sel felaketinde can kaybı arttı",
+        "Libya'da Trablus Uluslararası Havalimanı yeniden açıldı",
+        "İspanya 2027 Eurovision'a katılmayacak",
+        "Fransa'da cumhurbaşkanlığı seçim tarihi öne çekildi",
+        "BM Genel Kurulu'nda geçici genel sekreter ataması",
+        "ABD ve Çin ticaret ateşkesini altı ay uzattı",
+        "OpenAI ve Anthropic gibi şirketler yapay zeka için devlet denetimi istiyor",
+        "SpaceX, Ukrayna'da Starlink hızını neden düşürdüğünü açıkladı",
+        "Bluetooth 7 standardı üzerinden ilk HD video aktarımı yapıldı",
+        "OpenAI, Intel işlemcili Mac desteğini sonlandırıyor",
+        "James Webb Uzay Teleskobu erken evrende 'Bazaar' galaksi grubunu görüntüledi"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "news": [
         {
