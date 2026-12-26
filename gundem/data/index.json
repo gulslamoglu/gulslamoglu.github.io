@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "news": [
+        {
+          "slug": "metanin-akilli-gozluklerine-hollandada-satis-yasagi",
+          "category": "Yeni çıkanlar",
+          "title": "Meta'nın akıllı gözlüklerine Hollanda'da satış yasağı",
+          "summary": "Mahremiyet ihlali gerekçesiyle Meta'nın akıllı gözlüklerinin Hollanda'daki satışı durduruldu. Şirket, karara uymadığı takdirde günlük para cezasıyla karşı karşıya kalacak.",
+          "minutes": 1
+        },
+        {
+          "slug": "tesla-direksiyonsuz-ilk-arabasini-satti",
+          "category": "Yeni çıkanlar",
+          "title": "Tesla direksiyonsuz ilk arabasını sattı",
+          "summary": "Bloomberg HT'nin haberine göre Tesla, direksiyonu ve pedalları bulunmayan robotaksisi Cybercab'i ilk kez özel bir alıcıya teslim etti.",
+          "minutes": 1
+        },
+        {
+          "slug": "ingilterede-akilli-gozluk-rahatsizligi",
+          "category": "Teknoloji",
+          "title": "İngiltere'de Akıllı Gözlük Rahatsızlığı",
+          "summary": "İngiltere'de yapılan bir ankete göre halkın yüzde 60'ı çevresinde akıllı gözlük kullanılmasından rahatsızlık duyuyor. Siyasilerin bu cihazları kullanmasını tamamen kabul edilemez buluyorlar.",
+          "minutes": 1
+        },
+        {
+          "slug": "cine-yeni-cip-kisitlamasi-geliyor",
+          "category": "Teknoloji",
+          "title": "Çin'e yeni çip kısıtlaması geliyor",
+          "summary": "ABD Başkanı Donald Trump, Çin'in gelişmiş yapay zeka çiplerine erişimini sınırlayan yasa tasarısını imzalayacağını açıkladı. Çin ise bu hamleye karşı önlem alacağını duyurdu.",
+          "minutes": 1
+        },
+        {
+          "slug": "2027-asgari-ucreti-aciklandi",
+          "category": "Türkiye",
+          "title": "2027 asgari ücreti açıklandı",
+          "summary": "Resmi Gazete'de yayımlanan karara göre 2027 yılı net asgari ücreti 36 bin 521 lira oldu. Yeni rakamlar açıklandı.",
+          "minutes": 1
+        },
+        {
+          "slug": "ikinci-el-arac-satisinda-kurallar-esnetildi",
+          "category": "Türkiye",
+          "title": "İkinci el araç satışında kurallar esnetildi",
+          "summary": "İkinci el taşıt ticaretindeki 6 aylık bekleme süresi 4 aya indirildi ve 6 bin kilometre şartı tamamen kaldırıldı. Tavsiye edilen sıfır fiyatının üzerinde ilan verme yasağı ise 1 Temmuz 2027'ye kadar uzatıldı.",
+          "minutes": 1
+        },
+        {
+          "slug": "kaan-seri-uretime-bir-adim-daha-yaklasti",
+          "category": "Türkiye",
+          "title": "KAAN Seri Üretime Bir Adım Daha Yaklaştı",
+          "summary": "Milli savaş uçağı KAAN'ın seri üretime temel olacak ilk prototipi ilk uçuşunu yaptı. KAAN-1 adı verilen model, yer testlerinin ardından başarıyla havalandı.",
+          "minutes": 1
+        },
+        {
+          "slug": "sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi",
+          "category": "Türkiye",
+          "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+          "summary": "Ulaştırma ve Altyapı Bakanlığı Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi. Kemal Yüksek ise görevden alındı.",
+          "minutes": 1
+        },
+        {
+          "slug": "rusya-ile-ukrayna-arasindaki-ateskes-bitti",
+          "category": "Ekonomi",
+          "title": "Rusya ile Ukrayna arasındaki ateşkes bitti",
+          "summary": "Rusya ile Ukrayna arasında Katoliklerin Noel tatili nedeniyle ilan edilen 48 saatlik geçici ateşkes sona erdi. Sürenin bitimiyle birlikte Ukrayna'nın başkenti Kyiv yeniden füze saldırısına uğradı.",
+          "minutes": 1
+        },
+        {
+          "slug": "perudaki-toprak-kaymasinda-can-kaybi-artti",
+          "category": "Dünya",
+          "title": "Peru'daki toprak kaymasında can kaybı arttı",
+          "summary": "Peru'daki toprak kaymalarında hayatını kaybedenlerin sayısı 73'e çıktı ve onlarca kişi aranıyor.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "Bakan Şimşek'ten Vergi Açıklaması",
+        "Tüketici Hakem Heyetleri Başvuru Sınırı Artırıldı",
+        "Kongo'daki Sel Felaketinde Can Kaybı Arttı",
+        "Finlandiya'dan Rusya'ya Hava Sahası Tepkisi",
+        "Meteoroloji'den Sağanak Yağış ve Kar Uyarısı",
+        "Mersin'de Soba Faciası",
+        "Sakarya'daki 15 Yıllık Kayıp Dosyasında Tutuklama",
+        "Ekvador'daki Yağışlar Can Aldı",
+        "Tarımsal Destek Ödemeleri Hesaplara Aktarılıyor",
+        "Türkiye Kupası Son 16 Eşleşmeleri Belli Oldu",
+        "İstanbul'da Yağmur Trafiği Kilitledi",
+        "Kardere Köyünde Deprem Hasarları İnceleniyor",
+        "Libya'da Trablus Havalimanı Yeniden Açıldı",
+        "ABD'de Kötü Hava Şartları Ulaşımı Aksattı",
+        "BM Genel Kurulu'ndan Gazze İçin Ateşkes Kararı",
+        "Nijerya'da Difteri Salgını Can Aldı",
+        "WhatsApp'a Kuantum Sonrası Şifreleme Geliyor",
+        "X'in Uzun Makale Özelliği Ücretsiz Oldu",
+        "Türkiye'nin İhracatında Rekor",
+        "YASED'den 'Made in Europe' Uyarısı",
+        "James Webb'den Erken Evren Keşfi"
+      ]
+    },
+    {
       "date": "2026-12-25",
       "news": [
         {

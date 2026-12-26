@@ -1,0 +1,1358 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T04:56:41.396Z",
+  "news": [
+    {
+      "slug": "metanin-akilli-gozluklerine-hollandada-satis-yasagi",
+      "category": "Yeni çıkanlar",
+      "title": "Meta'nın akıllı gözlüklerine Hollanda'da satış yasağı",
+      "summary": "Mahremiyet ihlali gerekçesiyle Meta'nın akıllı gözlüklerinin Hollanda'daki satışı durduruldu. Şirket, karara uymadığı takdirde günlük para cezasıyla karşı karşıya kalacak.",
+      "minutes": 1,
+      "intro": [
+        "Hollanda'da bir mahkeme, Meta'nın yapay zeka destekli akıllı gözlüklerinin satışını derhal durdurma kararı aldı.",
+        "Bu karar, cihazların insanların haberi ve izni olmadan gizlice video çekmeyi kolaylaştırması ve kişisel gizliliği ihlal etmesi nedeniyle alındı."
+      ],
+      "sections": [
+        {
+          "heading": "Gözlükler neden yasaklandı?",
+          "paragraphs": [
+            "Mahkeme, gözlüklerin sıradan gözlüklerden ayırt edilmesini zorlaştıran tasarımı yüzünden insanların gizlice kaydedilip kaydedilmediklerini anlamasının güç olduğuna dikkat çekti.",
+            "Meta'nın Hollanda'da yaşayan kişilere ait kayıtları yapay zeka modellerini eğitmek için kullanması da yasaklandı."
+          ]
+        },
+        {
+          "heading": "Meta ne kadar ceza ödeyecek?",
+          "paragraphs": [
+            "Meta'nın karara uyması için 18 Ocak'a kadar süresi bulunuyor.",
+            "Bu tarihten sonra ihlalin devam etmesi halinde şirkete günlük 100 bin euro para cezası uygulanabilecek ve cezanın toplam üst sınırı 10 milyon euro olacak.",
+            "Meta cephesi karara katılmadığını ve temyize gideceğini duyurdu."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Hollanda mahkemesi Meta'nın akıllı gözlüklerinin satışını durdurdu.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Meta, Hollanda'daki kullanıcı kayıtlarını yapay zeka eğitimi için kullanamayacak.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Meta karara uymadığı takdirde 18 Ocak'tan itibaren günlük 100 bin euro ceza alacak ve ceza toplamda 10 milyon euroya kadar çıkabilecek.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Meta karara itiraz edeceğini açıkladı.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "The Decoder",
+          "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+          "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+          "published": "2026-12-25T14:43:05.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Meta'nın akıllı gözlüklerine Hollanda'da satış yasağı",
+          "url": "https://www.donanimhaber.com/meta-nin-akilli-gozluklerine-hollanda-da-satis-yasagi--214636",
+          "published": "2026-12-25T13:44:00.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "Meta'nın akıllı gözlüklerinin Hollanda'da satışı yasaklandı",
+          "url": "https://webrazzi.com/2026/12/25/meta-nin-akilli-gozluklerinin-hollanda-da-satisi-yasaklandi/",
+          "published": "2026-12-25T07:00:00.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "published": "2026-12-24T16:40:54.000Z"
+        },
+        {
+          "publisher": "The Register",
+          "title": "Dutch court bans Meta 'pervert glasses'",
+          "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+          "published": "2026-12-24T19:46:48.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "tesla-direksiyonsuz-ilk-arabasini-satti",
+      "category": "Yeni çıkanlar",
+      "title": "Tesla direksiyonsuz ilk arabasını sattı",
+      "summary": "Bloomberg HT'nin haberine göre Tesla, direksiyonu ve pedalları bulunmayan robotaksisi Cybercab'i ilk kez özel bir alıcıya teslim etti.",
+      "minutes": 1,
+      "intro": [
+        "Bloomberg HT'nin aktardığına göre Tesla, içinde direksiyon veya pedal bulunmayan Cybercab modelini ilk kez özel bir müşteriye teslim etti. Şirketin yöneticisi Elon Musk bu teslimatı duyurdu.",
+        "Habere göre iki kişilik bu robotaksinin ilk sahibi Austin kentindeki Tesla Sahipleri Kulübü'nün kurucusu Matt Holm oldu. Holm, Cybercab'in evine doğru gittiğini gösteren bir videoyu hesabında paylaştı."
+      ],
+      "sections": [
+        {
+          "heading": "Araba nerede ve kaça kullanılabiliyor?",
+          "paragraphs": [
+            "Bloomberg HT'nin haberine göre Tesla bu aracı seçili alıcılara 29.990 dolar fiyatla satıyor. Aracı alan kişilerin ayrıca her ay 299 dolarlık ek bir abonelik bedeli ödemesi gerekiyor.",
+            "Habere göre ilk kez 2024 yılında tanıtılan model, yalnızca kameralara ve şirketin kendi kendine sürüş yazılımına güveniyor. Fakat sahipleri aracı diledikleri yola çıkaramıyor. Kullanım yalnızca robotaksi hizmeti için onay alan Austin, Dallas ve Miami bölgeleriyle sınırlı kalıyor."
+          ]
+        },
+        {
+          "heading": "Pedalsız araca güvenlik soruşturması",
+          "paragraphs": [
+            "Bloomberg HT'nin aktardığına göre teslimat sırasında araç hakkında federal düzeyde bir soruşturma yürütülüyordu. Karayolu trafik güvenliği kurumu, Cybercab'in güvenlik standartlarını karşılayıp karşılamadığını araştırıyor.",
+            "Habere göre kurallar fren pedalı gibi kontrollerin ve dikiz aynası gibi donanımların bulunmasını zorunlu tutuyor. Kurum, aracın Austin'de faaliyete başlamasından saatler sonra inceleme başlattı. Böylece Tesla'nın sertifika alırken dayandığı süreçleri ve teknik verileri mercek altına aldı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Tesla ilk Cybercab aracını özel bir müşteriye teslim etti ve Elon Musk bu teslimatı duyurdu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Cybercab, direksiyonu veya pedalları bulunmayan iki kişilik bir robotaksi modelidir.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Araç, Tesla Sahipleri Kulübü kurucusu Matt Holm'a teslim edildi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Matt Holm aracın evine doğru ilerlediği bir video paylaştı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Cybercab seçili özel alıcılara 29.990 dolar fiyat ve aylık 299 dolar abonelik ücretiyle satılıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Cybercab ilk kez 2024 yılında tanıtıldı ve yalnızca kameralara dayalı görüş sistemi kullanıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Cybercab'in kullanımı onaylanmış bölgelerle sınırlandırıldı ve bu bölgeler arasında Austin, Dallas ve Miami yer alıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Teslimat, aracın güvenlik standartlarına uygunluğuna dair federal bir soruşturma sürerken gerçekleşti.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Güvenlik standartları fren pedalı ve aynalar gibi donanımların bulunmasını zorunlu kılıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Trafik güvenliği idaresi aracın Austin'de faaliyete geçmesinden saatler sonra soruşturma açarak süreçleri ve teknik verileri incelemeye aldı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Tesla, ilk Cybercab aracını özel bir müşteriye teslim etti",
+          "url": "https://www.bloomberght.com/tesla-ilk-cybercab-aracini-ozel-bir-musteriye-teslim-etti-3798798",
+          "published": "2026-12-24T21:44:54.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "ingilterede-akilli-gozluk-rahatsizligi",
+      "category": "Teknoloji",
+      "title": "İngiltere'de Akıllı Gözlük Rahatsızlığı",
+      "summary": "İngiltere'de yapılan bir ankete göre halkın yüzde 60'ı çevresinde akıllı gözlük kullanılmasından rahatsızlık duyuyor. Siyasilerin bu cihazları kullanmasını tamamen kabul edilemez buluyorlar.",
+      "minutes": 1,
+      "intro": [
+        "İngiltere'de yapılan bir anket, halkın bu cihazlara bakışını gözler önüne serdi.",
+        "Halkın yüzde 60'ı çevresinde akıllı gözlük kullanan biri olmasından rahatsızlık duyuyor."
+      ],
+      "sections": [
+        {
+          "heading": "Kimler Kullanabilir?",
+          "paragraphs": [
+            "Bloomberg HT'nin aktardığına göre ankete katılanların yüzde 66'sı siyasilerin akıllı gözlük kullanmasını tamamen kabul edilemez buldu.",
+            "Yine aynı haberde polisin bu cihazları kullanmasına yüzde 54 oranında destek verildiği belirtildi."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "İngiltere'de halkın yüzde 60'ı akıllı gözlük kullanımından rahatsız.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Katılımcıların yüzde 66'sı siyasilerin akıllı gözlük kullanmasını tamamen kabul edilemez buluyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Polisin akıllı gözlük kullanmasına yüzde 54 oranında destek verildi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "İngiltere'de halkın yüzde 60'ı akıllı gözlük kullanımından rahatsız",
+          "url": "https://www.bloomberght.com/ingiltere-de-halkin-yuzde-60-i-akilli-gozluk-kullanimindan-rahatsiz-3798975",
+          "published": "2026-12-25T18:36:53.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "İngilizlerin yüzde 60'ı akıllı gözlük kullanımından rahatsız oluyor",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/ingilizlerin-yuzde-60i-akilli-gozluk-kullanimindan-rahatsiz-oluyor/4171325",
+          "published": "2026-12-25T18:27:32.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+          "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+          "published": "2026-12-25T14:43:05.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "cine-yeni-cip-kisitlamasi-geliyor",
+      "category": "Teknoloji",
+      "title": "Çin'e yeni çip kısıtlaması geliyor",
+      "summary": "ABD Başkanı Donald Trump, Çin'in gelişmiş yapay zeka çiplerine erişimini sınırlayan yasa tasarısını imzalayacağını açıkladı. Çin ise bu hamleye karşı önlem alacağını duyurdu.",
+      "minutes": 1,
+      "intro": [
+        "ABD Başkanı Donald Trump, Çin'in gelişmiş bilgisayar çiplerine erişimini daha da kısıtlayan yasa tasarısını imzalayacağını açıkladı. Webrazzi'nin aktardığına göre bu düzenleme, ABD Kongresi'nin her iki kanadında da oy birliğiyle kabul edildi ve yapay zeka teknolojisinde kullanılan güçlü çiplerin Çin'e satışını engellemeyi amaçlıyor.",
+        "Trump, tasarının pek çok soruna yol açabileceğini düşünmesine rağmen imzalayacağını belirtti. Öte yandan Çin yönetimi, bu yasanın yürürlüğe girmesi durumunda küresel tedarik zincirlerinde büyük bir kaosa yol açacağını savunarak karşılık vereceğini açıkladı."
+      ],
+      "sections": [
+        {
+          "heading": "Yeni yasada neler var?",
+          "paragraphs": [
+            "Yasa tasarısı, ABD'nin gelişmiş yapay zeka çipleri üzerindeki denetim yetkisini artırıyor. Düzenleme kapsamında, bu çiplerin yasa dışı yollarla Çin'e ulaşmasını önlemek için takip mekanizmaları zorunlu hale geliyor.",
+            "Ayrıca tasarı, Hollanda gibi müttefik ülkelerin de Çin'e çip üretim ekipmanı satmasını kısıtlamayı hedefliyor. Çin Ticaret Bakanlığı ise bu yasanın uluslararası ticarete ve tedarik zincirlerine ağır zarar vereceğini belirtti."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "ABD Başkanı Donald Trump, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacağını açıkladı.",
+          "sources": [
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yasa tasarısı ABD Kongresi'nin iki kanadında da oy birliğiyle kabul edildi.",
+          "sources": [
+            5
+          ],
+          "single": true
+        },
+        {
+          "statement": "Çin Ticaret Bakanlığı, yasanın yürürlüğe girmesi halinde tedarik zincirlerinde kaos yaşanacağını ve karşılık vereceklerini açıkladı.",
+          "sources": [
+            1,
+            6
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Gizmodo",
+          "title": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’",
+          "url": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708",
+          "published": "2026-12-26T02:01:43.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "published": "2026-12-25T10:56:42.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Trump, çip ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısını imzalayacağını belirtti",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalayacagini-belirtti/4170565",
+          "published": "2026-12-25T06:31:12.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Trump, Çin'e çip kısıtlaması getiren tasarıyı imzalayacak",
+          "url": "https://www.bloomberght.com/trump-cin-e-cip-kisitlamasi-getiren-tasariyi-imzalayacak-3798789",
+          "published": "2026-12-24T18:12:09.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "Trump, Çin'in yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacak",
+          "url": "https://webrazzi.com/2026/12/25/trump-cinin-yapay-zeka-ciplerine-erisimini-kisitlayan-yasa-tasarisini-imzalayacak/",
+          "published": "2026-12-25T10:00:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Çin'den ABD'nin çip kısıtlamalarına misilleme uyarısı",
+          "url": "https://www.bloomberght.com/cin-den-abd-nin-cip-kisitlamalarina-misilleme-uyarisi-3798974",
+          "published": "2026-12-25T16:17:19.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Çin: ABD'nin yeni çip yasası küresel ekonomide kaosa yol açabilir",
+          "url": "https://www.bbc.com/turkce/articles/cmn44xxqz5p9o",
+          "published": "2026-12-25T15:52:37.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "2027-asgari-ucreti-aciklandi",
+      "category": "Türkiye",
+      "title": "2027 asgari ücreti açıklandı",
+      "summary": "Resmi Gazete'de yayımlanan karara göre 2027 yılı net asgari ücreti 36 bin 521 lira oldu. Yeni rakamlar açıklandı.",
+      "minutes": 1,
+      "intro": [
+        "Resmi Gazete'de yayımlanan yeni karara göre 2027 yılı asgari ücreti net 36 bin 521 lira olarak belirlendi.",
+        "Aylık brüt asgari ücret ise 42 bin 966 lira oldu."
+      ],
+      "sections": [],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "2027 yılı net asgari ücreti 36 bin 521 lira olarak belirlendi.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "2027 yılı brüt asgari ücreti 42 bin 966 lira olarak açıklandı.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "2027 yılında asgari ücret ile SGK prim, borçlanma ve ödenek miktarları",
+          "url": "https://www.cumhuriyet.com.tr/yazarlar/nergis-simsek/2027-yilinda-asgari-ucret-ile-sgk-prim-borclanma-ve-odenek-miktarlari-2568145",
+          "published": "2026-12-26T01:00:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "2027 asgari ücret kararı Resmi Gazete'de",
+          "url": "https://www.bloomberght.com/2027-asgari-ucret-karari-resmi-gazete-de-3798796",
+          "published": "2026-12-24T21:23:55.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "ikinci-el-arac-satisinda-kurallar-esnetildi",
+      "category": "Türkiye",
+      "title": "İkinci el araç satışında kurallar esnetildi",
+      "summary": "İkinci el taşıt ticaretindeki 6 aylık bekleme süresi 4 aya indirildi ve 6 bin kilometre şartı tamamen kaldırıldı. Tavsiye edilen sıfır fiyatının üzerinde ilan verme yasağı ise 1 Temmuz 2027'ye kadar uzatıldı.",
+      "minutes": 1,
+      "intro": [
+        "İkinci el otomobil piyasasında uzun süredir uygulanan kurallarda önemli bir değişiklik yapıldı. Ticaret Bakanlığı, Resmi Gazete'de yayımlanan yeni kararla ikinci el araç ticaretindeki sınırları esnetti.",
+        "Artık otomobil, arazi taşıtı veya motosiklet ticareti yapanlar, satın aldıkları taşıtları satmak için eskisi kadar uzun beklemeyecek. Satış için gereken bekleme süresi 6 aydan 4 aya indirildi. Taşıtlarda aranan 6 bin kilometre şartı ise tamamen kaldırıldı."
+      ],
+      "sections": [
+        {
+          "heading": "Salgın döneminde gelen kısıtlama",
+          "paragraphs": [
+            "Kamuoyunda çok konuşulan bu kısıtlama ilk kez 16 Ağustos 2022 tarihinde başladı. O dönem salgın nedeniyle otomobil fabrikalarında üretim aksamış, sıfır araç bulmak zorlaşmıştı.",
+            "Piyasada araç bulunamayınca, bayilerden alınan taşıtlar kısa süre içinde sıfırından pahalıya satılıyordu. Otomobiller bir ulaşım aracından çıkıp yatırım aracına dönüşmüştü. Bakanlık da stokçuluğu ve yapay fiyat artışlarını durdurmak için bu kuralı başlatmıştı."
+          ]
+        },
+        {
+          "heading": "İlan yasağı ve yeni takvim",
+          "paragraphs": [
+            "Yeni kararla birlikte 4 aylık satış kısıtlaması 1 Temmuz 2027 tarihine kadar sürecek. Araç ticareti yapan işletmeler bu süre dolmadan doğrudan ya da dolaylı satış yapamayacak.",
+            "Taşıtların üretici tarafından önerilen güncel fiyattan pahalıya ilan edilmesini önleyen yasak da sürüyor. Bakanlık, bu ilan kısıtlamasının süresini de 1 Temmuz 2027 tarihine kadar uzattı. TRT Haber'in aktardığına göre Ticaret Bakanlığı bu süreleri 6 aya kadar uzatma yetkisini elinde tutuyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "İkinci el motorlu kara taşıtları ticaretindeki satış kısıtlaması süresi 6 aydan 4 aya indirildi.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "6 bin kilometre şartı tamamen kaldırıldı.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Düzenleme 16 Ağustos 2022 tarihinde başlamıştı.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Satış kısıtlamasının süresi 1 Temmuz 2027'ye kadar uzatıldı.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "İkinci el taşıtların tavsiye edilen satış fiyatının üzerinde ilan edilmesini engelleyen kural 1 Temmuz 2027'ye kadar uzatıldı.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Ticaret Bakanlığı'nın kısıtlama sürelerini 6 aya kadar uzatma yetkisi bulunuyor.",
+          "sources": [
+            4
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "İkinci el otomobilde kurallar değişti",
+          "url": "https://www.haberturk.com/ekonomi/ikinci-el-otomobil-satisinda-6-ay-6-bin-kilometre-sarti-degisti-3937673",
+          "published": "2026-12-25T13:26:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "MASFED'den ikinci el araç ticaretine yönelik düzenlemeye destek",
+          "url": "https://www.aa.com.tr/tr/ekonomi/masfedden-ikinci-el-arac-ticaretine-yonelik-duzenlemeye-destek/4170813",
+          "published": "2026-12-25T09:34:45.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "İkinci el araç satışında 6 ay şartı 4 aya indi",
+          "url": "https://shiftdelete.net/ikinci-el-arac-satisinda-6-ay-sarti-4-aya-indi",
+          "published": "2026-12-25T06:52:55.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı",
+          "url": "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-967845.html",
+          "published": "2026-12-25T06:49:00.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "İkinci el araçta 6 ay 6 bin kilometre şartı değişti: 4 aya indirildi",
+          "url": "https://www.donanimhaber.com/ikinci-el-aracta-6-ay-6-bin-kilometre-sarti-degisti--214634",
+          "published": "2026-12-25T06:16:48.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "kaan-seri-uretime-bir-adim-daha-yaklasti",
+      "category": "Türkiye",
+      "title": "KAAN Seri Üretime Bir Adım Daha Yaklaştı",
+      "summary": "Milli savaş uçağı KAAN'ın seri üretime temel olacak ilk prototipi ilk uçuşunu yaptı. KAAN-1 adı verilen model, yer testlerinin ardından başarıyla havalandı.",
+      "minutes": 1,
+      "intro": [
+        "Milli muharip uçak KAAN için çok kritik bir eşik daha aşıldı. Uçağın seri üretime temel oluşturacak ilk modeli, yani KAAN-1, ilk uçuşunu başarıyla tamamladı.",
+        "Türk Havacılık ve Uzay Sanayii tarafından geliştirilen uçak, TRT Haber'in aktardığına göre 24 Aralık 2026'da havalandı. Bloomberg HT'nin aktardığına göre KAAN-1, 15 dakika havada kaldı. Uçak bu sürede 10 bin feet yüksekliğe çıktı ve 230 knot hıza ulaştı. NTV'nin aktardığı görüntülerde uçağa bir F-16 ile insansız hava aracı AKSUNGUR eşlik etti."
+      ],
+      "sections": [
+        {
+          "heading": "Bu modelin farkı ne?",
+          "paragraphs": [
+            "KAAN aslında gökyüzüne ilk kez çıkmıyor. TRT Haber'in aktardığına göre uçak, 21 Şubat 2024'te 13 dakika havada kalmıştı. Ardından 6 Mayıs 2024'te 14 dakikalık ikinci bir uçuş daha yapmıştı. Ancak o denemeler uçağın genel uçuş kabiliyetini görmek içindi.",
+            "P1 olarak da bilinen bu yeni model ise doğrudan seri üretime temel oluşturacak. Uçak, yer testlerini ve taksi denemelerini bitirdikten sonra havalandı. Böylece fabrikadaki asıl üretime giden yol açıldı."
+          ]
+        },
+        {
+          "heading": "Sırada neler var?",
+          "paragraphs": [
+            "Bloomberg HT'nin aktardığına göre çalışmalar Savunma Sanayii Başkanlığı koordinasyonunda yürütülüyor. Kurumun başkanı Haluk Görgün, testlerin 6 prototiple sürdürüleceğini açıkladı. Görgün, projede 750 firmanın üretim gücü olduğunu da paylaştı. TRT Haber'in aktardığına göre sıradaki P2 prototipinin 2027 yılında havalanması hedefleniyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Milli muharip uçak KAAN'ın seri üretime temel oluşturacak ilk prototipi (KAAN-1) ilk uçuşunu gerçekleştirdi.",
+          "sources": [
+            1,
+            3,
+            6
+          ],
+          "single": false
+        },
+        {
+          "statement": "KAAN'ı Türk Havacılık ve Uzay Sanayii (TUSAŞ) geliştirmektedir.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": true
+        },
+        {
+          "statement": "KAAN'ın seri üretime esas prototipi ilk uçuşunu 24 Aralık 2026'da yaptı.",
+          "sources": [
+            6
+          ],
+          "single": true
+        },
+        {
+          "statement": "KAAN-1 ilk uçuşunda 15 dakika havada kaldı, 10 bin feet irtifaya ve 230 knot hıza ulaştı.",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Uçuş sırasında KAAN'a F-16 ve insansız hava aracı AKSUNGUR eşlik etti.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "KAAN daha önce 21 Şubat 2024'te 13 dakika ve 6 Mayıs 2024'te 14 dakika uçmuştu.",
+          "sources": [
+            6
+          ],
+          "single": true
+        },
+        {
+          "statement": "Yeni model P1 olarak da adlandırılmakta olup yer ve taksi testlerinin ardından havalandı.",
+          "sources": [
+            1,
+            3,
+            6
+          ],
+          "single": false
+        },
+        {
+          "statement": "Proje Savunma Sanayii Başkanlığı koordinasyonunda yürütülmektedir.",
+          "sources": [
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Seri üretime yönelik testler 6 prototiple sürdürülecek ve projede 750 firmanın üretim gücü yer almaktadır.",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "P2 prototipinin 2027 yılında gökyüzüyle buluşması hedeflenmektedir.",
+          "sources": [
+            6
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "KAAN'ın uçuşundan yeni görüntüler",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-kaanin-yeni-ucusundan-yeni-goruntuler-1757252",
+          "published": "2026-12-26T03:04:42.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "KAAN'ın yeni uçuşundaki özel anlar videoya yansıdı",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-yeni-ucusundaki-ozel-anlar-videoya-yansidi/4171309",
+          "published": "2026-12-25T18:14:18.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "KAAN'ın seri üretime esas prototipi ilk uçuşunu gerçekleştirdi",
+          "url": "https://www.bloomberght.com/kaan-in-seri-uretime-esas-prototipi-ilk-ucusunu-gerceklestirdi-3798792",
+          "published": "2026-12-24T18:37:22.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "KAAN'ın yeni uçuşundaki özel anlar videoya yansıdı",
+          "url": "https://www.ntv.com.tr/turkiye/video-kaanin-yeni-ucusundaki-ozel-anlar-videoya-yansidi-1757251",
+          "published": "2026-12-25T19:01:30.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "SSB, KAAN-1'in ilk uçuşunun yeni görüntülerini paylaştı",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/ssb-kaan-1in-ilk-ucusunun-yeni-goruntulerini-paylasti/4170656",
+          "published": "2026-12-25T07:57:31.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Bir hayalden ilk uçuşa: KAAN1 gökyüzünde",
+          "url": "https://www.trthaber.com/haber/gundem/bir-hayalden-ilk-ucusa-kaan-1-gokyuzunde-967846.html",
+          "published": "2026-12-25T07:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi",
+      "category": "Türkiye",
+      "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+      "summary": "Ulaştırma ve Altyapı Bakanlığı Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi. Kemal Yüksek ise görevden alındı.",
+      "minutes": 1,
+      "intro": [
+        "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı. Bu görev değişikliği Resmi Gazete'de yayımlanan kararla duyuruldu.",
+        "Yapılan atamayla birlikte, daha önce bu koltukta oturan Kemal Yüksek görevden alındı. Boşalan genel müdürlük görevine Cengiz Paşaoğlu getirildi."
+      ],
+      "sections": [
+        {
+          "heading": "Atama nasıl yapıldı?",
+          "paragraphs": [
+            "Yeni atama kararı Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmi Gazete'de yayımlandı.",
+            "Karar 3 sayılı Cumhurbaşkanlığı Kararnamesi'nin ilgili maddeleri gereğince alındı."
+          ]
+        },
+        {
+          "heading": "Cengiz Paşaoğlu nereden geldi?",
+          "paragraphs": [
+            "Cengiz Paşaoğlu bu göreve gelmeden önce Devlet Hava Meydanları İşletmesi Genel Müdür Yardımcısı olarak çalışıyordu.",
+            "NTV'nin aktardığına göre Paşaoğlu, 2002 yılında meslek hayatına hava trafik kontrolörü olarak başladı ve ilerleyen yıllarda çeşitli uluslararası projelerde ve kurullarda görev aldı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı.",
+          "sources": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı.",
+          "sources": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Atama Cumhurbaşkanı Recep Tayyip Erdoğan imzasıyla Resmi Gazete'de yayımlandı.",
+          "sources": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Cengiz Paşaoğlu atama öncesinde Devlet Hava Meydanları İşletmesi Genel Müdür Yardımcısıydı.",
+          "sources": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Karar 3 sayılı Cumhurbaşkanlığı Kararnamesi'nin 2, 3 ve 4'üncü maddeleri gereğince alındı.",
+          "sources": [
+            2,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Cengiz Paşaoğlu meslek hayatına 2002 yılında DHMİ bünyesinde Hava Trafik Kontrolörü olarak başladı.",
+          "sources": [
+            2
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi",
+          "url": "https://www.sozcu.com.tr/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-getirildi-p393749",
+          "published": "2026-12-25T22:38:15.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+          "url": "https://www.ntv.com.tr/turkiye/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-1757263",
+          "published": "2026-12-25T22:08:58.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Sivil Havacılık'ta üst düzey atama",
+          "url": "https://www.haberturk.com/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-3937917",
+          "published": "2026-12-25T21:37:53.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+          "url": "https://www.aa.com.tr/tr/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi/4171448",
+          "published": "2026-12-25T21:37:49.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Resmî Gazete’de yayımlandı: Sivil Havacılık Genel Müdürü görevden alındı",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-sivil-havacilik-genel-muduru-gorevden-alindi-2568154",
+          "published": "2026-12-25T21:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "rusya-ile-ukrayna-arasindaki-ateskes-bitti",
+      "category": "Ekonomi",
+      "title": "Rusya ile Ukrayna arasındaki ateşkes bitti",
+      "summary": "Rusya ile Ukrayna arasında Katoliklerin Noel tatili nedeniyle ilan edilen 48 saatlik geçici ateşkes sona erdi. Sürenin bitimiyle birlikte Ukrayna'nın başkenti Kyiv yeniden füze saldırısına uğradı.",
+      "minutes": 1,
+      "intro": [
+        "Rusya ile Ukrayna arasında Katoliklerin Noel tatili dolayısıyla ilan edilen 48 saatlik geçici ateşkes sona erdi.",
+        "ABD'nin arabuluculuğunda yapılan bu iki günlük durdurma kararı, tatil dönemi için planlanan üç ateşkesin ilkiydi."
+      ],
+      "sections": [
+        {
+          "heading": "Saldırıların yeniden başlaması",
+          "paragraphs": [
+            "BBC'nin aktardığına göre, ateşkesin bitiminden hemen sonra Ukrayna'nın başkenti Kyiv füzelerle vuruldu.",
+            "BBC'nin aktardığına göre, Kyiv belediye başkanı Vitali Klitschko bir altyapı tesisinin vurulduğunu ve kentin doğu yakasında su kesintisi yaşandığını söyledi.",
+            "BBC'nin aktardığına göre, yetkililer saldırılarda en az 11 kişinin yaralandığını bildirdi."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Rusya ile Ukrayna arasında Katoliklerin Noel tatili dolayısıyla ilan edilen 48 saatlik geçici ateşkes sona erdi.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Bu ateşkes ABD'nin arabuluculuğunda yapılan üç ateşkesin ilkiydi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "BBC'nin aktardığına göre ateşkesin bitiminden hemen sonra düzenlenen saldırılarda en az 11 kişi yaralandı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "BBC'nin aktardığına göre Kyiv belediye başkanı bir altyapı tesisinin vurulduğunu ve su kesintisi yaşandığını söyledi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "published": "2026-12-26T04:14:53.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+          "published": "2026-12-26T03:26:31.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Rusya ile Ukrayna arasında Noel nedeniyle ilan edilen geçici ateşkes sona erdi",
+          "url": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-sona-erdi/4171442",
+          "published": "2026-12-25T21:19:43.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
+          "url": "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926",
+          "published": "2026-12-25T10:03:00.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
+          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+          "published": "2026-12-25T06:18:22.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Kyiv, Moscow trade blame over ceasefire violations",
+          "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+          "published": "2026-12-25T11:33:43.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "perudaki-toprak-kaymasinda-can-kaybi-artti",
+      "category": "Dünya",
+      "title": "Peru'daki toprak kaymasında can kaybı arttı",
+      "summary": "Peru'daki toprak kaymalarında hayatını kaybedenlerin sayısı 73'e çıktı ve onlarca kişi aranıyor.",
+      "minutes": 1,
+      "intro": [
+        "Peru'da yaşanan şiddetli toprak kaymalarında hayatını kaybedenlerin sayısı 73'e yükseldi.",
+        "Olayın ardından 60 kişinin hala kayıp olduğu bildiriliyor."
+      ],
+      "sections": [
+        {
+          "heading": "Toprak kayması nasıl oldu?",
+          "paragraphs": [
+            "Felaket, ülkenin güneyindeki dağlık bölgede meydana geldi.",
+            "Şiddetli yağışlar, nehir kenarındaki araçların sürüklenmesine yol açtı.",
+            "Arama kurtarma ekipleri çamura gömülen cesetleri bulmaya çalışıyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Peru'daki toprak kaymalarında ölenlerin sayısı 73'e yükseldi.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kayıp kişilerin sayısı 60 olarak açıklandı.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Peru'da toprak kayması sonucu ölenlerin sayısı 73'e yükseldi",
+          "url": "https://www.aa.com.tr/tr/dunya/peruda-toprak-kaymasi-sonucu-olenlerin-sayisi-73e-yukseldi/4171445",
+          "published": "2026-12-25T21:28:41.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+          "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+          "published": "2026-12-25T18:45:39.000Z"
+        }
+      ]
+    }
+  ],
+  "blog": [],
+  "briefs": [
+    {
+      "category": "Ekonomi",
+      "title": "Bakan Şimşek'ten Vergi Açıklaması",
+      "text": "Hazine ve Maliye Bakanı Mehmet Şimşek, genel gelir vergisi, kurumlar vergisi ve KDV oranlarında artış yapılmayacağını duyurdu.",
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Şimşek: Gelir vergisi, kurumlar vergisi ve KDV'de artış olmayacak",
+          "url": "https://www.bloomberght.com/simsek-gelir-vergisi-kurumlar-vergisi-ve-kdv-de-artis-olmayacak-3798794",
+          "published": "2026-12-24T20:02:29.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Tüketici Hakem Heyetleri Başvuru Sınırı Artırıldı",
+      "text": "Tüketici hakem heyetlerine yapılacak başvurular için 2027 yılında geçerli olacak parasal limit 237 bin liraya yükseltildi.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Tüketici hakem heyetlerine başvurularda parasal limit 237 bin liraya çıkarıldı",
+          "url": "https://www.trthaber.com/haber/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi-967841.html",
+          "published": "2026-12-25T06:28:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Tüketici hakem heyeti başvuru sınırı artırıldı",
+          "url": "https://www.bloomberght.com/tuketici-hakem-heyeti-basvuru-siniri-artirildi-3798797",
+          "published": "2026-12-24T21:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Kongo'daki Sel Felaketinde Can Kaybı Arttı",
+      "text": "Kongo Demokratik Cumhuriyeti'nin başkenti Kinşasa'da günlerdir süren şiddetli yağışlar ve seller nedeniyle hayatını kaybedenlerin sayısı 115'i geçti.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Families in DR Congo grieve over Christmas after deadly floods",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+          "published": "2026-12-26T02:48:15.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Kongo DC'ye taziye mesajı",
+          "url": "https://www.haberturk.com/dunya/disisleri-bakanligi-kinsasa-daki-sellerde-hayatini-kaybedenler-icin-taziye-mesaji-yayimladi-3937886",
+          "published": "2026-12-25T16:59:08.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+          "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+          "published": "2026-12-25T10:38:01.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+          "published": "2026-12-24T23:14:26.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Finlandiya'dan Rusya'ya Hava Sahası Tepkisi",
+      "text": "Finlandiya yönetimi, ülkenin hava sahasını ihlal eden patlayıcı yüklü nesnenin Rusya'ya ait olduğunu belirterek büyükelçiyi dışişlerine çağırdı.",
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+          "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+          "published": "2026-12-25T14:42:36.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Finland downed suspected Russian cruise missile, Stubb says",
+          "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962",
+          "published": "2026-12-25T13:45:00.000Z"
+        },
+        {
+          "publisher": "Avrupa Komisyonu",
+          "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
+          "published": "2026-12-25T11:29:43.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Finlandiya: Düşürülen nesne Rus seyir füzesi",
+          "url": "https://www.bloomberght.com/finlandiya-dusurulen-nesne-rus-seyir-fuzesi-3798890",
+          "published": "2026-12-25T11:04:27.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Meteoroloji'den Sağanak Yağış ve Kar Uyarısı",
+      "text": "Yurt genelinde beklenen sağanak yağışların Akdeniz'de etkili olması beklenirken, hava sıcaklığının kuzeybatıda 4 ila 6 derece düşeceği tahmin ediliyor.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Meteoroloji saat verdi! Termometre düşüyor... 7 bölgede sağanak",
+          "url": "https://www.haberturk.com/gundem/hava-durumu-istanbul-meteoroloji-saat-verdi-termometre-dusuyor-7-bolgede-saganak-3937927",
+          "published": "2026-12-26T04:02:22.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Yalancı bahar bitti, hazırlıklı olun! Meteoroloji 12 İli peş peşe uyardı: Sağanak ve kar geliyor!",
+          "url": "https://www.sozcu.com.tr/yalanci-bahar-bitti-hazirlikli-olun-meteoroloji-12-ili-pes-pese-uyardi-saganak-ve-kar-geliyor-p393743",
+          "published": "2026-12-25T21:49:23.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Mersin'de Soba Faciası",
+      "text": "Mersin'in Çamlıyayla ilçesinde evlerinde haber alınamayan 4 kişilik bir aile, kömür sobasından sızan karbonmonoksit gazından zehirlenerek hayatını kaybetti.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "4 kişilik aile, sobadan sızan gazdan öldü",
+          "url": "https://www.sozcu.com.tr/4-kisilik-aile-sobadan-sizan-gazdan-oldu-p393730",
+          "published": "2026-12-25T22:33:28.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Soba faciası: 4 kişilik aile ölü bulundu",
+          "url": "https://www.haberturk.com/gundem/camliyayla-da-4-kisilik-aile-sobadan-sizan-gazdan-oldu-3937907",
+          "published": "2026-12-25T22:06:17.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Mersin'de soba faciası: Aynı aileden 4 kişi hayatını kaybetti",
+          "url": "https://www.ntv.com.tr/turkiye/mersinde-soba-faciasi-ayni-aileden-4-kisi-hayatini-kaybetti-1757249",
+          "published": "2026-12-25T20:32:43.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Mersin'de 4 kişilik aile evde ölü bulundu",
+          "url": "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351",
+          "published": "2026-12-25T19:15:27.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Mersin’de soba faciası: Aynı aileden 4 kişi hayatını kaybetti",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/mersin-de-soba-faciasi-ayni-aileden-4-kisi-hayatini-kaybetti-2568112",
+          "published": "2026-12-25T18:08:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Sakarya'daki 15 Yıllık Kayıp Dosyasında Tutuklama",
+      "text": "Sakarya'da yıllardır kayıp olan kadının bulunması için yürütülen soruşturmada gözaltına alınan şüphelilerden 4'ü tutuklandı.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "15 yıllık kayıp dosyasında 4 tutuklama",
+          "url": "https://www.sozcu.com.tr/15-yillik-kayip-dosyasinda-4-tutuklama-p393744",
+          "published": "2026-12-25T21:37:31.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Sakarya’da 15 yıldır kayıp olan kadın dosyasında 4 kişi tutuklandı",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/sakarya-da-15-yildir-kayip-olan-kadin-dosyasinda-4-kisi-tutuklandi-2568093",
+          "published": "2026-12-25T15:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Ekvador'daki Yağışlar Can Aldı",
+      "text": "Ekvador'da şiddetli yağışların tetiklediği sel ve toprak kaymalarında en az 17 kişi yaşamını yitirdi, evler ve yollar zarar gördü.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Rescuers search for survivors after deadly Ecuador landslides",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
+          "published": "2026-12-26T03:50:18.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+          "published": "2026-12-26T03:31:11.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Ecuador floods and landslides kill at least 17",
+          "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630",
+          "published": "2026-12-26T03:09:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Tarımsal Destek Ödemeleri Hesaplara Aktarılıyor",
+      "text": "Tarım ve Orman Bakanı İbrahim Yumaklı, çiftçilere toplam 909,9 milyon lira tarımsal destek ödemesi yapılacağını duyurdu.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Bakan açıkladı: Ödemeler hesaplara yatırılıyor",
+          "url": "https://www.sozcu.com.tr/bakan-acikladi-odemeler-hesaplara-yatiriliyor-p393716",
+          "published": "2026-12-25T15:40:04.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Tarımsal destek ödemeleri hesaplara aktarılacak",
+          "url": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967905.html",
+          "published": "2026-12-25T15:23:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177",
+          "published": "2026-12-25T15:16:45.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Türkiye Kupası Son 16 Eşleşmeleri Belli Oldu",
+      "text": "Ziraat Türkiye Kupası'nda son 16 turu kura çekimi yapılırken takımlar arasındaki eşleşmeler netleşti.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "İşte Türkiye Kupası'ndaki son 16 eşleşmeleri!",
+          "url": "https://www.haberturk.com/spor/ziraat-turkiye-kupasi-nda-son-16-turu-eslesmeleri-belli-oldu-3937829",
+          "published": "2026-12-25T12:34:26.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "İstanbul'da Yağmur Trafiği Kilitledi",
+      "text": "İstanbul'da haftanın son iş gününde akşam saatlerinde etkili olan yağışın da etkisiyle trafik yoğunluğu yüzde 89 seviyesine ulaştı.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "İstanbul’da akşam trafiği kabusa döndü",
+          "url": "https://www.sozcu.com.tr/istanbul-da-aksam-trafigi-kabusa-dondu-p393721",
+          "published": "2026-12-25T16:36:18.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "İstanbul'da trafik yoğunluğu yüzde 89'a çıktı",
+          "url": "https://www.ntv.com.tr/turkiye/istanbulda-trafik-yogunlugu-yuzde-89a-cikti-1757244",
+          "published": "2026-12-25T16:05:25.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "İstanbul'da cuma trafiği kilitlendi",
+          "url": "https://www.haberturk.com/gundem/istanbul-da-mesai-bitimi-ve-yagisin-etkisiyle-iki-yakada-ulasim-aksadi-3937881",
+          "published": "2026-12-25T15:59:23.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Kardere Köyünde Deprem Hasarları İnceleniyor",
+      "text": "Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından evleri ağır hasar gören vatandaşlar için konteyner sevkiyatı ve kurulumu devam ediyor.",
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Hasar tespit çalışmaları paylaşıldı: Van'daki depremlerde 800 yapı ağır hasar gördü",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/hasar-tespit-calismalari-paylasildi-van-daki-depremlerde-800-yapi-agir-hasar-gordu-2568090",
+          "published": "2026-12-25T14:47:00.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Sevkiyat sürüyor: Aileler yerleşmeye başladı",
+          "url": "https://www.haberturk.com/gundem/van-da-depremden-etkilenen-aileler-konteynerlere-yerlesiyor-3937826",
+          "published": "2026-12-25T12:09:46.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Libya'da Trablus Havalimanı Yeniden Açıldı",
+      "text": "Libya'da uzun yıllardır çatışmalar nedeniyle kapalı olan Trablus Uluslararası Havalimanı yeniden hizmet vermeye başladı.",
+      "sources": [
+        {
+          "publisher": "DW",
+          "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+          "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705",
+          "published": "2026-12-25T00:37:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "ABD'de Kötü Hava Şartları Ulaşımı Aksattı",
+      "text": "Amerika genelinde etkili olan şiddetli kış fırtınası yüzlerce uçuşun iptal olmasına ve binlerce kişinin elektriksiz kalmasına neden oldu.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+          "published": "2026-12-25T01:21:15.000Z"
+        },
+        {
+          "publisher": "Phys.org",
+          "title": "Wretched US weather prompts holiday travel chaos",
+          "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
+          "published": "2026-12-25T11:19:41.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
+          "url": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
+          "published": "2026-12-25T10:09:40.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "BM Genel Kurulu'ndan Gazze İçin Ateşkes Kararı",
+      "text": "Birleşmiş Milletler Genel Kurulu, Gazze'de acil ateşkes ve insani yardım talep eden tasarıyı büyük bir oyla kabul etti.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "BM Genel Kurulu Gazze'de ateşkesi kabul etti",
+          "url": "https://www.haberturk.com/bm-genel-kurulu-gazze-de-ateskes-talep-eden-tasariyi-kabul-etti-3798943",
+          "published": "2026-12-25T11:54:07.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Nijerya'da Difteri Salgını Can Aldı",
+      "text": "Nijerya'nın Kano eyaletinde görülen difteri salgını nedeniyle 118 kişinin hayatını kaybettiği bildirildi.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Nijerya'nın Kano eyaletinde difteri nedeniyle 118 kişi hayatını kaybetti",
+          "url": "https://www.aa.com.tr/tr/dunya/nijeryanin-kano-eyaletinde-difteri-nedeniyle-118-kisi-hayatini-kaybetti/4171457",
+          "published": "2026-12-25T22:46:54.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "WhatsApp'a Kuantum Sonrası Şifreleme Geliyor",
+      "text": "WhatsApp, kuantum bilgisayarların gelecekte oluşturabileceği güvenlik tehditlerine karşı hibrit şifreleme korumasını devreye soktu.",
+      "sources": [
+        {
+          "publisher": "Webrazzi",
+          "title": "WhatsApp, sohbetlerde kuantum sonrası şifreleme korumasını devreye alıyor",
+          "url": "https://webrazzi.com/2026/12/25/whatsapp-sohbetlerde-kuantum-sonrasi-sifreleme-korumasini-devreye-aliyor/",
+          "published": "2026-12-25T11:30:00.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "WhatsApp'ta kuantum sonrası şifreleme dönemi başladı",
+          "url": "https://www.donanimhaber.com/whatsapp-ta-kuantum-sonrasi-sifreleme-donemi-basladi--214637",
+          "published": "2026-12-25T08:14:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "X'in Uzun Makale Özelliği Ücretsiz Oldu",
+      "text": "Sosyal medya platformu X, uzun formatta makale yayınlama özelliğini tüm kullanıcılar için ücretsiz hale getirdi.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "X'in ücretli özelliği herkese açıldı: İşte tüm yenilikler",
+          "url": "https://www.donanimhaber.com/x-in-ucretli-ozelligi-herkese-acildi-iste-tum-yenilikler--214657",
+          "published": "2026-12-25T14:59:00.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "X's free users can now post long-form articles",
+          "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+          "published": "2026-12-25T11:02:53.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "X, Articles özelliğini tüm kullanıcılara ücretsiz açtı",
+          "url": "https://webrazzi.com/2026/12/25/x-articles-ozelligini-tum-kullanicilara-ucretsiz-acti/",
+          "published": "2026-12-25T08:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Türkiye'nin İhracatında Rekor",
+      "text": "Ticaret Bakanı Ömer Bolat, yıllıklandırılmış mal ihracatının 287 milyar dolara ulaşarak yeni bir rekor kırdığını açıkladı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "İhracatta 287 milyar dolarlık rekor",
+          "url": "https://www.haberturk.com/ekonomi/bakan-bolat-turkiye-nin-yilliklandirilmis-mal-ihracatinin-287-milyar-dolara-ulastigini-acikladi-3937898",
+          "published": "2026-12-25T18:28:40.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "YASED'den 'Made in Europe' Uyarısı",
+      "text": "YASED, Türkiye'nin Avrupa Birliği'nin yeni sanayi politikası kapsamına alınmasının tedarik zinciri ve ihracat açısından kritik olduğunu vurguladı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "\"Türkiye'yi dışlamanın bedeli 21 milyar euro\"",
+          "url": "https://www.haberturk.com/ekonomi/turkiye-yi-dislamanin-bedeli-21-milyar-euro-3937852",
+          "published": "2026-12-25T13:45:29.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "YASED: Türkiye'yi dışlamak AB'ye 21 milyar euroya mal olabilir",
+          "url": "https://www.bloomberght.com/yased-turkiyeyi-dislamak-abye-21-milyar-euroya-mal-olabilir-3798914",
+          "published": "2026-12-25T11:17:14.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Bilim",
+      "title": "James Webb'den Erken Evren Keşfi",
+      "text": "James Webb Uzay Teleskobu, evrenin ilk milyar yılında şekillenen 'Bazaar' adlı kompakt galaksi grubunu görüntüledi.",
+      "sources": [
+        {
+          "publisher": "Phys.org",
+          "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+          "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+          "published": "2026-12-24T20:20:05.000Z"
+        }
+      ]
+    }
+  ]
+}
