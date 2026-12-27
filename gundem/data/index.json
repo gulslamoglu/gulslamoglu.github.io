@@ -1,6 +1,81 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "news": [
+        {
+          "slug": "telefonu-eski-tip-fotograf-makinesine-ceviren-uygulama",
+          "category": "Yeni çıkanlar",
+          "title": "Telefonu eski tip fotoğraf makinesine çeviren uygulama",
+          "summary": "GlassCamera, iPhone'u klasik makinelere benzetiyor. Uygulama hesap istemiyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "paribuya-siber-saldiri-nasil-yapildi",
+          "category": "Teknoloji",
+          "title": "Paribu'ya siber saldırı nasıl yapıldı",
+          "summary": "Paribu yaşanan siber saldırının bir çalışanın GitHub oturum çerezinin ele geçirilmesiyle gerçekleştiğini açıkladı.",
+          "minutes": 1
+        },
+        {
+          "slug": "yiyecek-ve-icecek-sektorune-rekabet-sorusturmasi",
+          "category": "Ekonomi",
+          "title": "Yiyecek ve içecek sektörüne rekabet soruşturması",
+          "summary": "TRT Haber ve diğer kaynaklara göre Rekabet Kurulu, yiyecek ve içecek sektöründeki 27 teşebbüs hakkında soruşturma başlattı.",
+          "minutes": 1
+        },
+        {
+          "slug": "ingilterede-akilli-gozluk-rahatsizligi",
+          "category": "Dünya",
+          "title": "İngiltere'de akıllı gözlük rahatsızlığı",
+          "summary": "İngiltere'de yapılan bir ankete göre halkın yüzde 60'ı çevresinde akıllı gözlük kullanılmasından rahatsızlık duyuyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "incecik-malzeme-bin-dereceye-dayaniyor",
+          "category": "Bilim",
+          "title": "İncecik Malzeme Bin Dereceye Dayanıyor",
+          "summary": "DonanımHaber'in aktardığına göre, Çinli araştırmacılar 5 milimetre kalınlığında yeni bir aerojel yalıtım malzemesi geliştirdi.",
+          "minutes": 1
+        },
+        {
+          "slug": "izmirde-kentsel-donusum-icin-yarisi-bizden-destegi-basliyor",
+          "category": "Türkiye",
+          "title": "İzmir'de kentsel dönüşüm için 'Yarısı Bizden' desteği başlıyor",
+          "summary": "İstanbul'da uygulanan \"Yarısı Bizden\" kentsel dönüşüm kampanyası İzmir'de de hayata geçirildi. Evini yenilemek isteyenlere hibe, kredi ve taşınma desteği sağlanacak.",
+          "minutes": 1
+        },
+        {
+          "slug": "milli-hizli-tren-testleri-tamamladi",
+          "category": "Türkiye",
+          "title": "Milli Hızlı Tren Testleri Tamamladı",
+          "summary": "Saatte 225 kilometre hız kapasitesine sahip milli hızlı tren, test sürecini ve doğrulama aşamasını bitirdi.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "Nijerya'da yardım dağıtımı ve etkinliklerde üst üste izdiham",
+        "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
+        "Çad'da askeri devriyeye terör saldırısı: Onlarca asker öldü",
+        "Lübnan'da protestolar nedeniyle havalimanı uçuşları durduruldu",
+        "Uludağ'da telesiyej arızası: Mahsur kalan tatilciler kurtarıldı",
+        "Isparta merkezli kaçak medikal operasyonu",
+        "İsrail'in Lübnan saldırısı bölgedeki tansiyonu artırdı",
+        "Suudi Arabistan'a füze saldırısı: Can kayıpları var",
+        "Finlandiya ve Polonya'dan Rusya'nın hava sahası ihlali suçlaması",
+        "Sırbistan'da cumhurbaşkanlığı seçimleri yapılıyor",
+        "Bartın'da pastadaki altını bulmak için dedektörle arama yaptılar",
+        "Ekvador ve Peru'da El Nino felaketi can almaya devam ediyor",
+        "Trabzon'da bir günde çok sayıda örtü yangını çıktı",
+        "Brezilya'da huzurevinde yangın faciası",
+        "ABD ile Küba arasında artan askeri hareketlilik",
+        "Coinbase'de yazılım hatası nedeniyle nakit varlıklar çalındı",
+        "Eski Başbakan Hasina'nın dönüşü öncesi Bangladeş'te gerginlik",
+        "Kuzey Koreli hackerlar siber saldırılarda yapay zeka kullandı"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "news": [
         {
