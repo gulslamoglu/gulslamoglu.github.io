@@ -1,0 +1,917 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T04:53:17.262Z",
+  "news": [
+    {
+      "slug": "telefonu-eski-tip-makine-yapan-uygulama",
+      "category": "Yeni çıkanlar",
+      "title": "Telefonu eski tip makine yapan uygulama",
+      "summary": "ShiftDelete'in aktardığına göre iPhone'u klasik fotoğraf makinelerine çeviren GlassCamera çıktı. Uygulama hesap veya abonelik istemiyor.",
+      "minutes": 1,
+      "intro": [
+        "ShiftDelete'in haberine göre GlassCamera adında yeni bir uygulama çıktı.",
+        "Bu uygulama senin iPhone'unu bir film makinesine çeviriyor."
+      ],
+      "sections": [
+        {
+          "heading": "Uygulama neler sunuyor?",
+          "paragraphs": [
+            "ShiftDelete'in aktardığına göre bu uygulama Leica M6 ve Hasselblad gibi klasik gövdeleri canlı vizörde sunuyor.",
+            "Ayrıca uygulamada 61 film türü yer alıyor.",
+            "ShiftDelete'in haberine göre uygulamada hesap açma zorunluluğu veya abonelik bulunmuyor.",
+            "Türkçe dil desteği de bu uygulamanın özellikleri arasında."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "GlassCamera uygulaması iPhone'u film makinesine çeviriyor",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Uygulama Leica M6'dan Hasselblad'a klasik gövdeleri ve 61 film türünü canlı vizörde sunuyor",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Uygulama hesap ya da abonelik istemiyor ve Türkçe dil desteği var",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "GlassCamera iPhone'u film makinesine çeviriyor",
+          "url": "https://shiftdelete.net/glasscamera-iphone-film-kamerasi-ucretsiz-uygulama",
+          "published": "2026-12-26T18:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "paribuya-nasil-saldirdilar",
+      "category": "Teknoloji",
+      "title": "Paribu'ya Nasıl Saldırdılar?",
+      "summary": "Paribu, bir çalışanın GitHub oturum çerezinin çalınmasıyla yaşanan siber saldırının raporunu paylaştı. Kaybedilen varlıkların yarısından fazlası şirket tarafından karşılandı.",
+      "minutes": 1,
+      "intro": [
+        "ShiftDelete'in haberine göre, kripto para platformu Paribu'da bir çalışanın GitHub oturum çerezi çalındı ve bu yolla canlı sisteme sızıldı.",
+        "ShiftDelete'in aktardığına göre, saldırıda kaybedilen varlıkların yarısından fazlası şirket tarafından yerine konuldu."
+      ],
+      "sections": [
+        {
+          "heading": "GitHub çerezi nasıl ele geçirildi?",
+          "paragraphs": [
+            "ShiftDelete'in paylaştığı ön bulgu raporuna göre saldırgan, bir çalışanın hesabına ait çerezi alarak sisteme girdi.",
+            "ShiftDelete'in haberinde yer alan bilgilere göre, şirket bu olay sonrasında kayıpların büyük kısmını kendi kaynaklarıyla kapattı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Paribu çalışanın GitHub oturum çerezinin ele geçirilmesiyle saldırıya uğradı",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Saldırgan canlı ortama ulaştı",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Eksik varlıkların yarısından fazlası Paribu'nun kendi kaynaklarıyla yerine konuldu",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "Paribu ön bulgu raporu: Saldırı nasıl yapıldı?",
+          "url": "https://shiftdelete.net/paribu-on-bulgu-raporu-saldiri-nasil-yapildi",
+          "published": "2026-12-26T18:52:46.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "alevlere-direnen-inci-gibi-ince-malzeme",
+      "category": "Bilim",
+      "title": "Alevlere Direnen İnci Gibi İnce Malzeme",
+      "summary": "Çin'de geliştirilen yeni bir aerojel yalıtım malzemesi, yalnızca 5 milimetre kalınlığına rağmen 1.000 dereceden fazla sıcaklığa dayanabiliyor. DonanımHaber'in aktardığına göre bu ince levha, yoğun alevlere karşı yüksek koruma sağlıyor.",
+      "minutes": 1,
+      "intro": [
+        "DonanımHaber'in aktardığına göre Çinli araştırmacılar bin dereceye dayanabilen yeni bir aerojel geliştirdi. Bu malzeme, yalıtım sağlayan ancak sadece 5 milimetre kalınlığında olan özel bir levha.",
+        "DonanımHaber'in aktardığına göre Hebei Zhongzeng şirketi tarafından geliştirilen bu malzemenin diğer tarafındaki bir kişi alevlerden etkilenmiyor. Alevlerin temas ettiği yüzeyin rengi değişirken sıcaklık 1.046 santigrat dereceyi aşıyor."
+      ],
+      "sections": [
+        {
+          "heading": "Çok İnce Ama Çok Boşluklu",
+          "paragraphs": [
+            "DonanımHaber'in aktardığına göre bu malzemenin yüzde 90'ından fazlası boşluklardan oluşuyor. Bu boşluklu yapı, ısı iletkenliğini düşürerek ısı transferini çok ince katmanlarda bile sınırlıyor.",
+            "DonanımHaber'in aktardığına göre üretici şirket, bu levhayı fiber tabanlı malzemeler ve işlevsel katkı maddeleriyle üretiyor. Ancak şirketin ürünün tam formülünü henüz açıklamadığı belirtiliyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "DonanımHaber'e göre Çinli araştırmacılar 5 milimetre kalınlığında ve 1.000 derece sıcaklığa dayanabilen aerojel geliştirdi",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "DonanımHaber'e göre alevlerin temas ettiği yüzeydeki sıcaklık 1.046 santigrat dereceyi aşıyor",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "DonanımHaber'e göre malzemenin yüzde 90'ından fazlası boşluklardan oluşuyor",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Sadece 5 mm kalınlığındaki bu levha, 1.000 derece sıcaklığa dayanabiliyor",
+          "url": "https://www.donanimhaber.com/sadece-5-mm-kalinligindaki-bu-levha-1-000-dereceye-dayanabiliyor--214693",
+          "published": "2026-12-26T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "elektrik-tedarikcini-secmek-artik-daha-kolay",
+      "category": "Türkiye",
+      "title": "Elektrik tedarikçini seçmek artık daha kolay",
+      "summary": "Elektrikte serbest tüketici limiti 2027 yılı için 300 kilovatsaate düşürüldü. Bu sayede daha fazla insan elektrik aldığı şirketi değiştirebilecek.",
+      "minutes": 1,
+      "intro": [
+        "Elektrikte tedarikçini kendin seçebilmeni sağlayan sınır aşağı çekildi.",
+        "Enerji Piyasası Düzenleme Kurumu, 2027 yılı için bu sınırı 300 kilovatsaate düşürdü.",
+        "Bu karar 1 Ocak 2027 tarihinde yürürlüğe giriyor."
+      ],
+      "sections": [
+        {
+          "heading": "Serbest tüketici limiti ne işe yarıyor?",
+          "paragraphs": [
+            "Normal şartlarda evine gelen elektriği bulunduğun bölgedeki tek bir şirketten almak zorundasın.",
+            "Ancak yıllık elektrik tüketimin belirlenen bu sınırın üzerine çıkarsa serbest tüketici oluyorsun.",
+            "Bu statüye geçtiğinde farklı elektrik şirketleriyle anlaşma yapma hakkı kazanıyorsun.",
+            "Sınır 2026 yılında 500 kilovatsaat olarak uygulanıyordu."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Enerji Piyasası Düzenleme Kurumu 2027 yılı elektrik serbest tüketici limitini 300 kilovatsaate düşürdü.",
+          "sources": [
+            2,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Karar 1 Ocak 2027 tarihinde yürürlüğe girecek.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Serbest tüketici limiti 2026 yılında 500 kilovatsaat idi.",
+          "sources": [
+            2,
+            4
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "2027 serbest tüketici limiti belli oldu",
+          "url": "https://shiftdelete.net/serbest-tuketici-limiti-2027-300-kwh",
+          "published": "2026-12-27T12:01:00.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Elektrikte serbest tüketici limiti 2027'de 300 kWh seviyesine düşürüldü",
+          "url": "https://www.donanimhaber.com/elektrikte-serbest-tuketici-limiti-300-kwh-oldu-ne-olacak--214707",
+          "published": "2026-12-27T08:54:09.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Elektrikte serbest tüketici limiti 2027'de 300 kilovatsaat olacak",
+          "url": "https://www.aa.com.tr/tr/ekonomi/elektrikte-serbest-tuketici-limiti-2027de-300-kilovatsaat-olacak/4172155",
+          "published": "2026-12-27T06:13:52.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Elektrikte serbest tüketici limiti 300 kilovatsaat olacak",
+          "url": "https://www.trthaber.com/haber/ekonomi/elektrikte-serbest-tuketici-limiti-300-kilovatsaat-olacak-968013.html",
+          "published": "2026-12-27T06:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "olayli-derbi-ertelendi",
+      "category": "Türkiye",
+      "title": "Olaylı derbi ertelendi",
+      "summary": "Galatasaray ve Fenerbahçe arasındaki kadınlar basketbol kupa finali tribün olayları yüzünden yarıda kaldı. Maç ertesi gün seyircisiz oynanacak.",
+      "minutes": 1,
+      "intro": [
+        "Galatasaray ile Fenerbahçe arasında oynanan Halkbank Kadınlar Basketbol Türkiye Kupası finali, tribünlerde çıkan olaylar nedeniyle yarıda kaldı.",
+        "Maç sırasında sahaya meşaleler ve yabancı maddeler atıldı. Bu olaylar yüzünden parke zemin zarar gördü ve hakemler soyunma odasına gitti.",
+        "Yaşanan gerginliğin ardından tribünlerin boşaltılmasına karar verildi. Türkiye Basketbol Federasyonu, karşılaşmanın ertelendiğini duyurdu."
+      ],
+      "sections": [
+        {
+          "heading": "Maç neden durdu?",
+          "paragraphs": [
+            "Habertürk'ün aktardığına göre Kocaeli Çayırova Belediyesi Spor Kompleksi'nde oynanan maç gergin başladı. Karşılaşmanın üçüncü çeyreğinin bitimine 1 dakika 42 saniye kala skor 42-35 iken sahaya yabancı maddeler atıldı.",
+            "TRT Haber'in aktardığına göre kötü tezahürat ve olaylar nedeniyle dördüncü anons yapıldı. Anonsun ardından hakemler soyunma odasına gitti.",
+            "Cumhuriyet'in aktardığına göre emniyet güçleri iki tribünün arasında set oluşturdu. Önce Galatasaraylı, ardından Fenerbahçeli taraftarlar salondan çıkarıldı."
+          ]
+        },
+        {
+          "heading": "Kaldığı yerden ne zaman oynanacak?",
+          "paragraphs": [
+            "Habertürk'ün aktardığına göre Türkiye Basketbol Federasyonu karşılaşmanın ertelendiğini açıkladı. Maç ertesi gün saat 18.00'de Turkcell Basketbol Gelişim Merkezi'nde seyircisiz olarak kaldığı yerden devam edecek."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Galatasaray ile Fenerbahçe arasındaki Halkbank Kadınlar Basketbol Türkiye Kupası finali tribün olayları nedeniyle yarıda kaldı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Maç üçüncü çeyreğin bitimine 1 dakika 42 saniye kala skor 42-35 iken durdu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sahaya atılan meşaleler parke zemine zarar verdi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Emniyet güçleri taraftarları tribünden çıkardı ve tribünler boşaltıldı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Karşılaşma Turkcell Basketbol Gelişim Merkezi Milli Takımlar Salonu'nda seyircisiz olarak oynanacak.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Maçın ertesi gün saat 18.00'de devam edeceği duyuruldu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Çıkan olaylar nedeniyle derbi ertelendi!",
+          "url": "https://www.haberturk.com/spor/galatasaray-cagdas-faktoring-fenerbahce-tarfin-finali-cikan-olaylar-sebebiyle-ertelendi-3938122",
+          "published": "2026-12-27T20:28:07.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
+          "url": "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html",
+          "published": "2026-12-27T17:20:00.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Tribünlerde olaylar çıkmıştı: Galatasaray - Fenerbahçe finaline erteleme kararı!",
+          "url": "https://www.cumhuriyet.com.tr/spor/tribunlerde-olaylar-cikmisti-galatasaray-fenerbahce-finaline-erteleme-karari-2568494",
+          "published": "2026-12-27T15:53:00.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Galatasaray-Fenerbahçe mücadelesine ara verildi",
+          "url": "https://www.haberturk.com/spor/son-dakika-galatasaray-cagdas-faktoring-fenerbahce-tarfin-mucadelesine-ara-verildi-3938208",
+          "published": "2026-12-27T19:50:47.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "TBF'den final hakkında açıklama!",
+          "url": "https://www.haberturk.com/spor/tbf-halkbank-kadinlar-turkiye-kupasi-finalinin-yarin-seyircisiz-devam-edecegini-acikladi-3938224",
+          "published": "2026-12-27T19:15:58.000Z"
+        }
+      ]
+    }
+  ],
+  "blog": [],
+  "briefs": [
+    {
+      "category": "Türkiye",
+      "title": "Muğla açıklarında peş peşe depremler",
+      "text": "Ege Denizi'nde Muğla'nın Datça açıklarında büyüklükleri 4.8 ile 5.0 arasında değişen sarsıntılar meydana geldi. Bölgede herhangi bir olumsuzluk yaşanmadı.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Gece yarısı Ege'de deprem! Datça açıkları 4,8 ile sallandı",
+          "url": "https://www.sozcu.com.tr/mugla-datca-deprem-28-aralik-2026-p394177",
+          "published": "2026-12-27T21:29:37.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Ege Denizi'nde peş peşe depremler!",
+          "url": "https://www.haberturk.com/gundem/ege-denizi-nde-pes-pese-depremler-3938247",
+          "published": "2026-12-27T22:57:55.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+          "url": "https://www.aa.com.tr/tr/gundem/ege-denizinde-5-buyuklugunde-deprem/4172804",
+          "published": "2026-12-27T22:39:10.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "AFAD duyurdu: Datça açıklarında 4.8 büyüklüğünde deprem",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/afad-duyurdu-datca-aciklarinda-4-8-buyuklugunde-deprem-2568553",
+          "published": "2026-12-27T21:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Sırbistan'daki cumhurbaşkanlığı seçimini öğrenci aday kazandı",
+      "text": "Sırbistan'da düzenlenen erken cumhurbaşkanlığı seçiminde öğrenci hareketinin desteklediği kimya profesörü Radomir Saicic oyların büyük çoğunluğunu alarak kazandı.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Sırbistan'da cumhurbaşkanı seçimi: Öğrenci hareketi zafer ilan etti",
+          "url": "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o",
+          "published": "2026-12-27T21:06:32.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "published": "2026-12-27T20:50:19.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Sırbistan'da Devlet Seçim Komisyonu sonuçlarına göre cumhurbaşkanı seçimini Saicic kazandı",
+          "url": "https://www.aa.com.tr/tr/dunya/sirbistanda-devlet-secim-komisyonu-sonuclarina-gore-cumhurbaskani-secimini-saicic-kazandi/4172771",
+          "published": "2026-12-27T20:46:26.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Sırbistan'da Öğrenci Listesi'nin adayı Saicic, zaferini ilan etti",
+          "url": "https://www.haberturk.com/dunya/sirbistan-da-ogrenci-listesi-nin-adayi-saicic-zaferini-ilan-etti-3938240",
+          "published": "2026-12-27T21:17:39.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Sırbistan'da cumhurbaşkanlığı seçimi: Öğrenci Listesi'nin adayı Saicic, zaferini ilan etti",
+          "url": "https://www.cumhuriyet.com.tr/dunya/sirbistan-da-cumhurbaskanligi-secimi-ogrenci-listesi-nin-adayi-saicic-zaferini-ilan-etti-2568552",
+          "published": "2026-12-27T21:15:00.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Serbia to choose a president",
+          "url": "https://www.france24.com/en/serbia-to-choose-a-president",
+          "published": "2026-12-27T11:16:30.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723",
+          "published": "2026-12-27T20:31:00.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "published": "2026-12-27T07:31:29.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Trump'tan çip ihracatı açıklaması",
+      "text": "ABD Başkanı Donald Trump, gelişmiş çiplerin ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısını imzalamayacağını, ancak yasalaşmasına izin vereceğini duyurdu.",
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Trump çip ihracatını kısıtlayan tasarıyı imzalamayacak",
+          "url": "https://www.bloomberght.com/trump-cip-ihracatini-kisitlayan-tasariyi-imzalamayacak-3799000",
+          "published": "2026-12-28T03:31:00.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "In U-Turn, Trump Says He Will Not Sign Chip Export Control Bill",
+          "url": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846",
+          "published": "2026-12-28T03:14:47.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
+          "url": "https://www.haberturk.com/ekonomi/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacagini-acikladi-3938259",
+          "published": "2026-12-28T00:34:42.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "published": "2026-12-28T00:09:28.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Trump, çip ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısını imzalamayacağını açıkladı",
+          "url": "https://www.sozcu.com.tr/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacagini-acikladi-p394186",
+          "published": "2026-12-28T00:04:34.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "published": "2026-12-27T22:57:46.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+          "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+          "published": "2026-12-27T22:38:00.000Z"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "published": "2026-12-27T22:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Konya ve Isparta'da kar engeli",
+      "text": "Yoğun kar yağışı ve buzlanma nedeniyle Isparta ve Konya'nın bazı ilçelerinde eğitime bir gün ara verildi.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Eğitime kar engeli: 5 ilçede okullar tatil",
+          "url": "https://www.sozcu.com.tr/egitime-kar-engeli-5-ilcede-okullar-tatil-p394179",
+          "published": "2026-12-27T22:22:32.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Isparta ve Konya'nın bazı ilçelerinde eğitime kar molası",
+          "url": "https://www.haberturk.com/gundem/isparta-ve-konya-nin-bazi-ilcelerinde-egitime-kar-molasi-3938222",
+          "published": "2026-12-27T22:22:17.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
+          "url": "https://www.ntv.com.tr/turkiye/iki-ilin-bazi-ilcelerinde-egitime-kar-tatili-1757534",
+          "published": "2026-12-27T21:54:29.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Isparta ve Konya'nın bazı ilçelerinde eğitime kar engeli",
+          "url": "https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html",
+          "published": "2026-12-27T19:29:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Türkiye dahil altı ülkeden Sudan açıklaması",
+      "text": "Türkiye, Mısır, Kuveyt, Pakistan, Katar ve Suudi Arabistan, Sudan'ın doğu sınırındaki askeri hareketlilikten ve silahlı unsurların geçişinden endişe duyduklarını bildirdi.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+          "url": "https://www.ntv.com.tr/turkiye/turkiye-dahil-alti-ulkeden-sudan-icin-ortak-aciklama-1757535",
+          "published": "2026-12-27T19:48:44.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Türkiye ve 5 ülkeden ortak tepki",
+          "url": "https://www.haberturk.com/dunya/son-dakika-turkiye-ve-5-ulkeden-sudan-in-dogu-sinirindaki-hareketlilige-ortak-tepki-3938225",
+          "published": "2026-12-27T19:42:31.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Türkiye ve beş ülkeden Sudan’a destek için ortak açıklama",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/turkiye-ve-bes-ulkeden-sudan-a-destek-icin-ortak-aciklama-2568538",
+          "published": "2026-12-27T19:41:00.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Türkiye dahil 6 ülkeden Sudan açıklaması",
+          "url": "https://www.sozcu.com.tr/turkiye-dahil-6-ulkeden-sudan-in-dogu-sinirindaki-hareketlilige-ortak-tepki-p394165",
+          "published": "2026-12-27T19:38:42.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Türkiye dahil 6 ülke, Sudan'ın doğu sınırında yaşanan son gelişmelerden endişe duyduğunu bildirdi",
+          "url": "https://www.aa.com.tr/tr/gundem/turkiye-dahil-6-ulke-sudanin-dogu-sinirinda-yasanan-son-gelismelerden-endise-duydugunu-bildirdi/4172708",
+          "published": "2026-12-27T19:34:45.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Türkiye'nin de aralarında bulunduğu 6 ülkeden Sudan açıklaması",
+          "url": "https://www.trthaber.com/haber/gundem/turkiyenin-de-aralarinda-bulundugu-6-ulkeden-sudan-aciklamasi-968056.html",
+          "published": "2026-12-27T19:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Tuzla'daki Aslan Park'taki hayvanlar nakledilecek",
+      "text": "Tuzla'daki Aslan Park Hayvanat Bahçesi'nde yapılan denetimlerde mevzuata aykırılıklar tespit edilmesi üzerine hayvanların uygun koşullardaki başka tesis പഴയarına nakledilmesine karar verildi.",
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Aslan Park’ta mevzuata aykırılıklar tespit edildi: Hayvanlar başka tesislere nakledilecek",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/aslan-park-ta-mevzuata-aykiriliklar-tespit-edildi-hayvanlar-baska-tesislere-nakledilecek-2568541",
+          "published": "2026-12-27T19:51:00.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Tuzla'daki Aslan Park'ta tepki çeken görüntülerin ardından hayvanlar nakledilecek",
+          "url": "https://www.bbc.com/turkce/articles/cmlyy4ndlq15o",
+          "published": "2026-12-27T19:24:51.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+          "url": "https://www.ntv.com.tr/turkiye/tuzladaki-aslanlar-baska-tesisleri-nakledilecek-1757531",
+          "published": "2026-12-27T18:58:02.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Aslan Park'taki hayvanlar için nakil kararı",
+          "url": "https://www.haberturk.com/gundem/tuzla-da-aslan-park-taki-hayvanlar-icin-nakil-karari-3938218",
+          "published": "2026-12-27T18:51:51.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Tepki çeken görüntülerin ardından Aslan Park hakkında karar",
+          "url": "https://www.sozcu.com.tr/aslan-park-hakkinda-karar-p394146",
+          "published": "2026-12-27T18:38:50.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Milli Eğitim Bakanı Tekin'den ara tatil açıklaması",
+      "text": "Milli Eğitim Bakanı Yusuf Tekin, ara tatillerin kaldırılmasının gündemlerinde olmadığını, Ramazan Bayramı ile ikinci yarıyıl tatilinin birleştirildiğini belirtti.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Bakan Tekin'den 'ara tatil' açıklaması",
+          "url": "https://www.haberturk.com/gundem/milli-egitim-bakani-tekin-den-ara-tatil-aciklamasi-3938251",
+          "published": "2026-12-27T22:35:02.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+          "url": "https://www.ntv.com.tr/turkiye/yariyil-tatili-ertelenecek-mi-milli-egitim-bakani-tekin-gundemimizde-yok-1757538",
+          "published": "2026-12-27T21:38:13.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Milli Eğitim Bakanı Tekin: Ara tatilleri kaldırmak gündemimizde yok",
+          "url": "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-ara-tatilleri-kaldirmak-gundemimizde-yok-/4172747",
+          "published": "2026-12-27T20:18:20.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Bakan Tekin'den 'yarı yıl' ve 'ara tatil' sorularına yanıt: Son noktayı koydu",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/bakan-tekin-den-yari-yil-ve-ara-tatil-sorularina-yanit-son-noktayi-koydu-2568499",
+          "published": "2026-12-27T16:34:00.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Bakan Tekin merak edilen soruyu yanıtladı! Yarıyıl tatili ramazanla birleşecek mi?",
+          "url": "https://www.sozcu.com.tr/yariyil-tatili-ramazanla-birlesecek-mi-ramazanin-ilk-haftasi-tatil-olacak-mi-p394137",
+          "published": "2026-12-27T16:18:39.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Google'dan Gemini için güvenlik adımı",
+      "text": "Google, kriptografik yöntemlerin güvenliğini zayıflatabilecek amaçlarla Gemini yapay zeka modellerinin kullanımına yönelik kısıtlamaları artıracağını açıkladı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Google, kısıtlamaları sıkılaştıracak",
+          "url": "https://www.haberturk.com/ekonomi/google-kisitlamalari-sikilastiracak-3938264",
+          "published": "2026-12-28T04:00:15.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Google'dan Gemini'ye siber güvenlik freni",
+          "url": "https://www.sozcu.com.tr/google-dan-gemini-ye-siber-guvenlik-freni-p394188",
+          "published": "2026-12-28T00:45:37.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Google, Gemini'nin kriptografik yöntemlerin güvenliğini zayıflatmak için kullanımını kısıtlayacak",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/google-gemininin-kriptografik-yontemlerin-guvenligini-zayiflatmak-icin-kullanimini-kisitlayacak/4172829",
+          "published": "2026-12-28T00:43:51.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "Google Says It’s Adding Safeguards to Gemini Aimed at Preventing a Cryptography Apocalypse",
+          "url": "https://gizmodo.com/google-says-its-adding-safeguards-to-gemini-aimed-at-preventing-a-cryptography-apocalypse-2000856815",
+          "published": "2026-12-27T20:21:57.000Z"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "published": "2026-12-27T19:32:22.000Z"
+        },
+        {
+          "publisher": "9to5Google",
+          "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+          "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+          "published": "2026-12-27T18:35:44.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+          "published": "2026-12-27T18:35:03.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Antalya'da şiddetli sağanak sele neden oldu",
+      "text": "Antalya'da etkili olan gök gürültülü sağanak yağış nedeniyle cadde ve sokaklar su altında kaldı, tarım arazileri zarar gördü ve mahsur kalan bazı işçiler kurtarıldı.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "Antalya'da sağanak etkili oldu: Araçlar suyun içinde kaldı",
+          "url": "https://www.ntv.com.tr/turkiye/video-antalyada-saganak-etkili-oldu-araclar-suyun-icinde-kaldi-1757504",
+          "published": "2026-12-27T12:52:57.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Antalya'da şiddetli sağanak esareti!",
+          "url": "https://www.haberturk.com/gundem/antalya-da-siddetli-saganak-selaleyi-andirdi-3938159",
+          "published": "2026-12-27T14:41:44.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Antalya'yı sağanak vurdu: Yollar suyla kaplandı, sokaklar boşaldı",
+          "url": "https://www.trthaber.com/haber/turkiye/antalyayi-saganak-vurdu-yollar-suyla-kaplandi-sokaklar-bosaldi-968034.html",
+          "published": "2026-12-27T10:32:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Yalova sahilinde bulunan İHA imha edildi",
+      "text": "Yalova Çiftlikköy'de sahile vuran mühimmatsız insansız hava aracı, ekipler tarafından kontrollü şekilde patlatılarak imha edildi.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Sahile vuran İHA, fünye ile patlatıldı",
+          "url": "https://www.haberturk.com/gundem/yalova-da-sahile-vuran-iha-funye-ile-patlatildi-3938205",
+          "published": "2026-12-27T16:10:47.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Yalova sahilinde bulunan İHA, fünye ile patlatıldı",
+          "url": "https://www.ntv.com.tr/turkiye/yalova-sahilinde-bulunan-iha-funye-ile-patlatildi-1757521",
+          "published": "2026-12-27T15:56:20.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Putin'den yeni yıl öncesi açıklamalar",
+      "text": "Rusya Devlet Başkanı Vladimir Putin, ABD Başkanı Donald Trump ile aralarında bir uyum olduğunu belirterek Avrupa ile ilişkileri yeniden tesis etmeye hazır olduklarını söyledi.",
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Rusya lideri Vladimir Putin’den yeni yıl öncesi Trump, Avrupa ve Ukrayna çıkışı! 'Kulağıma fısıldadığını açıklamayacağım'",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/rusya-lideri-vladimir-putin-den-yeni-yil-oncesi-trump-avrupa-ve-ukrayna-cikisi-kulagima-fisildadigini-aciklamayacagim-2568481",
+          "published": "2026-12-27T14:56:00.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Putin'den Trump mesajı: \"Ona güveniyorum, umarım o da bana güveniyordur\"",
+          "url": "https://www.sozcu.com.tr/putin-den-trump-mesaji-ona-guveniyorum-umarim-o-da-bana-guveniyordur-p394121",
+          "published": "2026-12-27T14:23:58.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Türkşeker 259 sürekli işçi alacak",
+      "text": "Türkiye Şeker Fabrikaları AŞ, bünyesindeki şeker ve makine fabrikalarında istihdam edilmek üzere 259 sürekli işçi alımı yapacağını duyurdu.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Türkşeker 259 sürekli işçi alacak",
+          "url": "https://www.trthaber.com/haber/ekonomi/turkseker-259-surekli-isci-alacak-968051.html",
+          "published": "2026-12-27T16:34:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
+          "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584",
+          "published": "2026-12-27T15:47:12.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Kültür ve Turizm Bakanlığı'ndan arkeoloji açıklaması",
+      "text": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2026 yılında ülke genelinde 795 kazı çalışması gerçekleştirildiğini ve müzelere 11 bin 300 eser kazandırıldığını açıkladı.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "Müzelere bu yıl 11 bin 300 eser kazandırıldı",
+          "url": "https://www.ntv.com.tr/yasam/galeri-muzelere-bu-yil-11-bin-300-eser-kazandirildi-1757472",
+          "published": "2026-12-27T09:53:13.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Arkeoloji seferberliği: Bir yılda 795 kazı",
+          "url": "https://www.haberturk.com/kultur-sanat/arkeoloji-seferberligi-bir-yilda-795-kazi-3938145",
+          "published": "2026-12-27T08:55:57.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
+      "text": "Van'da meydana gelen depremlerin ardından merkez ve kırsal mahalleleriyle Muradiye ilçesi 'Genel Hayata Etkili Afet Bölgesi' ilan edildi.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Muradiye, afet bölgesi ilan edildi",
+          "url": "https://www.haberturk.com/gundem/son-dakika-muradiye-afet-bolgesi-ilan-edildi-3938144",
+          "published": "2026-12-27T09:47:11.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Van'da hasar tespit çalışmaları tamamlandı",
+          "url": "https://www.trthaber.com/haber/gundem/vanda-hasar-tespit-calismalari-tamamlandi-968016.html",
+          "published": "2026-12-27T06:57:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Fenerbahçe'de Mert Hakan Yandaş ile yollar ayrıldı",
+      "text": "Süper Lig ekibi Fenerbahçe, futbolcu Mert Hakan Yandaş ile karşılıklı anlaşarak yolların ayrıldığını ve sözleşmesinin feshedildiğini açıkladı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Fenerbahçe ayrılığı resmen açıkladı!",
+          "url": "https://www.haberturk.com/spor/son-dakika-fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi-3938189",
+          "published": "2026-12-27T14:13:33.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Fenerbahçe'de Mert Hakan Yandaş ile yollar resmen ayrıldı: Sözleşmesi feshedildi!",
+          "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-de-mert-hakan-yandas-ile-yollar-resmen-ayrildi-sozlesmesi-feshedildi-2568479",
+          "published": "2026-12-27T14:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Ukrayna'dan yerli füzelerle saldırı açıklaması",
+      "text": "Ukrayna lideri Zelenskiy, ülkesinin tamamen yerli balistik ve seyir füzeleri kullanarak Rusya'daki askeri ve sanayi tesislerini vurduğunu açıkladı.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+          "published": "2026-12-27T23:05:52.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+          "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714",
+          "published": "2026-12-27T17:38:00.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Ukrayna’dan Rusya'ya saldırı açıklaması: Tamamen yerli balistik füzelerle \"Elektrodetal\" tesisi vuruldu",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/ukrayna-dan-rusya-ya-saldiri-aciklamasi-tamamen-yerli-balistik-fuzelerle-elektrodetal-tesisi-vuruldu-2568475",
+          "published": "2026-12-27T13:59:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "İspanya ve Fransa'dan haberler",
+      "text": "Fransa'da eski lider Charles de Gaulle'ün evi tarihi anıt ilan edilirken, Paris'teki tarihi BHV mağazası 170 yıllık faaliyetinin ardından kapandı.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Historic Paris BHV department store closes after 170 years",
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+          "published": "2026-12-27T16:09:39.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Bazar no more: Historic Paris department store BHV shuts for good",
+          "url": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+          "published": "2026-12-27T10:55:41.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Küresel birleşme ve satın almalar zirveye yaklaştı",
+      "text": "Yapay zeka yatırımlarının etkisiyle küresel birleşme ve satın alma işlemlerinin değeri bu yıl yüzde 9 artarak tarihi seviyeye ulaştı.",
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Küresel birleşme ve satın almalar tarihi zirvesine yaklaştı",
+          "url": "https://www.bloomberght.com/kuresel-birlesme-ve-satin-almalar-tarihi-zirvesine-yaklasti-3798997",
+          "published": "2026-12-27T13:25:34.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Küresel birleşme ve satın almalar 5,61 trilyon dolarla tarihi zirvesine yaklaştı",
+          "url": "https://www.haberturk.com/ekonomi/kuresel-birlesme-ve-satin-almalar-5-61-trilyon-dolarla-tarihi-zirvesine-yaklasti-3938165",
+          "published": "2026-12-27T10:54:56.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Küresel birleşme ve satın almalar 5,61 trilyon dolarla tarihi zirvesine yaklaştı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-birlesme-ve-satin-almalar-5-61-trilyon-dolarla-tarihi-zirvesine-yaklasti/4172247",
+          "published": "2026-12-27T08:07:49.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Güney Kore'de çip üretiminde yeni hamle",
+      "text": "Güney Koreli çip üreticisi SK Hynix, yeni nesil bellek çipleri olan HBM4E'nin seri üretimini planlanandan erken başlatacağını duyurdu.",
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Güney Koreli şirketten yeni hamle: Çipte liderlik yarışı kızışıyor",
+          "url": "https://www.bloomberght.com/guney-koreli-sirketten-yeni-hamle-cipte-liderlik-yarisi-kizisiyor-3798999",
+          "published": "2026-12-27T13:45:05.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "SK hynix HBM4E seri üretimine başladı",
+          "url": "https://shiftdelete.net/sk-hynix-hbm4e-seri-uretim",
+          "published": "2026-12-27T05:19:05.000Z"
+        }
+      ]
+    }
+  ]
+}
