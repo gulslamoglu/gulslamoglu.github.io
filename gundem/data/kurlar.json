@@ -4,6 +4,36 @@
   "gold": "https://api.gold-api.com/price/XAU",
   "history": [
     {
+      "date": "2026-12-28",
+      "rates": [
+        {
+          "code": "USD",
+          "name": "Dolar",
+          "buying": 51.5575,
+          "selling": 51.6504
+        },
+        {
+          "code": "EUR",
+          "name": "Euro",
+          "buying": 55.0729,
+          "selling": 55.1721
+        },
+        {
+          "code": "GBP",
+          "name": "Sterlin",
+          "buying": 65.7081,
+          "selling": 66.0506
+        },
+        {
+          "code": "XAU",
+          "name": "Gram altın",
+          "selling": 5959.407887469172,
+          "ounce": 3588.709961,
+          "at": "2026-12-28T13:22:21Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "rates": [
         {
