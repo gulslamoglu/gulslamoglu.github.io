@@ -1,6 +1,86 @@
 {
   "days": [
     {
+      "date": "2026-12-29",
+      "news": [
+        {
+          "slug": "kimlik-karti-suresi-doluyor",
+          "category": "Türkiye",
+          "title": "Kimlik kartı süresi doluyor",
+          "summary": "İçişleri Bakanı Mustafa Çiftçi, 2027 yılında 8 milyon 655 bin 712 kimlik kartının geçerlilik süresinin sona ereceğini açıkladı. Vatandaşlardan kimliklerini yenilemeleri istendi.",
+          "minutes": 1
+        },
+        {
+          "slug": "claude-uygulamasindaki-gizli-modul",
+          "category": "Yeni çıkanlar",
+          "title": "Claude uygulamasındaki gizli modül",
+          "summary": "Anthropic, kullanıcıların sistem bilgilerini topladığı gerekçesiyle tepki çeken Claude Desktop uygulamasındaki gizli modülü kaldırdı.",
+          "minutes": 1
+        },
+        {
+          "slug": "tesla-fsd-15-2-ile-sesle-kontrol-donemi",
+          "category": "Yeni çıkanlar",
+          "title": "Tesla FSD 15.2 ile sesle kontrol dönemi",
+          "summary": "Tesla, FSD 15.2 güncellemesiyle araçlara Grok destekli sesli komut ve ekrana dokunarak park etme özellikleri getirdi.",
+          "minutes": 1
+        },
+        {
+          "slug": "google-geminiin-sifreleri-kirmasini-onlemek-icin-onlem-aliyor",
+          "category": "Teknoloji",
+          "title": "Google, Gemini'ın şifreleri kırmasını önlemek için önlem alıyor",
+          "summary": "Google, Gemini yapay zeka modellerinin internet şifrelemelerini kırmak için kullanılmasını önleyecek yeni güvenlik kuralları getiriyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "tek-proteinle-kanser-savascilarini-guclendirmek",
+          "category": "Bilim",
+          "title": "Tek Proteinle Kanser Savaşçılarını Güçlendirmek",
+          "summary": "DonanımHaber'in aktardığına göre, tek bir proteinin devre dışı bırakılması bağışıklık hücrelerini kansere karşı daha etkili kılıyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "yatirim-fonlarinin-tasfiyesinde-odemeler-suruyor",
+          "category": "Ekonomi",
+          "title": "Yatırım fonlarının tasfiyesinde ödemeler sürüyor",
+          "summary": "SPK, tasfiye edilen yatırım fonlarından 25 Aralık itibarıyla 444 bin 995 yatırımcıya 199,5 milyar lira ödeme yapıldığını açıkladı.",
+          "minutes": 1
+        },
+        {
+          "slug": "sirbistanda-secimi-ogrenci-adayi-kazandi",
+          "category": "Dünya",
+          "title": "Sırbistan'da Seçimi Öğrenci Adayı Kazandı",
+          "summary": "Sırbistan'daki cumhurbaşkanlığı seçimini öğrenci hareketinin adayı Radomir Saicic kazandı. Seçim kampanyası büyük bir fabrika patlamasının gölgesinde geçti.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "ABD'nin Küba'ya Yönelik Askeri Saldırısı Dünyada Yankı Uyandırdı",
+        "Halkbank Kadınlar Basketbol Türkiye Kupası'nı Galatasaray Kazandı",
+        "Ziraat Türkiye Kupası Son 16 Turu Maç Takvimi Netleşti",
+        "Meteoroloji'den Sağanak Yağış ve Kar Uyarısı",
+        "ABD Başkanı Trump'tan Çip İhracatı ve Savaş Uyarısı",
+        "Konya ve Isparta'da Eğitime Kar Engeli",
+        "Türkiye Dahil Altı Ülkeden Sudan Açıklaması",
+        "Tuzla'daki Aslan Park'ta Hayvanlar Nakledilecek",
+        "Milli Eğitim Bakanı Yusuf Tekin'den Ara Tatil Açıklaması",
+        "Rusya ve Finlandiya Arasındaki Hava Sahası İhlali Görüşüldü",
+        "Türkşeker 259 Sürekli İşçi Alacak",
+        "Hakkari ve Van'da Kar Tatili",
+        "Mersin'de Narenciye İşçisine Silahlı Saldırı",
+        "Kırşehir'de Feci Kaza: Aynı Aileden 4 Kişi Hayatını Kaybetti",
+        "Sakarya Sahilinde Bulunan İHA İncelemeye Alındı",
+        "Nijerya'da Yardım Dağıtımı ve Etkinliklerde İzdiham Faciası",
+        "Almanya'nın Leverkusen Kentinde Bina Çöktü",
+        "Ukrayna'dan Yerli Füzelerle Saldırı Açıklaması",
+        "Galatasaray Başkanı Dursun Özbek'ten Yeni Sezon Hedefleri",
+        "Ekonomi Koordinasyon Kurulu Toplantısı Gerçekleşti",
+        "Samsung Yeni 200 Megapiksel Kamera Sensörünü Tanıttı",
+        "Güney Kore Tersanelerinde İşçi Sıkıntısı Yaşanıyor",
+        "Kayseri'deki Çelik Fabrikasında Çıkan Yangın Söndürüldü"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "news": [
         {

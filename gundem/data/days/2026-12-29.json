@@ -1,0 +1,1158 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T04:50:28.146Z",
+  "news": [
+    {
+      "slug": "kimlik-karti-suresi-doluyor",
+      "category": "Türkiye",
+      "title": "Kimlik kartı süresi doluyor",
+      "summary": "İçişleri Bakanı Mustafa Çiftçi, 2027 yılında 8 milyon 655 bin 712 kimlik kartının geçerlilik süresinin sona ereceğini açıkladı. Vatandaşlardan kimliklerini yenilemeleri istendi.",
+      "minutes": 1,
+      "intro": [
+        "Cebindeki yeni nesil kimlik kartının üzerinde yazan son geçerlilik tarihini hiç kontrol ettin mi?",
+        "İçişleri Bakanı Mustafa Çiftçi, 2027 yılında 8 milyon 655 bin 712 kimlik kartının süresinin dolacağını açıkladı."
+      ],
+      "sections": [
+        {
+          "heading": "Kimlik kartı nasıl yenilenir?",
+          "paragraphs": [
+            "Yeni nesil kimlik kartı uygulaması 2016 yılında başlamıştı ve kartların geçerlilik süresi 10 yıl olarak belirlenmişti.",
+            "Süresi dolan kimlikler resmi işlemlerde kullanılamayacak.",
+            "Yenileme için internetten randevu alabilir, kart bedelini ödeyebilir ve bir biyometrik fotoğrafla ilçe nüfus müdürlüklerine gidebilirsin."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "2027 yılında 8 milyon 655 bin 712 kimlik kartının geçerlilik süresi sona erecek.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yeni nesil kimlik kartı uygulaması 2016 yılında hayata geçirildi.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Süresi dolan kimlik kartları resmi işlemlerde kullanılamayacak.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Bakan Çiftçi'den kimlik kartı uyarısı",
+          "url": "https://www.haberturk.com/gundem/bakan-ciftci-vatandaslara-kimlik-kartlarinin-son-gecerlilik-tarihini-kontrol-etmelerini-hatirlatti-3938501",
+          "published": "2026-12-28T19:55:44.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-bakan-ciftciden-kimlik-karti-uyarisi-8-milyondan-fazla-kisiyi-ilgilendiriyor-1757685",
+          "published": "2026-12-28T19:53:03.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Bakan Çiftçi'den yurttaşlara uyarı: 'Geçerlilik tarihini kontrol edin' dedi, 4 adımı anlattı",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/bakan-ciftci-den-yurttaslara-uyari-gecerlilik-tarihini-kontrol-edin-dedi-4-adimi-anlatti-2568784",
+          "published": "2026-12-28T19:24:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Bakan Çiftçi'den kimlik kartlarının geçerlilik süresine ilişkin uyarı",
+          "url": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975",
+          "published": "2026-12-28T19:08:26.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Bakan Çiftçi'den milyonları ilgilendiren hatırlatma: Kimlik kartınızın geçerlilik tarihini kontrol edin",
+          "url": "https://www.sozcu.com.tr/mustafa-ciftci-kimlik-kartlari-gecerlilik-tarihi-hatirlatmasi-p394461",
+          "published": "2026-12-28T21:08:49.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "claude-uygulamasindaki-gizli-modul",
+      "category": "Yeni çıkanlar",
+      "title": "Claude uygulamasındaki gizli modül",
+      "summary": "Anthropic, kullanıcıların sistem bilgilerini topladığı gerekçesiyle tepki çeken Claude Desktop uygulamasındaki gizli modülü kaldırdı.",
+      "minutes": 1,
+      "intro": [
+        "Yapay zeka alanında çalışan Anthropic şirketi, Claude Desktop uygulamasında yer alan gizli bir modül nedeniyle tepki çekti.",
+        "Gizmodo'nun aktardığına göre Umber Finch adlı bu modülün, kullanıcıların bilgisayarlarındaki donanım ve güvenlik ayarları gibi birçok ayrıntıyı topladığı ortaya çıktı.",
+        "Tepkilerin ardından şirket, veri toplama testini durdurdu ve ilgili dosyaları uygulamadan sildi."
+      ],
+      "sections": [
+        {
+          "heading": "Umber Finch modülü ne yapıyor?",
+          "paragraphs": [
+            "TRT Haber'in aktardığına göre bir kullanıcının sosyal medyada yaptığı paylaşım, Claude uygulamasının Windows sürümünde gizli bir modül bulunduğunu ortaya çıkardı.",
+            "Bu modülün bilgisayarda çok sayıda sistem sorgusu yaparak donanım özellikleri, IP adresi, antivirüs durumu ve kullanıcı faaliyetleri hakkında bilgi topladığı belirlendi.",
+            "Ayrıca uygulamanın macOS sürümünde de benzer bir mekanizma yer aldığı fark edildi."
+          ]
+        },
+        {
+          "heading": "Şirketten gelen açıklama",
+          "paragraphs": [
+            "Sosyal medyada büyüyen tepkilerin ardından Anthropic çalışanlarından Addy Osmani bir açıklama yaptı.",
+            "Osmani, bu modülün hesap çiftliklerini ve kurallara aykırı olarak Claude erişimini satanları yakalamak için yapılan bir test olduğunu doğruladı.",
+            "Test sırasında kullanıcıların sohbetlerinin okunmadığını belirten Osmani, gelen tepkiler üzerine testin kapatıldığını ifade etti."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Anthropic, Claude Desktop uygulamasındaki Umber Finch modülünü kaldırdı.",
+          "sources": [
+            3,
+            6
+          ],
+          "single": false
+        },
+        {
+          "statement": "Gizmodo'nun aktardığına göre Umber Finch adlı modülün kullanıcıların bilgisayarlarındaki donanım ve güvenlik ayarları gibi birçok ayrıntıyı topladığı ortaya çıktı.",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "TRT Haber'in aktardığına göre bir kullanıcının sosyal medyada yaptığı paylaşım, Claude uygulamasının Windows sürümünde gizli bir modül bulunduğunu ortaya çıkardı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Modül, hesap çiftliklerini ve kurallara aykırı satışları tespit etmek için test amacıyla kullanıldı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Addy Osmani, modülün kullanıcı sohbetlerini okumadığını söyledi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Claude'un uygulamasında bilgisayarları inceleyen yerleşik modül bulunduğu iddiası",
+          "url": "https://www.trthaber.com/haber/bilim-teknoloji/claudeun-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi-968173.html",
+          "published": "2026-12-28T20:10:00.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
+          "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+          "published": "2026-12-28T19:11:05.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "Anthropic Pulls Hidden Spyware-Like Module From Claude Desktop After Backlash",
+          "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+          "published": "2026-12-28T18:45:08.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Anthropic'in Claude Desktop’a eklediği gizli modül ortaya çıktı: Kullanıcı verilerini topladı",
+          "url": "https://www.donanimhaber.com/anthropic-in-claude-desktop-a-ekledigi-gizli-modul-ortaya-cikti--214743",
+          "published": "2026-12-28T08:58:04.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Claude Desktop'ta gizli modül ortaya çıktı",
+          "url": "https://shiftdelete.net/claude-desktop-gizli-modul-umber-finch",
+          "published": "2026-12-28T13:13:40.000Z"
+        },
+        {
+          "publisher": "The Register",
+          "title": "Anthropic under fire for hoovering up metadata on Claude users",
+          "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+          "published": "2026-12-28T22:03:09.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "tesla-fsd-15-2-ile-sesle-kontrol-donemi",
+      "category": "Yeni çıkanlar",
+      "title": "Tesla FSD 15.2 ile sesle kontrol dönemi",
+      "summary": "Tesla, FSD 15.2 güncellemesiyle araçlara Grok destekli sesli komut ve ekrana dokunarak park etme özellikleri getirdi.",
+      "minutes": 1,
+      "intro": [
+        "Tesla, araçların kendi kendine gitmesini sağlayan yazılımının 15.2 sürümünü kullanıma sundu.",
+        "Yeni güncellemeyle birlikte arabaya seslenerek otonom sürüşü başlatmak ve rotayı değiştirmek mümkün hale geldi."
+      ],
+      "sections": [
+        {
+          "heading": "Sesli komutlar ve dokunarak park etme",
+          "paragraphs": [
+            "Sürücüler artık Grok adlı yapay zeka asistanına seslenerek FSD sistemini çalıştırabiliyor ve hız ayarlarını değiştirebiliyor.",
+            "ShiftDelete'in aktardığına göre Tap to Go adlı özellik sayesinde ekranda dokunulan noktaya park etmek de mümkün hale geliyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Tesla FSD 15.2 güncellemesi yayınlandı.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yeni sürümle Grok'a sesli komut vererek FSD'yi başlatmak ve rota değiştirmek mümkün.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Tap to Go ise ekrana dokunulan noktaya park ediyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "Tesla FSD 15.2 güncellemesi yayınlandı",
+          "url": "https://shiftdelete.net/tesla-fsd-15-2-guncellemesi-grok-sesli-komut",
+          "published": "2026-12-28T17:54:00.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Tesla FSD 15.2 yayınlandı: Araçlar artık sesle kontrol edilebiliyor",
+          "url": "https://www.donanimhaber.com/tesla-fsd-15-2-yayinlandi-araclar-artik-sesle-kontrol-ediliyor--214753",
+          "published": "2026-12-28T14:24:00.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Tesla FSD Suudi Arabistan'a geliyor",
+          "url": "https://shiftdelete.net/tesla-fsd-suudi-arabistan-orta-dogu",
+          "published": "2026-12-29T03:54:26.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "google-geminiin-sifreleri-kirmasini-onlemek-icin-onlem-aliyor",
+      "category": "Teknoloji",
+      "title": "Google, Gemini'ın şifreleri kırmasını önlemek için önlem alıyor",
+      "summary": "Google, Gemini yapay zeka modellerinin internet şifrelemelerini kırmak için kullanılmasını önleyecek yeni güvenlik kuralları getiriyor.",
+      "minutes": 1,
+      "intro": [
+        "Google DeepMind, yapay zekanın şifreleme sistemlerini kırmak için kullanılmasını önlemek amacıyla yeni güvenlik önlemleri getiriyor.",
+        "DonanımHaber'in aktardığına göre, bu kurallar Gemini Carbon ve Gemini Neon modellerine ekleniyor.",
+        "Böylece kullanıcıların mevcut şifreleme sistemlerinin güvenliğini zayıflatacak işlemler yapması yasaklanıyor."
+      ],
+      "sections": [
+        {
+          "heading": "Kısıtlamalar neleri kapsıyor?",
+          "paragraphs": [
+            "DonanımHaber'in aktardığına göre yeni kısıtlamalar, modern şifrelemenin dayandığı matematiksel varsayımları zayıflatabilecek bazı araştırma taleplerini de kapsıyor.",
+            "Ancak siber güvenlik alanında çalışan geliştiriciler, kuantum sonrası şifrelemeye geçiş ve güvenlik denetimleri için Gemini'ı kullanmaya devam edebilecek."
+          ]
+        },
+        {
+          "heading": "Bu karar neden alındı?",
+          "paragraphs": [
+            "Bloomberg HT'nin aktardığına göre endişelerin kaynağı, Anthropic ve OpenAI tarafından yürütülen ve interneti koruyan bazı şifreleme sistemlerinde zayıflıklar keşfedildiğini ortaya koyan araştırmalar oldu.",
+            "DonanımHaber'in aktardığına göre ABD Ulusal Güvenlik Ajansı, kuruluşlara şifre standartlarına geçişi hızlandırmaları yönünde uyarıda bulundu."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Google, yapay zekanın şifreleme sistemlerini kırmak için kullanılmasını önlemek amacıyla yeni güvenlik tedbirleri getiriyor.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "DonanımHaber'in aktardığına göre yeni önlemler Carbon ve Gemini Neon modellerine ekleniyor.",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "DonanımHaber'in aktardığına göre kısıtlamalar modern kriptografinin dayandığı matematiksel varsayımları zayıflatabilecek araştırma taleplerini de kapsıyor.",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "DonanımHaber'in aktardığına göre geliştiriciler kuantum sonrası kriptografiye geçiş ve güvenlik denetimleri için Gemini'ı kullanmaya devam edebilecek.",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Bloomberg HT'nin aktardığına göre endişelerin kaynağı Anthropic ve OpenAI tarafından keşfedilen zayıflıklar oldu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "DonanımHaber'in aktardığına göre ABD Ulusal Güvenlik Ajansı kuantum sonrası kriptografiye geçişin hızlandırılması uyarısında bulundu.",
+          "sources": [
+            2
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için tedbirler getiriyor",
+          "url": "https://www.bloomberght.com/google-gemini-in-sifreleme-sistemlerini-kirmasini-onlemek-icin-tedbirler-getiriyor-3799103",
+          "published": "2026-12-28T21:33:15.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Google, şifreleri korumak için Gemini’a yeni kısıtlamalar getiriyor",
+          "url": "https://www.donanimhaber.com/google-gemini-icin-yeni-kisitlamalar-getiriyor--214746",
+          "published": "2026-12-28T11:50:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Google, Gemini'nin kriptografik yöntemlerin güvenliğini zayıflatmak için kullanımını kısıtlayacak",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/google-gemininin-kriptografik-yontemlerin-guvenligini-zayiflatmak-icin-kullanimini-kisitlayacak/4172829",
+          "published": "2026-12-28T00:43:51.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+          "published": "2026-12-27T18:35:03.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için harekete geçti",
+          "url": "https://webrazzi.com/2026/12/28/google-geminiin-sifreleme-sistemlerini-kirmasini-onlemek-icin-harekete-gecti/",
+          "published": "2026-12-28T08:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "tek-proteinle-kanser-savascilarini-guclendirmek",
+      "category": "Bilim",
+      "title": "Tek Proteinle Kanser Savaşçılarını Güçlendirmek",
+      "summary": "DonanımHaber'in aktardığına göre, tek bir proteinin devre dışı bırakılması bağışıklık hücrelerini kansere karşı daha etkili kılıyor.",
+      "minutes": 1,
+      "intro": [
+        "DonanımHaber'in haberine göre yeni bir araştırma, tek bir proteinin devre dışı bırakılmasının bağışıklık hücrelerini çok daha etkili kanser savaşçılarına dönüştürebileceğini ortaya koydu.",
+        "Kanser tedavisinde vücudun kendi savunma mekanizmasını kullanmayı hedefleyen yöntemde, bağışıklık sisteminin önemli bileşenlerinden biri olan T hücreleri merkezi bir rol oynuyor."
+      ],
+      "sections": [
+        {
+          "heading": "Ant2 proteininin rolü",
+          "paragraphs": [
+            "DonanımHaber'in aktardığına göre Kudüs İbrani Üniversitesi'nde görevli araştırmacılar, hücrelerin enerji üretiminde ve metabolik faaliyetlerinde rol oynayan Ant2 proteini üzerinde bir keşfe imza attılar.",
+            "DonanımHaber'in belirttiğine göre Ant2 proteini devre dışı bırakıldığında T hücrelerinin enerji üretme ve kullanma biçimi baştan aşağı değişiyor."
+          ]
+        },
+        {
+          "heading": "İlaçlarla sağlanabilen değişim",
+          "paragraphs": [
+            "DonanımHaber'in haberine göre bu değişimin mutlaka genetik müdahale gerektirmemesi araştırmanın en dikkat çekici yönlerinden birini oluşturuyor.",
+            "DonanımHaber'in aktardığına göre bilim insanları, Ant2 üzerinden tetiklenen metabolik değişimlerin ilaçlarla da sağlanabileceğini gösterdi."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "DonanımHaber'in aktardığına göre, tek bir proteinin devre dışı bırakılması bağışıklık hücrelerini çok daha etkili kanser savaşçılarına dönüştürebiliyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "DonanımHaber'in belirttiğine göre Kudüs İbrani Üniversitesi'nde görevli araştırmacılar bu keşfi yaptı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "DonanımHaber'in aktardığına göre araştırmanın merkezinde hücrelerin enerji üretiminde ve metabolik faaliyetlerinde rol oynayan Ant2 proteini bulunuyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "DonanımHaber'in belirttiğine göre bu değişim ilaçlarla da sağlanabiliyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Kanserle mücadelede kritik keşif: Tek bir proteini engellenmek büyük fark yaratıyor",
+          "url": "https://www.donanimhaber.com/kanserle-savasan-hucreleri-guclendirmenin-yeni-yolu-kesfedildi--214725",
+          "published": "2026-12-28T08:43:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "yatirim-fonlarinin-tasfiyesinde-odemeler-suruyor",
+      "category": "Ekonomi",
+      "title": "Yatırım fonlarının tasfiyesinde ödemeler sürüyor",
+      "summary": "SPK, tasfiye edilen yatırım fonlarından 25 Aralık itibarıyla 444 bin 995 yatırımcıya 199,5 milyar lira ödeme yapıldığını açıkladı.",
+      "minutes": 1,
+      "intro": [
+        "Sermaye Piyasası Kurulu, kısaca SPK, tasfiye edilen yatırım fonları için yapılan ödemelerin son durumunu paylaştı.",
+        "Buna göre 25 Aralık itibarıyla 123 fondaki 444 bin 995 yatırımcıya toplam 199,5 milyar lira ödendi.",
+        "Ödemelerin yapıldığı fonlar ve süreçteki son gelişmeler merak ediliyor."
+      ],
+      "sections": [
+        {
+          "heading": "Hangi fonlarda süreç nasıl ilerliyor?",
+          "paragraphs": [
+            "Kurul daha önce toplam 131 yatırım fonunun tasfiye edilmesine karar vermişti.",
+            "Bu fonlardan 97 tanesinin olağan tasfiye süreci tamamlandı ve yatırımcılara 78,4 milyar lira ödendi.",
+            "Kalan 34 fonun tasfiye süreci ise özel kanun hükümleri çerçevesinde devam ediyor.",
+            "Bu gruptaki fonlar için de bugüne kadar 121,1 milyar lira ödeme yapıldı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "25 Aralık itibarıyla 131 fon içindeki 123 fonda 444 bin 995 tekil yatırımcıya 199,5 milyar lira ödeme yapıldı.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Olağan tasfiye kapsamındaki 97 fonun tamamında 78,4 milyar lira ödeme yapıldı.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Olağanüstü tasfiye kapsamındaki 26 fonda toplam 121,1 milyar lira ödeme gerçekleştirildi.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Endekslenmemiş net yatırım tutarının veya portföy değerinin tamamı ödenen tekil yatırımcı sayısı 401 bin 747'dir.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "SPK, fon tasfiyesine ilişkin bilgilendirme yaptı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/spk-fon-tasfiyesine-iliskin-bilgilendirme-yapti/4173131",
+          "published": "2026-12-28T08:52:20.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "SPK: Yatırımcılara toplam 199,5 milyar TL ödeme yapıldı",
+          "url": "https://www.trthaber.com/haber/ekonomi/spk-yatirimcilara-toplam-1995-milyar-tl-odeme-yapildi-968098.html",
+          "published": "2026-12-28T07:54:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "SPK: Tasfiye edilen yatırım fonlarında 199,5 milyar TL ödeme yapıldı",
+          "url": "https://www.bloomberght.com/spk-tasfiye-edilen-yatirim-fonlarinda-199-5-milyar-tl-odeme-yapildi-3799033",
+          "published": "2026-12-28T07:44:26.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "sirbistanda-secimi-ogrenci-adayi-kazandi",
+      "category": "Dünya",
+      "title": "Sırbistan'da Seçimi Öğrenci Adayı Kazandı",
+      "summary": "Sırbistan'daki cumhurbaşkanlığı seçimini öğrenci hareketinin adayı Radomir Saicic kazandı. Seçim kampanyası büyük bir fabrika patlamasının gölgesinde geçti.",
+      "minutes": 1,
+      "intro": [
+        "Sırbistan'da düzenlenen cumhurbaşkanlığı seçimini, öğrenci hareketinin adayı olan Radomir Saicic kazandı.",
+        "France 24 ve BBC gibi kaynakların aktardığına göre, seçim sonucunda öğrenci hareketinin adayı açık farkla zafer ilan etti.",
+        "Bu seçim, eski lider Aleksandar Vucic'in ekim ayındaki parlamento seçimlerinde yenilgiye uğrayıp istifa etmesinin ardından yapıldı."
+      ],
+      "sections": [
+        {
+          "heading": "Seçimin Arka Planı",
+          "paragraphs": [
+            "France 24'ün aktardığına göre, 65 yaşındaki eski kimya profesörü Radomir Saicic seçimin favorisi olarak yarıştı.",
+            "Seçimde üç aday yarıştı.",
+            "BBC'nin aktardığına göre, Vucic'in partisi ise siyasi baskıya maruz kaldığını savunarak bu seçime aday göstermedi."
+          ]
+        },
+        {
+          "heading": "Patlamanın Gölgesinde Kampanya",
+          "paragraphs": [
+            "BBC'nin aktardığına göre, seçim kampanyası Bariç'teki bir mühimmat fabrikasında aralık ayında meydana gelen patlamanın gölgesinde kaldı.",
+            "Bu patlamada 20 kişi hayatını kaybetti ve 1800 kişi yaralandı.",
+            "ABD istihbaratının patlamanın arkasında Rusya'nın askeri istihbaratının olduğuna inandığı öne sürüldü. Rusya bu iddiaları kesin bir dille reddetti."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Sırbistan'daki cumhurbaşkanlığı seçimini öğrenci hareketinin adayı Radomir Saicic kazandı.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Radomir Saicic 65 yaşında bir kimya profesörüdür.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Bariç'teki patlamada 20 kişi öldü ve 1800 kişi yaralandı.",
+          "sources": [
+            2
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "Serbia election: Who is Radomir Saicic, the declared winner?",
+          "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
+          "published": "2026-12-28T15:06:04.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+          "published": "2026-12-28T03:10:33.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723",
+          "published": "2026-12-27T20:31:00.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Sırbistan'da cumhurbaşkanı seçimi: Öğrenci hareketi zafer ilan etti",
+          "url": "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o",
+          "published": "2026-12-27T21:06:32.000Z"
+        }
+      ]
+    }
+  ],
+  "blog": [],
+  "briefs": [
+    {
+      "category": "Dünya",
+      "title": "ABD'nin Küba'ya Yönelik Askeri Saldırısı Dünyada Yankı Uyandırdı",
+      "text": "ABD Başkanı Donald Trump, Havana'daki bir askeri tesis ve donanma tersanesinin hedef alındığı operasyonun başarıyla tamamlandığını duyurdu. Küba Dışişleri Bakanlığı ise saldırı sonrasında Washington ile diplomatik ilişkilerin kesildiğini açıkladı.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Küresel piyasalar yılın son haftasına negatif başladı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-yilin-son-haftasina-negatif-basladi/4172861",
+          "published": "2026-12-28T06:16:28.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "ABD, Küba'yı neden hedef aldı? İşte 67 yıllık düşmanlığın perde arkası...",
+          "url": "https://www.sozcu.com.tr/abd-kuba-yi-neden-hedef-aldi-p394451",
+          "published": "2026-12-28T20:31:10.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
+          "published": "2026-12-28T12:07:00.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "US launches long-threatened attack on Cuban military targets",
+          "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+          "published": "2026-12-28T15:02:35.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+          "published": "2026-12-28T18:40:56.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "Some Bettors With Incredible Timing Make $143,000 off Polymarket Bets on U.S. Attack on Cuba",
+          "url": "https://gizmodo.com/some-bettors-with-incredible-timing-make-143000-off-polymarket-bets-on-u-s-attack-on-cuba-2000857306",
+          "published": "2026-12-28T22:07:04.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Trump: Küba özgür olacak",
+          "url": "https://www.haberturk.com/dunya/son-dakika-abd-baskani-donald-trump-tan-kuba-aciklamalari-3938440",
+          "published": "2026-12-28T15:46:32.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Emperyalizme karşı ezgiler: Latin Amerika'nın 10 direniş şarkısı",
+          "url": "https://www.cumhuriyet.com.tr/yasam/emperyalizme-karsi-ezgiler-latin-amerika-nin-10-direnis-sarkisi-2568723",
+          "published": "2026-12-28T13:48:00.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "published": "2026-12-28T08:20:42.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Altında da çip gerilimi",
+          "url": "https://www.bloomberght.com/altinda-da-cip-gerilimi-3799003",
+          "published": "2026-12-28T05:41:33.000Z"
+        },
+        {
+          "publisher": "Wired",
+          "title": "Everything We Know About the US Attack on Cuba",
+          "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+          "published": "2026-12-28T16:53:15.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Trump says US military launched strike on Cuba",
+          "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103",
+          "published": "2026-12-28T07:36:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Trump: ABD Küba'yı vurdu",
+          "url": "https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html",
+          "published": "2026-12-28T07:14:00.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
+          "url": "https://www.ntv.com.tr/turkiye/video-abdden-kubaya-saldiri-her-saldiriyi-puskurtmeye-haziriz-1757659",
+          "published": "2026-12-28T13:51:38.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Halkbank Kadınlar Basketbol Türkiye Kupası'nı Galatasaray Kazandı",
+      "text": "Galatasaray Çağdaş Faktoring, finalde Fenerbahçe Tarfin'i yenerek kupanın sahibi oldu. Sarı-kırmızılılar bu başarıyı 12. kez tekrarladı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Bakan Bak'tan G.Saray'a tebrik!",
+          "url": "https://www.haberturk.com/spor/genclik-ve-spor-bakani-osman-askin-bak-tan-galatasaray-a-tebrik-3938469",
+          "published": "2026-12-28T16:15:40.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Tribün olayları nedeniyle ertelenmişti: Kadınlar Türkiye Kupası'nda şampiyon Galatasaray!",
+          "url": "https://www.cumhuriyet.com.tr/spor/tribun-olaylari-nedeniyle-ertelenmisti-kadinlar-turkiye-kupasi-nda-sampiyon-galatasaray-2568755",
+          "published": "2026-12-28T15:44:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
+          "url": "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html",
+          "published": "2026-12-27T17:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Ziraat Türkiye Kupası Son 16 Turu Maç Takvimi Netleşti",
+      "text": "Ziraat Türkiye Kupası son 16 turu müsabakalarının 12, 13 ve 14 Ocak 2027 tarihlerinde oynanacağı açıklandı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Türkiye Kupası’nda son 16 turu programı açıklandı!",
+          "url": "https://www.haberturk.com/spor/ziraat-turkiye-kupasinda-son-16-turu-mac-programi-aciklandi-3938438",
+          "published": "2026-12-28T13:41:36.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Meteoroloji'den Sağanak Yağış ve Kar Uyarısı",
+      "text": "Yurt genelinde kış şartları etkisini sürdürürken, birçok bölgede sağanak ve karla karışık yağmur bekleniyor.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Sağanak yağmur ve karla karışık yağmur uyarısı",
+          "url": "https://www.haberturk.com/gundem/meteoroloji-den-uyari-saganak-yagmur-ve-karla-karisik-yagmur-uyarisi-3938527",
+          "published": "2026-12-29T04:13:51.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Hava sıcaklıkları perşembe gününden itibaren artacak",
+          "url": "https://www.trthaber.com/haber/gundem/hava-sicakliklari-persembe-gununden-itibaren-artacak-968188.html",
+          "published": "2026-12-29T03:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "ABD Başkanı Trump'tan Çip İhracatı ve Savaş Uyarısı",
+      "text": "Donald Trump, çip ihracatını kısıtlayan yeni yasa tasarısını imzalamayacağını belirterek bu durumun Çin ile büyük bir çatışmayı tetikleyebileceğini savundu.",
+      "sources": [
+        {
+          "publisher": "Gizmodo",
+          "title": "Trump Warns That AI Chip Export Bill Could Spark World War III",
+          "url": "https://gizmodo.com/trump-warns-that-ai-chip-export-bill-could-spark-world-war-iii-2000857227",
+          "published": "2026-12-28T21:16:09.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Trump, Çin'e çip ambargosuna karşı çıktı: Üçüncü Dünya Savaşı’nı başlatabilir",
+          "url": "https://www.donanimhaber.com/trump-cin-e-cip-ambargosuna-karsi-cikti--214760",
+          "published": "2026-12-28T18:45:00.000Z"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "published": "2026-12-28T15:13:10.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+          "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+          "published": "2026-12-28T09:00:37.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "published": "2026-12-28T08:29:23.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Trump'ın çip ihracatına dair tasarının Üçüncü Dünya Savaşı'nı tetiklemesinden endişelendiği iddiası",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/trumpin-cip-ihracatina-dair-tasarinin-ucuncu-dunya-savasini-tetiklemesinden-endiselendigi-iddiasi/4172940",
+          "published": "2026-12-28T07:23:43.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+          "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566",
+          "published": "2026-12-28T04:52:00.000Z"
+        },
+        {
+          "publisher": "TechCrunch",
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "published": "2026-12-27T22:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Konya ve Isparta'da Eğitime Kar Engeli",
+      "text": "Konya ve Isparta'nın bazı ilçelerinde etkili olan yoğun kar yağışı nedeniyle okullarda eğitime bir gün ara verildi.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Isparta ve Konya'nın bazı ilçelerinde eğitime kar engeli",
+          "url": "https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html",
+          "published": "2026-12-27T19:29:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Türkiye Dahil Altı Ülkeden Sudan Açıklaması",
+      "text": "Türkiye, Mısır, Kuveyt, Pakistan, Katar ve Suudi Arabistan, Sudan'ın doğu sınırındaki gelişmelerden derin endişe duyduklarını açıkladı.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Türkiye'nin de aralarında bulunduğu 6 ülkeden Sudan açıklaması",
+          "url": "https://www.trthaber.com/haber/gundem/turkiyenin-de-aralarinda-bulundugu-6-ulkeden-sudan-aciklamasi-968056.html",
+          "published": "2026-12-27T19:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Tuzla'daki Aslan Park'ta Hayvanlar Nakledilecek",
+      "text": "Tuzla'daki Aslan Park'ta kamuoyunda tepki çeken görüntüler üzerine hayvanların uygun alanlara nakledileceği bildirildi.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Tuzla'daki Aslan Park'ta tepki çeken görüntülerin ardından hayvanlar nakledilecek",
+          "url": "https://www.bbc.com/turkce/articles/cmlyy4ndlq15o",
+          "published": "2026-12-28T13:10:35.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Milli Eğitim Bakanı Yusuf Tekin'den Ara Tatil Açıklaması",
+      "text": "Milli Eğitim Bakanı Yusuf Tekin, velilerden gelen taleplere rağmen ara tatilin kaldırılmasının şu an gündemlerinde olmadığını belirtti.",
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Okullarda ara tatil tartışması sürüyor: ‘Çocuğun kendini geliştireceği şekilde düzenlenmeli’",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/okullarda-ara-tatil-tartismasi-suruyor-cocugun-kendini-gelistirecegi-sekilde-duzenlenmeli-2568751",
+          "published": "2026-12-29T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Rusya ve Finlandiya Arasındaki Hava Sahası İhlali Görüşüldü",
+      "text": "Rusya Devlet Başkanı Vladimir Putin, Finlandiyalı mevkidaşı ile görüşmesinde füzenin hava sahasına girmesini teknik bir hatadan kaynaklandığını kabul etti.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti",
+          "url": "https://www.bbc.com/turkce/articles/ck3rrnd8z820o",
+          "published": "2026-12-28T20:56:49.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654",
+          "published": "2026-12-28T19:26:00.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+          "published": "2026-12-28T16:27:24.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Türkşeker 259 Sürekli İşçi Alacak",
+      "text": "Türkiye Şeker Fabrikaları AŞ, bünyesindeki fabrikalarda görevlendirmek üzere 259 sürekli işçi alımı yapacağını duyurdu.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Türkşeker 259 sürekli işçi alacak",
+          "url": "https://www.trthaber.com/haber/ekonomi/turkseker-259-surekli-isci-alacak-968051.html",
+          "published": "2026-12-27T16:34:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Hakkari ve Van'da Kar Tatili",
+      "text": "Hakkari merkez ile Yüksekova ve Şemdinli ilçelerinde olumsuz hava koşulları nedeniyle eğitime ara verilirken, Van'ın Başkale ilçesinde taşımalı eğitime ara verildi.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Hakkari ve Yüksekova’da okullara kar tatili",
+          "url": "https://www.sozcu.com.tr/hakkari-ve-yuksekova-da-okullara-kar-tatili-p394448",
+          "published": "2026-12-28T18:59:20.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Hakkari ve Van'da kar nedeniyle bazı bölgelerde eğitime bir gün ara verildi",
+          "url": "https://www.aa.com.tr/tr/gundem/hakkari-ve-vanda-kar-nedeniyle-bazi-bolgelerde-egitime-bir-gun-ara-verildi/4174001",
+          "published": "2026-12-28T19:49:42.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Hakkari ve Yüksekova’da okullara kar tatili",
+          "url": "https://www.haberturk.com/gundem/hakkari-ve-yuksekova-da-okullara-kar-tatili-3938494",
+          "published": "2026-12-28T19:03:50.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Mersin'de Narenciye İşçisine Silahlı Saldırı",
+      "text": "Mersin'de yevmiye hesabı için gittiği evde maskeli kişilerin saldırısına uğrayan işçi hayatını kaybederken 3 kişi gözaltına alındı.",
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Mersin’de silahlı saldırı: 1 kişi öldü, 3 kişi gözaltında",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/mersin-de-silahli-saldiri-1-kisi-oldu-3-kisi-gozaltinda-2568795",
+          "published": "2026-12-28T20:32:00.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Yevmiye hesabı içi eve giden işçiye saldırı! Hayatını kaybetti",
+          "url": "https://www.sozcu.com.tr/yevmiye-hesabi-ici-eve-giden-isciye-saldiri-hayatini-kaybetti-p394462",
+          "published": "2026-12-28T20:25:21.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Kırşehir'de Feci Kaza: Aynı Aileden 4 Kişi Hayatını Kaybetti",
+      "text": "Kırşehir'in Mucur ilçesinde tır ile otomobilin çarpışması sonucu aynı aileden 4 kişi yaşamını yitirdi.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Kırşehir'de feci kaza! Aynı aileden 4 kişi hayatını kaybetti",
+          "url": "https://www.sozcu.com.tr/kirsehir-kaza-4-olu-p394431",
+          "published": "2026-12-28T17:29:06.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Kırşehir'de feci kaza... TIR otomobile çarptı: Aynı aileden 4 kişi öldü",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/kirsehir-de-feci-kaza-tir-otomobile-carpti-ayni-aileden-4-kisi-oldu-2568767",
+          "published": "2026-12-28T17:17:00.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Kırşehir'de bir aileyi yıkan kaza",
+          "url": "https://www.haberturk.com/gundem/kirsehir-de-otomobil-ile-tirin-carpismasi-sonucu-ayni-aileden-4-kisi-oldu-3938476",
+          "published": "2026-12-28T17:04:43.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+          "url": "https://www.ntv.com.tr/turkiye/kirsehirde-feci-kaza-4-kisi-hayatini-kaybetti-1757671",
+          "published": "2026-12-28T16:58:43.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Sakarya Sahilinde Bulunan İHA İncelemeye Alındı",
+      "text": "Sakarya Kocaali sahiline vuran insansız hava aracı, detaylı incelemeler için yetkililer tarafından teslim alındı.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Sakarya'da İHA kıyıya vurdu, ekipler harekete geçti",
+          "url": "https://www.sozcu.com.tr/sakarya-da-iha-kiyiya-vurdu-p394453",
+          "published": "2026-12-28T20:41:12.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Sakarya’da sahilde İHA alarmı",
+          "url": "https://www.haberturk.com/gundem/kiyiya-vuran-4-metrelik-iha-nin-sirri-ankara-da-cozulecek-3938477",
+          "published": "2026-12-28T17:22:46.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Nijerya'da Yardım Dağıtımı ve Etkinliklerde İzdiham Faciası",
+      "text": "Nijerya'da bir etkinlikte yaşanan aşırı kalabalık ve izdiham nedeniyle çok sayıda kişi hayatını kaybetti.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+          "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+          "published": "2026-12-28T23:01:08.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+          "published": "2026-12-28T01:13:42.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Almanya'nın Leverkusen Kentinde Bina Çöktü",
+      "text": "Almanya'da sabaha karşı bir apartmanın çökmesi sonucu en aky iki kişi hayatını kaybederken, arama kurtarma çalışmaları sürüyor.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "At least two dead, several missing in western Germany building collapse",
+          "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+          "published": "2026-12-29T03:20:50.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Germany news: Arms exports hit record high in 2026",
+          "url": "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889",
+          "published": "2026-12-28T07:41:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Ukrayna'dan Yerli Füzelerle Saldırı Açıklaması",
+      "text": "Ukrayna lideri Zelenskiy, Rusya topraklarına yönelik ilk kez tamamen yerli üretim balistik ve seyir füzeleriyle saldırı düzenlendiğini açıkladı.",
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+          "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+          "published": "2026-12-28T17:07:01.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+          "published": "2026-12-27T23:05:52.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+          "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714",
+          "published": "2026-12-27T17:38:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Galatasaray Başkanı Dursun Özbek'ten Yeni Sezon Hedefleri",
+      "text": "Galatasaray Kulübü Başkanı Dursun Özbek, kadın basketbolda iddialı olduklarını ve Türkiye Kupası'nı müzelerine götürdüklerini söyledi.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "\"Bu sene kadın basketbolda çok iddialıyız\"",
+          "url": "https://www.haberturk.com/spor/galatasaray-baskani-dursun-ozbek-bu-sene-kadin-basketbolda-cok-iddialiyiz-3938508",
+          "published": "2026-12-28T20:41:37.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Dursun Özbek'ten Galatasaray camiasına yeni yıl mesajı!",
+          "url": "https://www.cumhuriyet.com.tr/spor/dursun-ozbek-ten-galatasaray-camiasina-yeni-yil-mesaji-2568796",
+          "published": "2026-12-28T20:36:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Galatasaray Kulübü Başkanı Özbek: Kadın basketbolda bu sene çok iddialıyız",
+          "url": "https://www.aa.com.tr/tr/spor/galatasaray-kulubu-baskani-ozbek-kadin-basketbolda-bu-sene-cok-iddialiyiz/4174007",
+          "published": "2026-12-28T19:58:06.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Ekonomi Koordinasyon Kurulu Toplantısı Gerçekleşti",
+      "text": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında toplanan EKK, dış ticaret ve küresel ekonomik gelişmeleri değerlendirdi.",
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "EKK'dan Made in EU mesajı",
+          "url": "https://www.bloomberght.com/ekk-toplandi-3799024",
+          "published": "2026-12-28T07:13:33.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914",
+          "published": "2026-12-28T07:12:31.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Ekonomi Koordinasyon Kurulu toplandı",
+          "url": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html",
+          "published": "2026-12-28T07:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Samsung Yeni 200 Megapiksel Kamera Sensörünü Tanıttı",
+      "text": "Samsung, düşük ışık performansıyla dikkat çeken yeni ISOCELL HPU kamera sensörünün seri üretimine başladığını duyurdu.",
+      "sources": [
+        {
+          "publisher": "9to5Google",
+          "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
+          "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
+          "published": "2026-12-28T20:11:42.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Samsung, şimdiye kadarki en büyük 200 MP kamerasını tanıttı",
+          "url": "https://www.donanimhaber.com/samsung-simdiye-kadarki-en-buyuk-200-mp-kamerasini-tanitti--214750",
+          "published": "2026-12-28T15:08:00.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Samsung 200 MP sensör ISOCELL HPU'yu tanıttı",
+          "url": "https://shiftdelete.net/samsung-isocell-hpu-200-mp-kamera-sensoru",
+          "published": "2026-12-28T09:14:23.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out",
+          "url": "https://www.androidauthority.com/samsung-isocell-hpu-200mp-camera-sensor-3750092/",
+          "published": "2026-12-28T08:33:55.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Güney Kore Tersanelerinde İşçi Sıkıntısı Yaşanıyor",
+      "text": "Güney Kore'deki tersaneler artan gemi siparişlerine yetişmeye çalışırken kalifiye işçi bulmakta zorlanıyor.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Üç yıllık siparişleri hazır ama gemileri yapacak usta bulamıyorlar",
+          "url": "https://www.sozcu.com.tr/uc-yillik-siparisleri-hazir-ama-gemileri-yapacak-usta-bulamiyorlar-p394472",
+          "published": "2026-12-28T22:01:23.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Kayseri'deki Çelik Fabrikasında Çıkan Yangın Söndürüldü",
+      "text": "Kayseri Organize Sanayi Bölgesi'nde yer alan bir çelik fabrikasında çıkan yangın itfaiye ekiplerinin müdahalesiyle kontrol altına alındı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Kayseri'deki yangın söndürüldü",
+          "url": "https://www.haberturk.com/gundem/kayseri-organize-sanayi-bolgesi-ndeki-celik-fabrikasinda-cikan-yangina-mudahale-ediliyor-3938498",
+          "published": "2026-12-28T20:21:04.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Kayseri’de çelik fabrikasında yangın",
+          "url": "https://www.sozcu.com.tr/kayseri-de-celik-fabrikasinda-yangin-p394455",
+          "published": "2026-12-28T19:50:22.000Z"
+        }
+      ]
+    }
+  ]
+}
