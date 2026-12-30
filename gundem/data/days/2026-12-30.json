@@ -1,0 +1,1234 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T05:03:24.429Z",
+  "news": [
+    {
+      "slug": "googlein-yapay-zeka-kodlari-calindi",
+      "category": "Yeni çıkanlar",
+      "title": "Google'ın yapay zeka kodları çalındı",
+      "summary": "Google'ın yeni modellerinden Gemini 4 Hydrogen ve Gemini 4 Carbon'un kaynak kodları bir siber saldırıyla çalındı. Şirket, kullanıcı verilerine veya çıkmamış modellere erişilmediğini açıkladı.",
+      "minutes": 1,
+      "intro": [
+        "Google, Noel tatili sırasında yaşanan bir siber saldırıda iki yeni yapay zeka modelinin kodlarının çalındığını açıkladı. Şirketin bulut test ortamına sızan bir saldırgan, kasım ayında çıkan Gemini 4 Hydrogen ve şirketin en gelişmiş modeli Gemini 4 Carbon'un kodlarını kopyaladı.",
+        "Bu durum senin kullandığın Google servislerini doğrudan bozmuyor. Şirket; kullanıcı bilgilerine, müşteri verilerine veya modellerin eğitim verilerine izinsiz girildiğine dair bir kanıt bulamadı. Ayrıca modeller üzerinde değişiklik yapılmadığı ve ürünlerin her zamanki gibi çalışmayı sürdürdüğü duyuruldu."
+      ],
+      "sections": [
+        {
+          "heading": "Kodlar test ortamından nasıl sızdırıldı?",
+          "paragraphs": [
+            "Saldırı, 24 ve 25 Aralık tarihlerinde Gemini modellerinin tutulduğu bağımsız bir bulut test ortamında gerçekleşti. Saldırgan, Google çalışanlarından birinin kimlik bilgisindeki güvenlik açığından yararlandı. Güvenlik ekipleri durumu fark eder etmez saldırganın ortama erişimini engelledi.",
+            "Şirket, saldırganın henüz yayımlanmamış yeni nesil modellere ulaştığına veya içeriden bir çalışanın olaya karıştığına dair bir işaret bulunmadığını paylaştı. Olay, ABD'de finans piyasalarını denetleyen Menkul Kıymetler ve Borsa Komisyonu'na da resmi olarak bildirildi."
+          ]
+        },
+        {
+          "heading": "Yapay zekada ilk büyük kod hırsızlığı",
+          "paragraphs": [
+            "Uzmanlar, bu olayın büyük bir teknoloji firmasından kamuoyuna açıklanan ilk yapay zeka kodu hırsızlığı olduğunu söylüyor. Google yöneticileri, son dönemde diğer yapay zeka firmalarından da modellerin kodlarını kopyalamaya veya çalmaya yönelik benzer girişimler yaşandığını aktardı.",
+            "Şirket, faili yakalamak ve olayı aydınlatmak için kolluk kuvvetleriyle ortaklaşa çalışıyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Google'ın Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait kaynak kodları siber saldırıyla çalındı.",
+          "sources": [
+            4,
+            5,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Saldırı 24 ve 25 Aralık tarihlerinde Gemini modellerinin barındırıldığı bulut test ortamında gerçekleşti.",
+          "sources": [
+            1,
+            3,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Saldırgan bir çalışanın kimlik bilgilerindeki güvenlik açığından yararlandı.",
+          "sources": [
+            2,
+            4,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Google güvenlik ekipleri saldırganın erişimini engelledi.",
+          "sources": [
+            3,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Müşteri, kullanıcı veya eğitim verilerine erişildiğine ya da modellerde değişiklik yapıldığına dair bulgu yoktur.",
+          "sources": [
+            3,
+            4,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Google ürünleri ve operasyonları normal çalışmayı sürdürmektedir.",
+          "sources": [
+            1,
+            5,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Saldırganın yayımlanmamış diğer modellere eriştiğine veya içeriden birinin olaya karıştığına dair bir işaret bulunmamaktadır.",
+          "sources": [
+            3,
+            5,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Google olayı ABD Menkul Kıymetler ve Borsa Komisyonu'na bildirdi.",
+          "sources": [
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Bu olay büyük bir yapay zeka şirketinden kod çalındığı kamuoyuna duyurulan ilk vakadır.",
+          "sources": [
+            1,
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Google saldırganı tespit etmek ve olayı soruşturmak için kolluk kuvvetleriyle birlikte çalışmaktadır.",
+          "sources": [
+            4,
+            5,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Google ve diğer yapay zeka firmalarının modellerinden kod çalmaya yönelik girişimler yaşanmaktadır.",
+          "sources": [
+            3,
+            5,
+            7
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "published": "2026-12-30T03:43:45.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Gemini 4 modellerinin kodları çalındı",
+          "url": "https://shiftdelete.net/google-gemini-4-hydrogen-carbon-kodlari-calindi",
+          "published": "2026-12-30T03:03:38.000Z"
+        },
+        {
+          "publisher": "MacRumors",
+          "title": "Hacker Stole Google Gemini AI Code",
+          "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+          "published": "2026-12-30T00:48:39.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Google için felaket olabilir: Gemini 4 modellerinin kaynak kodları çalındı",
+          "url": "https://www.donanimhaber.com/google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu--214824",
+          "published": "2026-12-29T21:40:00.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas",
+          "url": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+          "published": "2026-12-29T21:30:28.000Z"
+        },
+        {
+          "publisher": "Google",
+          "title": "60 of our biggest announcements in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "published": "2026-12-29T15:00:00.000Z"
+        },
+        {
+          "publisher": "Google",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "published": "2026-12-29T14:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "claude-uygulamalarindaki-gizli-test",
+      "category": "Yeni çıkanlar",
+      "title": "Claude uygulamalarındaki gizli test",
+      "summary": "Yapay zeka asistanı Claude'un masaüstü ve mobil uygulamalarında kullanıcı verilerini toplayan gizli bir test modülü bulundu. Gelen tepkiler üzerine şirket bu modülü kaldırdı ve toplanan verilerin silineceğini açıkladı.",
+      "minutes": 1,
+      "intro": [
+        "Yapay zeka asistanı Claude'un arkasındaki şirket olan Anthropic, kullanıcıların cihazlarındaki verileri gizlice toplayan bir test modülü çalıştırdığı için eleştirilerin hedefi oldu.",
+        "Umber Finch adı verilen bu modülün, kullanıcıların donanım özelliklerinden güvenlik ayarlarına kadar geniş bir bilgi yelpazesini topladığı ortaya çıktı. Gelen tepkiler üzerine şirket özür dileyerek testin sonlandırıldığını duyurdu."
+      ],
+      "sections": [
+        {
+          "heading": "Test neleri kapsıyordu?",
+          "paragraphs": [
+            "Umber Finch adlı modül, 15 Aralık ile 27 Aralık tarihleri arasında Claude Desktop uygulamasında çalıştı. Şirketin açıklamasına göre bu test, Free, Pro, Max ve Ultra hesaplarının yüzde 10'undan azını kapsadı.",
+            "Modül; bilgisayar kimlikleri, donanım seri numaraları, işlemci ve grafik kartı detayları gibi pek çok bilgiyi inceleyebiliyordu. Ancak şirket, sohbetlerin veya yazılan içeriklerin okunmadığını belirtti."
+          ]
+        },
+        {
+          "heading": "Mobil uygulamalar ve verilerin silinmesi",
+          "paragraphs": [
+            "Anthropic, benzer kodların Claude'un iOS ve Android uygulamalarında da yer aldığını kabul etti. Mobil cihazlardaki veri toplama işlemlerinin de durdurulduğu açıklandı.",
+            "Şirket, yasal saklama zorunlulukları dışında test kapsamında toplanan bütün verilerin silineceğini duyurdu. Kullanıcıların bu inaktif kodlardan tamamen kurtulması için uygulamalarını güncellemesi gerekiyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Anthropic, Claude masaüstü uygulamasında kullanıcı verilerini toplayan Umber Finch adlı gizli bir test modülü çalıştırdı.",
+          "sources": [
+            1,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Test 15 Aralık ile 27 Aralık tarihleri arasında gerçekleştirildi ve kişisel hesapların yüzde 10'undan azını etkiledi.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Şirket, modülün sohbetleri veya yazılan içerikleri okumadığını açıkladı.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Claude'un iOS ve Android uygulamalarında da benzer kodlar bulunduğu ve bu testlerin durdurulduğu açıklandı.",
+          "sources": [
+            2,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Anthropic, toplanan verilerin silineceğini ve kodun kaldırılması için kullanıcıların uygulamalarını güncellemesi gerektiğini belirtti.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "MacRumors",
+          "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+          "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+          "published": "2026-12-29T19:23:53.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "Anthropic’s device screening controversy extends to Claude’s Android and iOS apps",
+          "url": "https://www.androidauthority.com/claude-device-snooping-3750704/",
+          "published": "2026-12-29T17:10:19.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+          "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+          "published": "2026-12-29T16:40:41.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+          "published": "2026-12-29T14:02:07.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
+          "url": "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/",
+          "published": "2026-12-29T13:00:00.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "Anthropic Closes Out the Year In a PR Hellscape",
+          "url": "https://gizmodo.com/anthropic-closes-out-the-year-in-a-pr-hellscape-2000858161",
+          "published": "2026-12-29T19:45:48.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Anthropic mühendisinden tepki çeken açıklama: “Yapay zeka bazı durumlarda insan öldürebilmeli”",
+          "url": "https://www.donanimhaber.com/anthropic-muhendisi-yapay-zekanin-insan-oldurme-yetkisini-savundu--214774",
+          "published": "2026-12-28T20:59:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "teslanin-kapi-kollari-sorusturmasi-buyudu",
+      "category": "Teknoloji",
+      "title": "Tesla'nın kapı kolları soruşturması büyüdü",
+      "summary": "ABD'de Tesla araçlarının elektronik kapı kolları nedeniyle yürütülen güvenlik incelemesi genişletildi. Soruşturma milyonlarca aracı kapsıyor.",
+      "minutes": 1,
+      "intro": [
+        "ABD'de trafikteki güvenlik kurallarını denetleyen kurum olan NHTSA, Tesla araçlarının kapı kollarıyla ilgili incelemesini büyüttü.",
+        "Anadolu Ajansı ve Bloomberg HT'nin aktardığına göre, bu soruşturma şirketin yaklaşık 3,7 milyon aracını kapsayacak şekilde genişletildi."
+      ],
+      "sections": [
+        {
+          "heading": "Soruşturma nasıl büyüdü?",
+          "paragraphs": [
+            "Bloomberg HT'nin haberine göre, araçların elektrik sistemi güç kaybettiğinde dış kapı kolları çalışmıyor ve yolcular içeride mahsur kalıyor.",
+            "Kurum daha önce Model Y araçları için inceleme başlatmıştı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "NHTSA, Tesla'nın elektronik kapı kollarına yönelik soruşturmayı yaklaşık 3,7 milyon aracı kapsayacak şekilde genişletti.",
+          "sources": [
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Bloomberg HT'nin aktardığına göre, düşük voltajlı güç kaybı nedeniyle kapılar çalışmıyor ve yolcular mahsur kalıyor.",
+          "sources": [
+            3
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "Tesla kapı kolları için soruşturma büyüdü",
+          "url": "https://shiftdelete.net/tesla-kapi-kolu-sorusturmasi-nhtsa-3-7-milyon-arac",
+          "published": "2026-12-30T03:27:18.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "The Government Is Probing 3.7 Million Teslas Over Potential Safety Defect",
+          "url": "https://gizmodo.com/the-government-is-probing-3-7-million-teslas-over-potential-safety-defect-2000858016",
+          "published": "2026-12-29T18:45:09.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Tesla'ya kapı kolu soruşturması: 3,7 milyon araç inceleniyor",
+          "url": "https://www.bloomberght.com/tesla-ya-kapi-kolu-sorusturmasi-3-7-milyon-arac-inceleniyor-3799181",
+          "published": "2026-12-29T16:27:48.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "NHTSA, Tesla'nın kapı kollarına yönelik soruşturmasını genişletti",
+          "url": "https://www.aa.com.tr/tr/ekonomi/nhtsa-teslanin-kapi-kollarina-yonelik-sorusturmasini-genisletti/4174919",
+          "published": "2026-12-29T15:57:25.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "yapay-zeka-kalp-krizini-onceden-bulabilecek",
+      "category": "Bilim",
+      "title": "Yapay zeka kalp krizini önceden bulabilecek",
+      "summary": "Oxford Üniversitesi'nde geliştirilen yapay zeka, rutin taramalardaki gizli damar iltihaplanmalarını buluyor. Bu teknoloji sayesinde kalp krizi riski yıllar öncesinden belirlenebiliyor.",
+      "minutes": 1,
+      "intro": [
+        "NTV'nin haberine göre, İngiltere'deki Oxford Üniversitesi'nde kalp krizini önceden haber veren yeni bir yapay zeka teknolojisi geliştirildi.",
+        "Bu teknoloji, rutin tomografi taramalarına bakarak kalp damarlarındaki gizli iltihaplanmaları bulabiliyor.",
+        "Kalp hastalığı belirtisi göstermeyen kişilerde bile gelecekteki kriz riski bu sayede ölçülebiliyor."
+      ],
+      "sections": [
+        {
+          "heading": "İnsan gözünün göremediği değişiklikler",
+          "paragraphs": [
+            "NTV'nin aktardığına göre, yeni yapay zeka aracı kalbi besleyen damarların çevresindeki yağ dokusunda insan gözünün fark edemediği değişiklikleri buluyor.",
+            "Normalde bu iltihaplanmayı ölçmek için ek ilaçlar ve özel anjiyo işlemleri gerekiyordu.",
+            "Yeni sistem ise yaygın olarak kullanılan basit tomografi görüntülerini kullanarak hastaya ek bir işlem yapma ihtiyacını ortadan kaldırıyor."
+          ]
+        },
+        {
+          "heading": "19 binden fazla hasta incelendi",
+          "paragraphs": [
+            "Araştırmacılar çalışmada 19 binden fazla hastanın tarama görüntülerini yaklaşık 7 yıl boyunca takip etti.",
+            "NTV'nin haberine göre, ciddi kalp sorunlarının yarısından fazlası damarlarında hiç kalsiyum birikimi bulunmayan veya çok az bulunan kişilerde görüldü.",
+            "Geliştirilen yapay zeka, kalsiyum miktarına bakmaksızın kalp ve damar hastalıkları riskini doğru bir şekilde tahmin edebiliyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Oxford Üniversitesi'nde geliştirilen yapay zeka, rutin tomografi taramalarından damar iltihaplanmasını tespit ediyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Çalışmada 19 binden fazla hastanın tomografi görüntüleri incelendi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Hastalar yaklaşık 7 yıl boyunca takip edildi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Takip edilen hastalardan 536'sı kalp ve damar hastalıkları nedeniyle hayatını kaybetti.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Takip edilen hastalardan bin 727'si ciddi bir kardiyovasküler olay yaşadı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "Oxford Üniversitesi'nde geliştirildi. Yapay zeka kalp krizinin gizli habercisini tespit etti",
+          "url": "https://www.ntv.com.tr/saglik/oxford-universitesinde-gelistirildi-yapay-zeka-kalp-krizinin-gizli-habercisini-tespit-etti-1757850",
+          "published": "2026-12-29T18:33:04.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "1-ocakta-bazi-tren-ve-metrolar-ucretsiz",
+      "category": "Türkiye",
+      "title": "1 Ocak'ta bazı tren ve metrolar ücretsiz",
+      "summary": "Yeni yılın ilk gününde Ankara, İstanbul ve İzmir'deki bazı raylı sistem hatlarında yolculuk ücret alınmadan yapılacak.",
+      "minutes": 1,
+      "intro": [
+        "Yeni yılın ilk günü olan 1 Ocak 2027 Cuma günü bazı tren ve metro hatlarında yolculuk ücretli olmayacak.",
+        "Cumhurbaşkanı kararıyla yapılan bu düzenleme sayesinde yılın ilk gününde bu hatları kullananlardan para alınmayacak."
+      ],
+      "sections": [
+        {
+          "heading": "Hangi hatlarda ücret alınmayacak?",
+          "paragraphs": [
+            "Ankara'da Başkentray, İzmir'de İZBAN ve İstanbul'da Marmaray bu uygulama kapsamında yer alıyor.",
+            "Ayrıca İstanbul'daki Sirkeci-Kazlıçeşme Raylı Sistem Hattı ile Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı da yılın ilk günü ücretsiz hizmet verecek."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "1 Ocak 2027 Cuma günü Başkentray, Marmaray ve İZBAN seferleri ücretsiz olacak.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Sirkeci-Kazlıçeşme Raylı Sistem Hattı ile Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı da ücretsiz olacak.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Karar Resmi Gazete'de yayımlandı.",
+          "sources": [
+            2,
+            5
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "1 Ocak'ta raylı sistem hatları ücretsiz olacak",
+          "url": "https://www.sozcu.com.tr/1-ocak-ta-rayli-sistem-hatlari-ucretsiz-olacak-p394770",
+          "published": "2026-12-30T01:52:57.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "1 Ocak'ta Marmaray, İZBAN ve Başkentray ücretsiz olacak",
+          "url": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
+          "published": "2026-12-30T00:20:04.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Marmaray, Başkentray ve İzban 1 Ocak'ta ücretsiz",
+          "url": "https://www.haberturk.com/gundem/son-dakika-marmaray-baskentray-ve-izban-1-ocak-ta-ucretsiz-3938811",
+          "published": "2026-12-29T21:34:20.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Resmi Gazete'de yayımlandı: 1 Ocak için 'toplu taşıma' kararı",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-1-ocak-icin-toplu-tasima-karari-2569164",
+          "published": "2026-12-29T21:27:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+          "url": "https://www.trthaber.com/haber/ekonomi/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968345.html",
+          "published": "2026-12-29T21:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "saglik-bakanligi-29-bin-61-personel-alacak",
+      "category": "Türkiye",
+      "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+      "summary": "Sağlık Bakanlığı 29 bin 61 sözleşmeli personel alacak. Adaylar tercihlerini 7 Ocak 2027 tarihine kadar yapabilecek.",
+      "minutes": 1,
+      "intro": [
+        "Habertürk'ün aktardığına göre, Sağlık Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alınmasına ilişkin ilan Resmi Gazete'de yayımlandı.",
+        "Habertürk'ün haberine göre, Bakanlığın merkez ve taşra teşkilatında istihdam edilmek üzere alınacak personel, Kamu Personel Seçme Sınavı sonucuna göre ÖSYM tarafından yapılacak merkezi yerleştirmeyle seçilecek.",
+        "Habertürk'ün aktardığına göre, adaylar tercihlerini 7 Ocak 2027 tarihine kadar ÖSYM'nin internet sitesi üzerinden yapabilecek."
+      ],
+      "sections": [
+        {
+          "heading": "Tercihler nasıl yapılacak?",
+          "paragraphs": [
+            "Habertürk'ün haberine göre, adaylar tercihlerini tercih kılavuzunda belirtilen kurallara göre internet sitesi üzerinden TC kimlik numarası ve şifresini girerek yapabilecek.",
+            "Habertürk'ün aktardığına göre, ÖSYM veya Sağlık Bakanlığına posta yoluyla gönderilen veya elden verilen tercih listeleri geçerli olmayacak."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Habertürk'ün aktardığına göre Sağlık Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alınmasına ilişkin ilan Resmi Gazete'de yayımlandı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Habertürk'ün haberine göre personel alımı Kamu Personel Seçme Sınavı sonucuna göre ÖSYM tarafından yapılacak merkezi yerleştirmeyle gerçekleştirilecek.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Habertürk'ün aktardığına göre adaylar tercihlerini 7 Ocak 2027 tarihine kadar ÖSYM'nin internet sitesi üzerinden TC kimlik numarası ve şifresiyle yapabilecek.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Habertürk'ün haberine göre posta yoluyla veya elden verilen tercih listeleri geçerli olmayacak.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Resmi Gazete'de yayımlandı: Sağlık Bakanlığı 29 bin 61 personel alacak",
+          "url": "https://www.haberturk.com/gundem/saglik-bakanligi-29-bin-61-personel-alacak-3938820",
+          "published": "2026-12-30T00:35:11.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
+          "url": "https://www.ntv.com.tr/turkiye/saglik-bakanligina-29-bin-personel-alinacak-1757865",
+          "published": "2026-12-29T23:08:55.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+          "url": "https://www.sozcu.com.tr/saglik-bakanligi-29-bin-61-personel-alacak-p394756",
+          "published": "2026-12-29T21:29:01.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+          "url": "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-29-bin-61-personel-alacak/4175121",
+          "published": "2026-12-29T21:13:27.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Sağlık Bakanlığı'na 29 bin 51 personel alınacak",
+          "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html",
+          "published": "2026-12-29T21:13:00.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-yayimlandi-saglik-bakanligi-personel-alimi-tercihleri-nasil-yapilir-1757816",
+          "published": "2026-12-29T11:33:42.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "kuryelere-belge-icin-ek-sure",
+      "category": "Türkiye",
+      "title": "Kuryelere belge için ek süre",
+      "summary": "Motokuryelerin alması gereken mesleki yeterlilik belgesi için son tarih ertelendi. Yeni süre 1 Temmuz 2027 oldu.",
+      "minutes": 1,
+      "intro": [
+        "Sipariş taşıyan motokuryeleri yakından ilgilendiren yeni bir erteleme kararı açıklandı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, kuryelerin SRC-KURYE mesleki yeterlilik belgesi alması için tanınan sürenin 1 Temmuz 2027 tarihine kadar uzatıldığını duyurdu.",
+        "Cumhuriyet gazetesinin haberine göre daha önce 1 Ocak 2027 olarak belirlenen bu tarih, altı ay ileri taşındı. Böylece çalışan kuryelere işlemlerini bitirmeleri için ek zaman sağlandı."
+      ],
+      "sections": [
+        {
+          "heading": "Belge kuralı ne zaman çıktı?",
+          "paragraphs": [
+            "Kuryelere yönelik düzenlemeler, 15 Mayıs 2025 tarihinde Karayolu Taşıma Yönetmeliği'nde yapılan değişiklikle başladı. Bu adımla kurye işletmeciliği ilk kez resmi olarak tanımlandı.",
+            "Cumhuriyet gazetesinin aktardığına göre kuryeler bu belgeyi yetkili eğitim kurumlarına başvurup eğitim ve sınav süreçlerini geçerek alabiliyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, kuryelerin SRC-KURYE mesleki yeterlilik belgesi alması için tanınan süreyi 1 Temmuz 2027'ye kadar uzattı.",
+          "sources": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Cumhuriyet gazetesinin aktardığına göre belge alma süresi daha önce 1 Ocak 2027 olarak belirlenmişti ve altı ay uzatıldı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Süre uzatımıyla kuryelere hazırlıklarını tamamlamaları için ek zaman tanındı.",
+          "sources": [
+            1,
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kurye işletmeciliği faaliyetleri 15 Mayıs 2025 tarihinde Karayolu Taşıma Yönetmeliği'nde yapılan değişiklikle ilk kez tanımlandı.",
+          "sources": [
+            1,
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Cumhuriyet gazetesinin aktardığına göre belge yetkili eğitim kurumlarına başvurup eğitim ve sınav süreçleri tamamlanarak alınıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "SRC-KURYE belgesi alma süresi uzatıldı mı? 2027 SRC-KURYE belgesi için son tarih ne zaman?",
+          "url": "https://www.cumhuriyet.com.tr/yasam/src-kurye-belgesi-alma-suresi-uzatildi-mi-2027-src-kurye-belgesi-icin-son-tarih-ne-zaman-2569139",
+          "published": "2026-12-29T20:06:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "SRC-Kurye Belgesi için süre 1 Temmuz 2027'ye uzatıldı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/src-kurye-belgesi-icin-sure-1-temmuz-2027ye-uzatildi/4174368",
+          "published": "2026-12-29T08:57:09.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Kuryelere yeterlilik belgesi için ek süre tanındı",
+          "url": "https://www.bloomberght.com/kuryelere-ek-sure-tanindi-3799135",
+          "published": "2026-12-29T08:40:23.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "SRCKURYE belgesi için süre 1 Temmuz 2027'ye kadar uzatıldı",
+          "url": "https://www.trthaber.com/haber/ekonomi/src-kurye-belgesi-icin-sure-1-temmuz-2027ye-kadar-uzatildi-968235.html",
+          "published": "2026-12-29T07:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "yeni-yil-ateskesi-oncesi-esir-takasi-ve-saldirilar",
+      "category": "Dünya",
+      "title": "Yeni yıl ateşkesi öncesi esir takası ve saldırılar",
+      "summary": "Rusya, yeni yıl ateşkesi öncesinde Kiev'e füze saldırıları düzenlerken, iki ülke 700'er esir takas etmeye hazırlanıyor.",
+      "minutes": 1,
+      "intro": [
+        "Rusya, yeni yıl için planlanan iki günlük ateşkes başlamadan hemen önce Ukrayna'nın başkenti Kiev'e gece yarısı saldırı düzenledi.",
+        "DW'nin aktardığına göre saldırılarda Kiev'de 3 kişi yaralandı, komşu şehir Boryspil'de ise 1 kişi hayatını kaybetti.",
+        "Bu saldırı, ABD arabuluculuğunda gerçekleşen tatil ateşkeslerinin ikincisi öncesinde yaşandı."
+      ],
+      "sections": [
+        {
+          "heading": "Esir takası ve ateşkes planı",
+          "paragraphs": [
+            "ABD Başkanı Donald Trump, Rusya ile Ukrayna arasında tarafların 700'er savaş esirini takas edeceğini açıkladı.",
+            "Ukraynalı müzakereci David Arakhamia da 700 kişinin yeni yılı evlerinde kutlayacağını belirtti."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Rusya ve Ukrayna 700'er esir takas edecek.",
+          "sources": [
+            1,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Rusya, yeni yıl ateşkesi öncesinde Kiev'e saldırı düzenledi ve 3 kişi yaralandı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Komşu şehir Boryspil'de 1 kişi hayatını kaybetti.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "DW",
+          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+          "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087",
+          "published": "2026-12-30T03:36:00.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Gemini 4 modellerinin kodları çalındı",
+          "url": "https://shiftdelete.net/google-gemini-4-hydrogen-carbon-kodlari-calindi",
+          "published": "2026-12-30T03:03:38.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+          "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+          "published": "2026-12-30T00:59:52.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Trump, esir takasını duyurdu",
+          "url": "https://www.haberturk.com/dunya/trump-rusya-ile-ukrayna-1400-esiri-takas-edecek-3938800",
+          "published": "2026-12-29T21:03:41.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+          "published": "2026-12-29T23:24:49.000Z"
+        }
+      ]
+    }
+  ],
+  "blog": [],
+  "briefs": [
+    {
+      "category": "Türkiye",
+      "title": "TAYFUN Blok-3 Füzesi Envantere Girdi",
+      "text": "ROKETSAN tarafından geliştirilen TAYFUN Blok-3 balistik füzesi, düzenlenen törenle Türk Silahlı Kuvvetleri envanterine katıldı.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "TAYFUN Blok-3 füze, TSK envanterine girdi",
+          "url": "https://www.ntv.com.tr/turkiye/tayfun-blok-3-fuze-tsk-envanterine-girdi-1757855",
+          "published": "2026-12-29T19:39:23.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "\"Öngörülenin 3 katına ulaştık\"",
+          "url": "https://www.haberturk.com/gundem/tayfun-blok-3-fuzesi-torenle-tsk-ya-teslim-edildi-3938714",
+          "published": "2026-12-29T13:26:37.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "ROKETSAN'ın TAYFUN Blok-3 balistik füzesi envantere girdi",
+          "url": "https://www.donanimhaber.com/roketsan-in-tayfun-blok-3-balistik-fuzesi-envantere-girdi--214803",
+          "published": "2026-12-29T15:09:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Hasta Hakları Yönetmeliği Yenilendi",
+      "text": "Resmi Gazete'de yayımlanan yönetmelikle sağlık kuruluşlarında Hasta ve Çalışan Hakları İletişim Birimleri kurulacak ve dijital başvuru sistemi açılacak.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Hasta Hakları Yönetmeliğinde değişiklik",
+          "url": "https://www.haberturk.com/saglik/hasta-haklari-yonetmeliginde-degisiklik-resmi-gazete-de-3938816",
+          "published": "2026-12-29T22:51:19.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+          "url": "https://www.ntv.com.tr/turkiye/hasta-haklari-yonetmeliginde-degisiklik-resmi-gazetede-1757867",
+          "published": "2026-12-29T22:18:26.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Hasta ve çalışan hakları için yeni düzenleme: Hasta da doktor da artık bu sistemden hakkını arayacak",
+          "url": "https://www.sozcu.com.tr/hasta-ve-calisan-haklari-icin-yeni-duzenleme-hasta-da-doktor-da-artik-bu-sistemden-hakkini-arayacak-p394760",
+          "published": "2026-12-29T22:13:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de",
+          "url": "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135",
+          "published": "2026-12-29T22:01:31.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Hasta Hakları Yönetmeliği değişti: Dijital başvuru sistemi ve yeni birimler geliyor",
+          "url": "https://www.cumhuriyet.com.tr/saglik/hasta-haklari-yonetmeligi-degisti-dijital-basvuru-sistemi-ve-yeni-birimler-geliyor-2569167",
+          "published": "2026-12-29T21:43:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Bangladeş'e ATAK Helikopteri Satışı",
+      "text": "TUSAŞ ile Bangladeş Hava Kuvvetleri arasında 6 adet T129 ATAK helikopterinin tedarikine yönelik nihai sözleşme Dakka'da imzalandı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "ATAK'tan GÖKBEY'e milli güç",
+          "url": "https://www.haberturk.com/ekonomi/atak-ihracatta-yeni-pazarlara-ulasirken-gokbey-de-seri-uretim-suruyor-3938779",
+          "published": "2026-12-29T18:32:01.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "6 ATAK helikopteri için Bangladeş ile imzalar atıldı",
+          "url": "https://www.trthaber.com/haber/ekonomi/6-atak-helikopteri-icin-banglades-ile-imzalar-atildi-968242.html",
+          "published": "2026-12-29T08:15:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ATAK helikopterinin ihracat başarılarına Bangladeş eklendi",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296",
+          "published": "2026-12-29T08:18:00.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Türkiye’den Bangladeş’e 6 adetlik ATAK helikopteri satışı",
+          "url": "https://www.donanimhaber.com/turkiye-den-banglades-e-6-adetlik-atak-helikopteri-satisi--214807",
+          "published": "2026-12-29T13:42:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "TUSAŞ'tan Bangladeş'e ATAK ihracatı",
+          "url": "https://www.bloomberght.com/tusastan-bangladese-atak-ihracati-3799142",
+          "published": "2026-12-29T09:36:20.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "SPK Yatırım Fonu Tasfiyelerini Açıkladı",
+      "text": "Sermaye Piyasası Kurulu, 131 fondan 97'sinin tasfiyesinin tamamlandığını ve kalan fonlar için sürecin devam ettiğini duyurdu.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "SPK: 131 fondan 97'sinin tasfiyesi tamamlandı",
+          "url": "https://www.haberturk.com/ekonomi/son-dakika-spk-131-fondan-97-sinin-tasfiyesi-tamamlandi-3938810",
+          "published": "2026-12-29T22:34:37.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "SPK, yatırım fonlarına yönelik düzenlemelerin ayrıntılarını açıkladı",
+          "url": "https://www.bloomberght.com/spk-yatirim-fonlarina-yonelik-duzenlemelerin-ayrintilarini-acikladi-3799192",
+          "published": "2026-12-29T21:19:40.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "SPK: Tasfiye sürecindeki 131 fondan 97'sinin tasfiyesi tamamlandı",
+          "url": "https://www.trthaber.com/haber/ekonomi/spk-tasfiye-surecindeki-131-fondan-97sinin-tasfiyesi-tamamlandi-968346.html",
+          "published": "2026-12-29T21:08:00.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "SPK'den altı yatırım fonu için tasfiye kararı",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/spk-den-alti-yatirim-fonu-icin-tasfiye-karari-2569157",
+          "published": "2026-12-29T20:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Johnson & Johnson'dan Dev Uzlaşma",
+      "text": "ABD merkezli Johnson & Johnson, bebek pudrası davaları kapsamındaki 5,5 milyar dolarlık uzlaşmanın ilk ödemesini 2027'de yapacak.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Johnson & Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor",
+          "url": "https://www.sozcu.com.tr/johnson-ve-johnson-in-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-p394767",
+          "published": "2026-12-29T23:56:07.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Johnson & Johnson'dan 5,5 milyar dolarlık dev uzlaşma",
+          "url": "https://www.haberturk.com/ekonomi/johnson-johnson-in-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-3938815",
+          "published": "2026-12-29T22:45:57.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Johnson & Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor",
+          "url": "https://www.aa.com.tr/tr/ekonomi/johnson-johnsonin-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-/4175139",
+          "published": "2026-12-29T22:18:03.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Moğolistan'ın Yeni Budist Lideri Göreve Başladı",
+      "text": "Dalai Lama tarafından Bogd soyunun son temsilcisi olarak tanınan 11 yaşındaki çocuk Moğolistan'ın en büyük Budist lideri oldu.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "11 yaşındaki çocuk Moğolistan'ın en büyük Budist lideri oldu",
+          "url": "https://www.bbc.com/turkce/articles/c68xx4yql5l1o",
+          "published": "2026-12-29T22:43:33.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+          "published": "2026-12-29T17:36:55.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
+          "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543",
+          "published": "2026-12-29T14:14:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Van Depremi Sonrası Konutlar Eylül 2027'de Teslim Edilecek",
+      "text": "İçişleri Bakanı Mustafa Çiftçi, Van Muradiye'deki depremlerin ardından kalıcı konutların eylül ayında teslim edileceğini açıkladı.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Deprem konutlarının teslim tarihi belli oldu",
+          "url": "https://www.sozcu.com.tr/deprem-konutlarinin-teslim-tarihi-belli-oldu-p394747",
+          "published": "2026-12-29T20:17:58.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Bakan Çiftçi'den 'deprem konutları' açıklaması",
+          "url": "https://www.haberturk.com/gundem/icisleri-bakani-ciftci-den-deprem-konutlari-aciklamasi-3938764",
+          "published": "2026-12-29T17:10:50.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "İçişleri Bakanı Çiftçi: Van'da deprem konutları 2027 Eylül'de teslim edilecek",
+          "url": "https://www.ntv.com.tr/turkiye/icisleri-bakani-ciftci-vanda-deprem-konutlari-2027-eylulde-teslim-edilecek-1757846",
+          "published": "2026-12-29T16:59:10.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
+          "url": "https://www.trthaber.com/haber/turkiye/muradiyeye-618-konteyner-ve-1497-cadir-kuruldu-968328.html",
+          "published": "2026-12-29T16:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Teknoloji Liderleri Kongre'de İfade Verecek",
+      "text": "Elon Musk, Sam Altman, Mark Zuckerberg ve Sundar Pichai dahil olmak üzere önde gelen yapay zeka CEO'ları 9 Şubat'ta Kongre'ye çıkacak.",
+      "sources": [
+        {
+          "publisher": "Gizmodo",
+          "title": "The AI Execs are Getting Called to Congress to Testify on AI Safety",
+          "url": "https://gizmodo.com/the-ai-execs-are-getting-called-to-congress-to-testify-on-ai-safety-2000858246",
+          "published": "2026-12-29T20:45:49.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+          "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+          "published": "2026-12-29T18:23:59.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ABD'de önde gelen yapay zeka şirketlerinin CEO'ları, Kongre karşısına çıkacak",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-onde-gelen-yapay-zeka-sirketlerinin-ceolari-kongre-karsisina-cikacak/4174978",
+          "published": "2026-12-29T17:30:09.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Teknoloji devlerinin CEO'ları yapay zeka güvenliği için Kongre'ye gidiyor",
+          "url": "https://www.bloomberght.com/teknoloji-devlerinin-ceo-lari-yapay-zeka-guvenligi-icin-kongre-ye-gidiyor-3799184",
+          "published": "2026-12-29T17:10:21.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Sırbistan'da Cumhurbaşkanlığı Seçimi",
+      "text": "Sırbistan'daki cumhurbaşkanlığı seçimini öğrenci hareketinin adayı akademisyen Radomir Saicic kazandı.",
+      "sources": [
+        {
+          "publisher": "DW",
+          "title": "After sweeping victories, Serbia's Student List must now get to work",
+          "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128",
+          "published": "2026-12-29T20:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Doğu Yakası'nı Vuran Fırtına Hayatı Felç Etti",
+      "text": "ABD'nin Doğu Yakası'nda etkili olan şiddetli fırtınalar nedeniyle uçuşlar iptal edildi, yüz binlerce ev elektriksiz kaldı.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Flooding and power outages as storms hit US coasts",
+          "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o",
+          "published": "2026-12-29T18:15:14.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "US: Powerful storm kills several people on East Coast",
+          "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250",
+          "published": "2026-12-29T03:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "İran'dan Güney Kore'ye Hürmüz Boğazı Uyarısı",
+      "text": "İran, Güney Kore'nin deniz kuvvetleri görev alanını Hürmüz Boğazı'na genişletme kararına sert tepki göstererek uyarıda bulundu.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+          "published": "2026-12-29T23:42:03.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "İran'dan Güney Kore'ye Hürmüz tepkisi",
+          "url": "https://www.sozcu.com.tr/iran-dan-guney-kore-ye-hurmuz-tepkisi-p394759",
+          "published": "2026-12-29T21:52:13.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "İran'dan Güney Kore'ye Hürmüz Boğazı tepkisi: 'Tehlikeli sonuçlarından sorumlu olacaktır'",
+          "url": "https://www.cumhuriyet.com.tr/dunya/iran-dan-guney-kore-ye-hurmuz-bogazi-tepkisi-tehlikeli-sonuclarindan-sorumlu-olacaktir-2569168",
+          "published": "2026-12-29T21:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Husilerden Suudi Arabistan'a Saldırı İddiası",
+      "text": "Yemen'deki Husiler, Suudi Arabistan'daki enerji tesisleri ve havalimanı dahil 4 farklı noktayı hedef aldıklarını duyurdu.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+          "published": "2026-12-30T02:30:36.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Husilerden Suudi Arabistan'a misilleme: 4 hedef vuruldu",
+          "url": "https://www.sozcu.com.tr/husilerden-suudi-arabistan-a-misilleme-4-hedef-vuruldu-p394757",
+          "published": "2026-12-29T21:29:37.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Suudi Arabistan'ın Cazan kentinde erken uyarı sistemi devreye girdi",
+          "url": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-kentinde-erken-uyari-sistemi-devreye-girdi/4175075",
+          "published": "2026-12-29T20:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "İspanya Yolundaki Göçmen Kayıpları Arttı",
+      "text": "Bir yardım kuruluşunun raporuna göre, yıl boyunca İspanya'ya ulaşmaya çalışırken hayatını kaybeden göçmen sayısı rekor seviyeye ulaştı.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+          "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+          "published": "2026-12-29T21:06:31.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "İspanya yolunda 6 bine yakın göçmen hayatını kaybetti",
+          "url": "https://www.bloomberght.com/ispanya-yolunda-6-bine-yakin-gocmen-hayatini-kaybetti-3799172",
+          "published": "2026-12-29T15:30:36.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Tarım ve Orman Bakanlığı'ndan Yeni Gıda Standartları",
+      "text": "Bakan İbrahim Yumaklı, süt, et ve peynir gibi gıda gruplarında 2027'den itibaren tüketiciyi yanıltmayan yeni standartların uygulanacağını açıkladı.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Gıda üretiminde yeni standartlar paketlere nasıl yansıyacak?",
+          "url": "https://www.bbc.com/turkce/articles/cq144jkzdz4no",
+          "published": "2026-12-29T09:53:17.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Gıda uygulamalarında 2027'de yeni dönem başlayacak",
+          "url": "https://www.aa.com.tr/tr/ekonomi/gida-uygulamalarinda-2027de-yeni-donem-baslayacak/4174395",
+          "published": "2026-12-29T09:16:28.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Sakarya'da Bulunan İHA Ankara'ya Gönderildi",
+      "text": "Sakarya sahilinde bulunan yaklaşık 4 metre kanat açıklığına sahip insansız hava aracı detaylı inceleme için Ankara'ya gönderildi.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Sakarya sahilinde bulunan 4 metrelik İHA Ankara'ya gönderildi",
+          "url": "https://www.donanimhaber.com/sakarya-sahilinde-bulunan-4-metrelik-iha-ankara-ya-gonderildi--214780",
+          "published": "2026-12-29T07:07:28.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Hatay'da Bebeğe Kötü Muamele İddiası",
+      "text": "Sağlık Bakanlığı, Hatay'da bir hastanede 4 aylık bebeğin emziğinin ağzına bantlandığı iddiasıyla ilgili hemşirenin görevden uzaklaştırıldığını bildirdi.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Hatay'da bebeğin emziğini ağzına bantladığı iddia edilen hemşire görevden uzaklaştırıldı",
+          "url": "https://www.aa.com.tr/tr/gundem/hatayda-bebegin-emzigini-agzina-bantladigi-iddia-edilen-hemsire-gorevden-uzaklastirildi/4175056",
+          "published": "2026-12-29T19:42:32.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Bebeğin ağzına emzik bantlayan hemşire görevden uzaklaştırıldı",
+          "url": "https://www.sozcu.com.tr/bakanliktan-bebegin-agzina-emzik-bantlandigi-iddiasina-sorusturma-p394740",
+          "published": "2026-12-29T18:48:03.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Bebeğin ağzına emzik bantlayan hemşire görevden uzaklaştırıldı",
+          "url": "https://www.haberturk.com/gundem/hatay-da-bebegin-agzina-emzik-bantlayan-hemsire-gorevden-uzaklastirildi-3938761",
+          "published": "2026-12-29T16:37:34.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Putin ve Diaz-Canel'den Telefon Görüşmesi",
+      "text": "Rusya Devlet Başkanı Putin, Küba lideri Diaz-Canel ile görüşerek ABD'nin askeri müdahalesine karşı dayanışma mesajı verdi.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Putin'den Küba'ya dayanışma mesajı",
+          "url": "https://www.haberturk.com/dunya/son-dakika-putin-den-kuba-ya-dayanisma-mesaji-3938746",
+          "published": "2026-12-29T14:50:06.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "ABD'nin Küba hamlesine Putin'den ilk tepki",
+          "url": "https://www.sozcu.com.tr/abd-nin-kuba-hamlesine-putin-den-ilk-tepki-p394727",
+          "published": "2026-12-29T16:58:27.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Putin, Küba Devlet Başkanı Diaz-Canel ile telefonda görüştü",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/putin-kuba-devlet-baskani-diaz-canel-ile-telefonda-gorustu-2569074",
+          "published": "2026-12-29T16:19:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Akaryakıtta ÖTV Artışı Yapılmaması Planlanıyor",
+      "text": "Hazine ve Maliye Bakanlığı, enflasyonla mücadele kapsamında ocak ayında akaryakıtta otomatik ÖTV artışı yapılmaması için çalışıyor.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Akaryakıtta ÖTV artışı uygulanmayacak",
+          "url": "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html",
+          "published": "2026-12-29T09:38:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Akaryakıta otomatik ÖTV artışı yapılmaması planlanıyor",
+          "url": "https://www.bloomberght.com/akaryakita-otomatik-otv-artisi-yapilmamasi-planlaniyor-3799139",
+          "published": "2026-12-29T09:09:32.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Samsung'un Yeni 200 Megapiksel Sensörü",
+      "text": "Samsung, 360 FPS video kaydı ve büyük boyutuyla dikkat çeken yeni ISOCELL HPU kamera sensörünü tanıttı.",
+      "sources": [
+        {
+          "publisher": "9to5Google",
+          "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
+          "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
+          "published": "2026-12-28T20:11:42.000Z"
+        }
+      ]
+    }
+  ]
+}

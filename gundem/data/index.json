@@ -1,6 +1,89 @@
 {
   "days": [
     {
+      "date": "2026-12-30",
+      "news": [
+        {
+          "slug": "googlein-yapay-zeka-kodlari-calindi",
+          "category": "Yeni çıkanlar",
+          "title": "Google'ın yapay zeka kodları çalındı",
+          "summary": "Google'ın yeni modellerinden Gemini 4 Hydrogen ve Gemini 4 Carbon'un kaynak kodları bir siber saldırıyla çalındı. Şirket, kullanıcı verilerine veya çıkmamış modellere erişilmediğini açıkladı.",
+          "minutes": 1
+        },
+        {
+          "slug": "claude-uygulamalarindaki-gizli-test",
+          "category": "Yeni çıkanlar",
+          "title": "Claude uygulamalarındaki gizli test",
+          "summary": "Yapay zeka asistanı Claude'un masaüstü ve mobil uygulamalarında kullanıcı verilerini toplayan gizli bir test modülü bulundu. Gelen tepkiler üzerine şirket bu modülü kaldırdı ve toplanan verilerin silineceğini açıkladı.",
+          "minutes": 1
+        },
+        {
+          "slug": "teslanin-kapi-kollari-sorusturmasi-buyudu",
+          "category": "Teknoloji",
+          "title": "Tesla'nın kapı kolları soruşturması büyüdü",
+          "summary": "ABD'de Tesla araçlarının elektronik kapı kolları nedeniyle yürütülen güvenlik incelemesi genişletildi. Soruşturma milyonlarca aracı kapsıyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "yapay-zeka-kalp-krizini-onceden-bulabilecek",
+          "category": "Bilim",
+          "title": "Yapay zeka kalp krizini önceden bulabilecek",
+          "summary": "Oxford Üniversitesi'nde geliştirilen yapay zeka, rutin taramalardaki gizli damar iltihaplanmalarını buluyor. Bu teknoloji sayesinde kalp krizi riski yıllar öncesinden belirlenebiliyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "1-ocakta-bazi-tren-ve-metrolar-ucretsiz",
+          "category": "Türkiye",
+          "title": "1 Ocak'ta bazı tren ve metrolar ücretsiz",
+          "summary": "Yeni yılın ilk gününde Ankara, İstanbul ve İzmir'deki bazı raylı sistem hatlarında yolculuk ücret alınmadan yapılacak.",
+          "minutes": 1
+        },
+        {
+          "slug": "saglik-bakanligi-29-bin-61-personel-alacak",
+          "category": "Türkiye",
+          "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+          "summary": "Sağlık Bakanlığı 29 bin 61 sözleşmeli personel alacak. Adaylar tercihlerini 7 Ocak 2027 tarihine kadar yapabilecek.",
+          "minutes": 1
+        },
+        {
+          "slug": "kuryelere-belge-icin-ek-sure",
+          "category": "Türkiye",
+          "title": "Kuryelere belge için ek süre",
+          "summary": "Motokuryelerin alması gereken mesleki yeterlilik belgesi için son tarih ertelendi. Yeni süre 1 Temmuz 2027 oldu.",
+          "minutes": 1
+        },
+        {
+          "slug": "yeni-yil-ateskesi-oncesi-esir-takasi-ve-saldirilar",
+          "category": "Dünya",
+          "title": "Yeni yıl ateşkesi öncesi esir takası ve saldırılar",
+          "summary": "Rusya, yeni yıl ateşkesi öncesinde Kiev'e füze saldırıları düzenlerken, iki ülke 700'er esir takas etmeye hazırlanıyor.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "TAYFUN Blok-3 Füzesi Envantere Girdi",
+        "Hasta Hakları Yönetmeliği Yenilendi",
+        "Bangladeş'e ATAK Helikopteri Satışı",
+        "SPK Yatırım Fonu Tasfiyelerini Açıkladı",
+        "Johnson & Johnson'dan Dev Uzlaşma",
+        "Moğolistan'ın Yeni Budist Lideri Göreve Başladı",
+        "Van Depremi Sonrası Konutlar Eylül 2027'de Teslim Edilecek",
+        "Teknoloji Liderleri Kongre'de İfade Verecek",
+        "Sırbistan'da Cumhurbaşkanlığı Seçimi",
+        "Doğu Yakası'nı Vuran Fırtına Hayatı Felç Etti",
+        "İran'dan Güney Kore'ye Hürmüz Boğazı Uyarısı",
+        "Husilerden Suudi Arabistan'a Saldırı İddiası",
+        "İspanya Yolundaki Göçmen Kayıpları Arttı",
+        "Tarım ve Orman Bakanlığı'ndan Yeni Gıda Standartları",
+        "Sakarya'da Bulunan İHA Ankara'ya Gönderildi",
+        "Hatay'da Bebeğe Kötü Muamele İddiası",
+        "Putin ve Diaz-Canel'den Telefon Görüşmesi",
+        "Akaryakıtta ÖTV Artışı Yapılmaması Planlanıyor",
+        "Samsung'un Yeni 200 Megapiksel Sensörü"
+      ]
+    },
+    {
       "date": "2026-12-29",
       "news": [
         {
