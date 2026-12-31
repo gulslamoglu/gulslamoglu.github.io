@@ -1,0 +1,1334 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T04:55:35.311Z",
+  "news": [
+    {
+      "slug": "galaxy-buds-kulakliklar-isitme-cihazina-donusuyor",
+      "category": "Yeni çıkanlar",
+      "title": "Galaxy Buds Kulaklıklar İşitme Cihazına Dönüşüyor",
+      "summary": "Samsung, Galaxy Buds 3 Pro ve 4 Pro kulaklıklarına resmi onaylı işitme cihazı özelliği getirdi. Amerika'daki kullanıcılar kulaklıklarıyla duyma testi yapıp yüksek gürültüyü kısabiliyor.",
+      "minutes": 1,
+      "intro": [
+        "Müzik dinlemek için taktığın kablosuz kulaklıklar artık resmi bir işitme cihazı gibi çalışabiliyor. Samsung, Galaxy Buds 3 Pro ve Galaxy Buds 4 Pro modellerine Amerika'da bu desteği ekledi. Amerika'da sağlık ürünlerini denetleyen kurum olan FDA de kulaklıklara onay verdi.",
+        "Bu yenilik, 18 yaş ve üzerindeki hafif veya orta derecede duyma kaybı yaşayan kişiler için geliştirildi. Yani hafif bir işitme zorluğun varsa, ayrı bir tıbbi cihaz almak yerine doğrudan kendi kulaklığını kullanabiliyorsun."
+      ],
+      "sections": [
+        {
+          "heading": "Üç yeni araç kulağı nasıl destekliyor?",
+          "paragraphs": [
+            "Kulaklıklara üç temel araç geliyor: işitme cihazı, işitme testi ve kulak koruması. İlk olarak beş dakikalık bir test yapıyorsun. Kulaklık, tıpkı bir doktor muayenesindeki gibi farklı frekanslardaki sesleri dinleterek duyabildiğin en düşük ses seviyesini ölçüyor.",
+            "Ardından kulaklık çevredeki sesleri senin işitme seviyene göre yükseltiyor. İşitme koruması ise dışarıdaki gürültü 80 desibel seviyesinin üzerine çıktığında çalışıyor. Bu araç, ortamdaki yüksek sesi 20 desibele kadar kısarak kulaklarını zararlı seslerden koruyor."
+          ]
+        },
+        {
+          "heading": "Özellikleri kullanmak için ne gerekiyor?",
+          "paragraphs": [
+            "Bu sistemi kullanabilmek için telefonuna Hearing Care uygulamasını indirmen gerekiyor. Kurulum bittikten sonra bütün bu özellikleri kulaklığın standart ayarlar menüsünde bulabiliyorsun.",
+            "Ayrıca bu yenilik tek başına kulaklıkla çalışmıyor. Özellikleri açmak için Android 17 veya daha yeni bir sürüme sahip bir Samsung Galaxy akıllı telefona da sahip olman şart."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Samsung, Galaxy Buds 3 Pro ve Galaxy Buds 4 Pro kulaklıklarına Amerika'da FDA onaylı işitme desteği sundu.",
+          "sources": [
+            1,
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yeni işitme özellikleri 18 yaş ve üzeri, hafif veya orta derece işitme kaybı olanlar için geliştirildi.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kulaklıklara işitme cihazı, işitme testi ve işitme koruması olmak üzere üç yeni araç eklendi.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Beş dakikalık işitme testi farklı frekanslarda ölçüm yaparak kullanıcının duyabildiği en zayıf sesi belirliyor.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "İşitme koruması aracı, 80 desibelin üzerindeki gürültüyü 20 desibele kadar kısabiliyor.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Özelliklerin kurulumu Hearing Care uygulamasıyla yapılıyor ve ayarlar standart kulaklık menüsünde yer alıyor.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Özellikleri kullanabilmek için Android 17 veya üzeri sürüme sahip bir Samsung Galaxy telefon gerekiyor.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Gizmodo",
+          "title": "Samsung’s Galaxy Buds Pro Can Now Moonlight as Hearing Aids",
+          "url": "https://gizmodo.com/samsung-galaxy-buds-pro-hearing-aids-2000858919",
+          "published": "2026-12-30T21:45:19.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Galaxy Buds4 Pro işitme cihazına dönüştü",
+          "url": "https://shiftdelete.net/galaxy-buds4-pro-buds3-pro-isitme-cihazi-ozelligi-abd",
+          "published": "2026-12-30T04:46:09.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "Your Samsung Galaxy Buds 3 Pro and 4 Pro can now double as FDA-cleared hearing aids",
+          "url": "https://www.androidauthority.com/galaxy-buds-hearing-aid-3750746/",
+          "published": "2026-12-29T19:49:09.000Z"
+        },
+        {
+          "publisher": "9to5Google",
+          "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
+          "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+          "published": "2026-12-29T17:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "google-pixel-telefonlardaki-kamera-kocu-ozelligini-kaldiriyor",
+      "category": "Yeni çıkanlar",
+      "title": "Google, Pixel telefonlardaki Kamera Koçu özelliğini kaldırıyor",
+      "summary": "Google, Pixel 10 ve Pixel 11 modellerinde yer alan Kamera Koçu özelliğini sonlandırıyor. Çok az kişinin kullandığı yapay zekâ aracı 31 Ocak 2027 tarihinde silinecek.",
+      "minutes": 1,
+      "intro": [
+        "Google, Pixel telefonlarda daha iyi fotoğraf çekmeye yardımcı olan Kamera Koçu özelliğini sonlandırıyor. Şirket, Pixel 10 ve Pixel 11 kullanıcılarına gönderdiği e-postayla bu kararı haber verdi.",
+        "Özellik, 31 Ocak 2027 tarihinde Pixel 10 ve Pixel 11 modellerinden otomatik olarak kaldırılacak. The Verge'ün aktardığı e-posta metnine göre mevcut fotoğraflar ve videolar bu durumdan etkilenmeyecek. Senin de telefonunda herhangi bir işlem yapman gerekmeyecek."
+      ],
+      "sections": [
+        {
+          "heading": "Kimse düğmeye basmadı",
+          "paragraphs": [
+            "Kamera Koçu, Google'ın Gemini yapay zekâ modelini kullanıyordu. Kamera ekranının sağ üst köşesindeki düğmeye bastığında devreye giriyordu. Uygulama önce bir önizleme karesi alıyor ve sahneyi inceliyordu. Ardından kadraj, ışık, çekim açısı ve yakınlaştırma gibi konularda ekranda öneriler sunuyordu.",
+            "Google bu aracı, kullanıcıların temel fotoğrafçılık becerilerini geliştirmesi amacıyla hazırlamıştı. Ancak şirket, özelliğin çok az kişi tarafından kullanıldığını açıkladı. Google bu kararın ardından, insanların gerçekten güvendiği diğer kamera deneyimlerine odaklanmak istiyor."
+          ]
+        },
+        {
+          "heading": "Kaldırılan ilk yapay zekâ aracı değil",
+          "paragraphs": [
+            "Kamera Koçu ilk olarak Pixel 10 serisiyle çıkmıştı. Fakat bu, şirketin Pixel 10 için duyurup sonradan vazgeçtiği ilk yapay zekâ aracı değil. The Verge'ün aktardığına göre Google, hava durumu ve takvim kayıtlarını toplayan Daily Hub adlı aracı da telefon satışa çıktıktan sonra kaldırmıştı.",
+            "Yine de fotoğraf tavsiyelerine tamamen veda etmiyorsun. Google, Kamera uygulamasından veya My Pixel uygulamasından fotoğrafçılık ipuçları ve rehberlik sunmayı sürdürecek."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Google, Pixel 10 ve Pixel 11 modellerinde yer alan Kamera Koçu özelliğini 31 Ocak 2027 tarihinde kaldırıyor.",
+          "sources": [
+            1,
+            2,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Google, kullanıcılara e-posta göndererek Kamera Koçu özelliğinin kaldırılacağını duyurdu.",
+          "sources": [
+            1,
+            2,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "The Verge'ün aktardığı e-posta metnine göre özellik otomatik kaldırılacak, kullanıcıların işlem yapması gerekmeyecek ve mevcut fotoğraflar ile videolar etkilenmeyecek.",
+          "sources": [
+            2
+          ],
+          "single": true
+        },
+        {
+          "statement": "Kamera Koçu özelliği Gemini modelini kullanıyordu ve ekranın sağ üst köşesinden açılarak önizleme karesi üzerinden kadraj, ışık, açı ve yakınlaştırma gibi konularda öneriler sunuyordu.",
+          "sources": [
+            1,
+            2,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Google bu özelliği insanların temel fotoğrafçılık becerilerini geliştirmesi için tasarladı ancak çok az kullanıldığı için kaldırdı ve insanların güvendiği diğer kamera deneyimlerine odaklanmak istiyor.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kamera Koçu ilk olarak Pixel 10 serisiyle sunulmuştu.",
+          "sources": [
+            2,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "The Verge'ün aktardığına göre Google daha önce Pixel 10 ile sunduğu ve hava durumu ile takvim kayıtlarını toplayan Daily Hub yapay zekâ aracını da kaldırmıştı.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Google, Kamera uygulaması veya My Pixel uygulaması üzerinden fotoğrafçılık ipuçları ve rehberlik sunmaya devam edecek.",
+          "sources": [
+            1,
+            2,
+            4
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Gizmodo",
+          "title": "Another Google AI Pixel Feature Bites the Dust",
+          "url": "https://gizmodo.com/pixel-camera-coach-feature-2000858846",
+          "published": "2026-12-30T18:45:52.000Z"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "published": "2026-12-30T11:00:48.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "Google is killing Camera Coach on Pixel phones because not enough people used it",
+          "url": "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/",
+          "published": "2026-12-29T22:00:10.000Z"
+        },
+        {
+          "publisher": "9to5Google",
+          "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+          "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
+          "published": "2026-12-29T22:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "googlein-yapay-zeka-kodlari-calindi",
+      "category": "Teknoloji",
+      "title": "Google'ın yapay zeka kodları çalındı",
+      "summary": "Google'ın Gemini 4 Hydrogen ve Carbon modellerine ait kodlar siber saldırıyla kopyalandı. Şirket müşteri verilerinin güvende olduğunu belirtirken olay federal yetkililerce soruşturuluyor.",
+      "minutes": 1,
+      "intro": [
+        "Google'ın en yeni yapay zeka modellerinin kodları bir siber saldırıyla çalındı. Şirket, Gemini 4 Hydrogen ve Gemini 4 Carbon sistemlerine ait kod kopyalarının korsanların eline geçtiğini duyurdu.",
+        "Saldırı 24 ve 25 Aralık tarihlerinde gerçekleşti. Bir bilgisayar korsanı, modellerin tutulduğu bulut test ortamına sızmayı başardı.",
+        "Saldırgan sisteme girerken bir Google çalışanının kimlik bilgilerindeki güvenlik açığından yararlandı."
+      ],
+      "sections": [
+        {
+          "heading": "Test ortamında neler yaşandı?",
+          "paragraphs": [
+            "Google güvenlik ekipleri durumu fark eder etmez saldırganın test ortamına erişimini kesti.",
+            "Şirket incelemelerinde müşteri, kullanıcı veya eğitim verilerine yetkisiz erişim olmadığını açıkladı. Modeller üzerinde herhangi bir değişiklik yapıldığına dair bir ize de rastlanmadı.",
+            "Olayla ilgili olarak Amerikan Federal Soruşturma Bürosu devreye girdi. Google, saldırganı tespit etmek için güvenlik güçleriyle birlikte çalıştığını duyurdu."
+          ]
+        },
+        {
+          "heading": "Model ağırlıkları neden önemli?",
+          "paragraphs": [
+            "Uzmanlara göre yalnızca altyapı kodlarının kopyalanması şirkete sınırlı bir zarar verebilir.",
+            "Asıl endişe, sistemin bilgiyi nasıl işleyip yanıt vereceğini belirleyen model ağırlıklarının çalınmış olma ihtimali. Google bu ağırlıkların alınıp alınmadığını henüz doğrulamadı.",
+            "Bu parametrelerin ele geçirilmesi durumunda saldırganlar sistemi güvenlik kısıtlamaları olmadan çalıştırabilir. Bu da yapay zekanın yeni siber saldırılarda bir silah gibi kullanılmasına yol açabilir."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Google'ın Gemini modellerine ait kodlar siber saldırıyla çalındı",
+          "sources": [
+            2,
+            6
+          ],
+          "single": false
+        },
+        {
+          "statement": "Saldırı 24 ve 25 Aralık tarihlerinde bir test ortamında gerçekleşti",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Saldırgan bir çalışanın kimlik bilgilerindeki güvenlik açığını kullandı",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Müşteri ve eğitim verilerine sızıntı olduğuna veya modellere müdahale edildiğine dair bulgu yok",
+          "sources": [
+            3,
+            6
+          ],
+          "single": false
+        },
+        {
+          "statement": "Federal Soruşturma Bürosu olayı soruşturuyor ve Google yetkililerle çalışıyor",
+          "sources": [
+            2,
+            6
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yapay zekanın yanıt üretme biçimini belirleyen model ağırlıklarının çalınıp çalınmadığı bilinmiyor",
+          "sources": [
+            3,
+            5
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "published": "2026-12-30T14:28:47.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "published": "2026-12-30T10:47:35.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+          "published": "2026-12-30T10:08:23.000Z"
+        },
+        {
+          "publisher": "Android Authority",
+          "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+          "url": "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838/",
+          "published": "2026-12-30T06:38:50.000Z"
+        },
+        {
+          "publisher": "MacRumors",
+          "title": "Hacker Stole Google Gemini AI Code",
+          "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+          "published": "2026-12-30T00:48:39.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Küresel piyasalarda siber saldırı endişeleri",
+          "url": "https://www.bloomberght.com/kuresel-piyasalarda-siber-saldiri-endiseleri-3799202",
+          "published": "2026-12-30T05:29:52.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "yapay-zeka-kalp-krizini-onceden-gorebilir",
+      "category": "Bilim",
+      "title": "Yapay zeka kalp krizini önceden görebilir",
+      "summary": "NTV'nin aktardığına göre, Oxford Üniversitesi'nde geliştirilen yapay zeka rutindeki kalp taramalarından gizli damar iltihaplanmalarını bulabiliyor.",
+      "minutes": 1,
+      "intro": [
+        "NTV'nin haberine göre, İngiltere'deki Oxford Üniversitesi'nde kalp krizine yol açabilecek gizli damar iltihaplarını yıllar öncesinden bulabilen bir yapay zeka geliştirildi.",
+        "NTV'nin aktardığına göre, bu teknoloji herhangi bir kalp hastalığı belirtisi göstermeyen kişilerde gelecekteki risklerin belirlenmesine imkan tanıyabiliyor."
+      ],
+      "sections": [
+        {
+          "heading": "İnsan gözünün göremediği değişiklikler nasıl bulunuyor?",
+          "paragraphs": [
+            "NTV'nin aktardığına göre, yeni yapay zeka aracı kalbi besleyen damarların çevresindeki yağ dokusunda insan gözüyle fark edilemeyen değişiklikleri belirleyebiliyor.",
+            "NTV'nin haberine göre, bu veriler dünya genelinde kalp hastalığı riskini değerlendirmek için yaygın kullanılan kontrastsız tomografi görüntülerinden elde ediliyor.",
+            "NTV'nin bildirdiğine göre, bu sayede hastalara ek kontrast madde veya ilave radyasyon verilmesine gerek kalmıyor."
+          ]
+        },
+        {
+          "heading": "Araştırma nasıl yapıldı?",
+          "paragraphs": [
+            "NTV'nin aktardığına göre, İngiltere, Avrupa, Amerika Birleşik Devletleri ve Avustralya'daki 27 kurumdan araştırmacının katıldığı çalışmada 19 binden fazla hastanın tomografi görüntüleri incelendi.",
+            "NTV'nin haberine göre, yaklaşık 7 yıl boyunca takip edilen hastalardan 536'sı kalp ve damar hastalıkları yüzünden hayatını kaybetti, bin 727'si ise ciddi bir kardiyovasküler olay yaşadı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "NTV'nin haberine göre Oxford Üniversitesi'nde rutin tomografi görüntülerinden kalp damarlarındaki gizli iltihaplanmayı tespit edebilen bir yapay zeka geliştirildi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "NTV'nin aktardığına göre teknoloji, kalp hastalığı belirtisi göstermeyen kişilerde gelecekte kalp krizi geçirme riskinin belirlenmesine olanak tanıyabilir.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "NTV'nin bildirdiğine göre yeni yapay zeka aracı kontrastsız tomografi görüntülerinden verileri elde edebiliyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "NTV'nin aktardığına göre araştırmada 19 binden fazla hastanın tomografi görüntüleri incelendi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "NTV'nin haberine göre yaklaşık 7 yıl boyunca takip edilen hastalardan 536'sı kalp ve damar hastalıklarına bağlı nedenlerle hayatını kaybetti.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "NTV'nin aktardığına göre takip edilen hastaların bin 727'si ciddi bir kardiyovasküler olay yaşadı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "Oxford Üniversitesi'nde geliştirildi. Yapay zeka kalp krizinin gizli habercisini tespit etti",
+          "url": "https://www.ntv.com.tr/saglik/oxford-universitesinde-gelistirildi-yapay-zeka-kalp-krizinin-gizli-habercisini-tespit-etti-1757850",
+          "published": "2026-12-29T18:33:04.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "s-400-sistemleri-turkiyeden-ayrildi",
+      "category": "Türkiye",
+      "title": "S-400 sistemleri Türkiye'den ayrıldı",
+      "summary": "Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını açıkladı. Bu gelişmeyle birlikte ABD ile F-35 ve yaptırım süreçlerinde yeni bir adım atılması bekleniyor.",
+      "minutes": 1,
+      "intro": [
+        "Milli Savunma Bakanlığı (MSB), Rusya'dan alınan S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını duyurdu. BBC ve TRT Haber'in aktardığına göre, bu konudaki resmi mektup Milli Savunma Bakanı Yaşar Güler tarafından ABD'li mevkidaşı Pete Hegseth'e gönderildi.",
+        "DW'nin haberinde, konuya ilişkin detaylı bilgilerin MSB'nin haftalık basın bilgilendirme toplantısında paylaşılacağı ifade edildi. DonanımHaber ise sistemlerin hangi ülkeye gönderildiği veya sevkiyatın ne zaman yapıldığı hakkında henüz ayrıntı paylaşılmadığını belirtti."
+      ],
+      "sections": [
+        {
+          "heading": "F-35 ve yaptırım süreci",
+          "paragraphs": [
+            "BBC, DW ve DonanımHaber'in aktardığı bilgilere göre Türkiye, 2019 yılında S-400 teslimatı nedeniyle F-35 programından çıkarılmıştı. ABD, resmi olarak Aralık 2020'den bu yana Türkiye'ye CAATSA yaptırımları uyguluyor.",
+            "Habertürk ve Cumhuriyet'in paylaştığı bilgilere göre ABD Dışişleri Bakanlığı, Türkiye'nin S-400 füze savunma sistemini elden çıkarma kararını memnuniyetle karşıladı. Bu adımın, F-35 savaş uçakları konusunda yeniden işbirliği yapılmasının önünü açabileceği ifade edildi."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını duyurdu.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Milli Savunma Bakanı Yaşar Güler konuya dair ABD'li mevkidaşı Pete Hegseth'e mektup gönderdi.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Detaylı açıklamaların haftalık basın bilgilendirme toplantısında yapılacağı bildirildi.",
+          "sources": [
+            2,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Türkiye 2019'da F-35 programından çıkarıldı.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "ABD, Aralık 2020'den bu yana CAATSA yaptırımları uyguluyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 sistemini elden çıkarma kararını memnuniyetle karşıladı.",
+          "sources": [
+            6,
+            7
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "MSB: S-400 sistemleri ülkemizden ayrıldı",
+          "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o",
+          "published": "2026-12-30T13:14:13.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Milli Savunma Bakanlığı: S-400 sistemleri Türkiye'den ayrıldı",
+          "url": "https://www.dw.com/tr/milli-savunma-bakanl%C4%B1%C4%9F%C4%B1-s-400-sistemleri-t%C3%BCrkiye-den-ayr%C4%B1ld%C4%B1/a-80318844",
+          "published": "2026-12-30T08:45:00.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "MSB duyurdu: Türkiye'deki S-400 sistemleri ülkeden ayrıldı",
+          "url": "https://www.donanimhaber.com/msb-duyurdu-turkiye-deki-s-400-sistemleri-ulkeden-ayrildi--214837",
+          "published": "2026-12-30T08:33:29.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "MSB: S-400'ler ülkemizden ayrıldı",
+          "url": "https://www.bloomberght.com/msb-s-400-ler-ulkemizden-ayrildi-3799239",
+          "published": "2026-12-30T07:51:53.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "MSB: S400 hava savunma sistemi ülkemizden ayrıldı",
+          "url": "https://www.trthaber.com/haber/gundem/msb-s-400-hava-savunma-sistemi-ulkemizden-ayrildi-968415.html",
+          "published": "2026-12-30T07:48:00.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Tom Barrack'tan S-400 ve F-35 açıklaması",
+          "url": "https://www.haberturk.com/dunya/abd-nin-ankara-buyukelcisi-barrack-tan-s-400-lere-iliskin-paylasim-3939088",
+          "published": "2026-12-30T22:40:03.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "ABD'den S-400 açıklaması: ‘Ulusal güvenlik önceliğimizdi, memnuniyetle karşılıyoruz’",
+          "url": "https://www.cumhuriyet.com.tr/dunya/abd-den-s-400-aciklamasi-ulusal-guvenlik-onceligimizdi-memnuniyetle-karsiliyoruz-2569451",
+          "published": "2026-12-30T20:47:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "saglik-bakanligina-personel-alimi",
+      "category": "Türkiye",
+      "title": "Sağlık Bakanlığı'na personel alımı",
+      "summary": "Sağlık Bakanlığı merkez ve taşra teşkilatlarında görev yapmak üzere sözleşmeli personel alacak. İlan Resmî Gazete'de yayımlandı.",
+      "minutes": 1,
+      "intro": [
+        "TRT Haber'in aktardığına göre, Sağlık Bakanlığı merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alacak.",
+        "Bu işe alım için hazırlanan ilan Resmî Gazete'de yayımlandı."
+      ],
+      "sections": [
+        {
+          "heading": "Tercihler nasıl yapılacak?",
+          "paragraphs": [
+            "TRT Haber'in haberine göre, adaylar Kamu Personel Seçme Sınavı sonucuna göre yerleştirilecek.",
+            "Bu yerleştirme işlemi ÖSYM tarafından merkezi olarak yapılacak.",
+            "Tercihler bugün başlayıp 7 Ocak 2027 tarihine kadar sürecek.",
+            "Adaylar tercihlerini ÖSYM'nin internet sitesi üzerinden yapabilecek.",
+            "Posta yoluyla veya elden verilen listeler kabul edilmeyecek.",
+            "Dağılım detayları Resmî Gazete'deki ilanda yer alıyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Sağlık Bakanlığı merkez ve taşra teşkilatına 29 bin 61 sözleşmeli personel alacak",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "İlan Resmî Gazete'de yayımlandı",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Yerleştirme KPSS sonucuna göre ÖSYM tarafından yapılacak",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Tercihler bugünden 7 Ocak 2027'ye kadar yapılabilecek",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Posta veya elden verilen tercih listeleri geçerli olmayacak",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Sağlık Bakanlığı'na 29 bin 51 personel alınacak",
+          "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html",
+          "published": "2026-12-29T21:13:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "yeni-yilin-ilk-gununde-trenler-ucretsiz",
+      "category": "Türkiye",
+      "title": "Yeni yılın ilk gününde trenler ücretsiz",
+      "summary": "Bazı tren hatları yeni yılın ilk gününde para almayacak. Bu karar Resmî Gazete'de yayımlandı.",
+      "minutes": 1,
+      "intro": [
+        "TRT Haber'in aktardığına göre, yeni yılın ilk gününde bazı tren hatları ücretsiz yolcu taşıyacak.",
+        "Buna göre, 1 Ocak 2027 Cuma günü bu trenleri kullanmak için para ödemeyeceksin."
+      ],
+      "sections": [
+        {
+          "heading": "Hangi hatlar ücretsiz olacak?",
+          "paragraphs": [
+            "TRT Haber'in haberine göre, Ankara'daki Başkentray ve İzmir'deki İZBAN bu uygulama içinde yer alıyor.",
+            "İstanbul'daki Marmaray, Sirkeci-Kazlıçeşme hattı ve Gayrettepe-İstanbul Havalimanı-Halkalı metro hattı da aynı gün para almayacak.",
+            "TRT Haber'in aktardığına göre, bu karar Resmî Gazete'de yayımlandı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Başkentray, Marmaray, İZBAN, Sirkeci-Kazlıçeşme Raylı Sistem Hattı ile Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı, yeni yılın ilk gününde ücretsiz hizmet verecek.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Konuya ilişkin Cumhurbaşkanı Kararı, Resmî Gazete'de yayımlandı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "1 Ocak 2027 Cuma günü söz konusu hatları kullanacak yolcular, kanun hükmünden muaf tutulacak.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+          "url": "https://www.trthaber.com/haber/ekonomi/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968345.html",
+          "published": "2026-12-29T21:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "rusya-ile-ukrayna-arasinda-esir-takasi-ve-ateskes",
+      "category": "Dünya",
+      "title": "Rusya ile Ukrayna arasında esir takası ve ateşkes",
+      "summary": "Rusya ve Ukrayna arasında toplam 700 savaş esiri serbest bırakıldı ve 48 saatlik yeni bir ateşkes başladı.",
+      "minutes": 1,
+      "intro": [
+        "Rusya ile Ukrayna karşılıklı olarak toplam 700 savaş esirini serbest bıraktı.",
+        "Bu takasın ardından taraflar arasında 48 saatlik yeni bir geçici ateşkes yürürlüğe girdi."
+      ],
+      "sections": [
+        {
+          "heading": "Takas ve Ateşkesin Detayları",
+          "paragraphs": [
+            "Taraflar karşılıklı 350'şer esir takas etti.",
+            "Bu ateşkes, yılbaşı döneminde yapılması planlanan geçici duraklamaların ikincisi olarak başladı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Rusya ve Ukrayna arasında toplam 700 savaş esiri serbest bırakıldı ve 48 saatlik yeni ateşkes başladı.",
+          "sources": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Taraflar karşılıklı 350'şer esir takas etti.",
+          "sources": [
+            1,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Bu ateşkes yılbaşı döneminde yapılması planlanan geçici duraklamaların ikincisi olarak başladı.",
+          "sources": [
+            1,
+            2,
+            5
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Ukrayna-Rusya 700 savaş esirini takas etti, ikinci ateşkes başladı",
+          "url": "https://www.bbc.com/turkce/articles/c6x2208lxlygo",
+          "published": "2026-12-30T23:19:48.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
+          "url": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307",
+          "published": "2026-12-30T21:15:09.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Rusya ile Ukrayna arasında yeni esir takası",
+          "url": "https://www.sozcu.com.tr/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-p395009",
+          "published": "2026-12-30T16:43:29.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Largest Russia-Ukraine POW swap since start of war enters final stage",
+          "url": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
+          "published": "2026-12-30T16:20:24.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Ukraine war: New Year ceasefire begins after POW swap",
+          "url": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708",
+          "published": "2026-12-30T14:33:00.000Z"
+        }
+      ]
+    }
+  ],
+  "blog": [],
+  "briefs": [
+    {
+      "category": "Ekonomi",
+      "title": "Bankacılık Düzenleme ve Denetleme Kurumu'ndan limit artışı",
+      "text": "BDDK, bankaların gayrimenkul değerleme hizmetleri ile kredi işlemlerinde uygulanan parasal sınırları güncel ekonomik koşullara göre yükseltti.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
+          "url": "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191",
+          "published": "2026-12-30T18:55:21.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+          "url": "https://www.haberturk.com/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti-3939068",
+          "published": "2026-12-30T18:46:58.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Bankacılıkta limitler sil baştan! Gayrimenkul ve kredi limitleri yükseltildi",
+          "url": "https://www.sozcu.com.tr/bankacilikta-limitler-sil-bastan-p395019",
+          "published": "2026-12-30T18:43:02.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "BDDK'den yeni düzenleme: Bankaların kredi işlemlerinde limitleri artırdı",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/bddk-den-yeni-duzenleme-bankalarin-kredi-islemlerinde-limitleri-artirdi-2569433",
+          "published": "2026-12-30T18:40:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+          "url": "https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html",
+          "published": "2026-12-30T18:11:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+          "url": "https://www.bloomberght.com/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3799273",
+          "published": "2026-12-30T17:58:44.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
+      "text": "Adalet Bakanlığı, yargı teşkilatını güçlendirmek amacıyla 1000 hakim ve savcı yardımcısı alımı için sınav ilanını yayımladı.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
+          "url": "https://www.sozcu.com.tr/adalet-bakanligi-bin-hakim-ve-savci-yardimcisi-alacak-p395053",
+          "published": "2026-12-31T02:28:17.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
+          "url": "https://www.haberturk.com/gundem/adalet-bakani-akin-gurlek-ten-1000-hakim-ve-savci-yardimcisi-alimina-iliskin-paylasim-3939090",
+          "published": "2026-12-31T00:02:52.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Adalet Bakanı Akın Gürlek: 1000 hakim ve savcı yardımcısını yargı teşkilatımıza kazandıracağız",
+          "url": "https://www.aa.com.tr/tr/gundem/adalet-bakani-akin-gurlek-1000-hakim-ve-savci-yardimcisini-yargi-teskilatimiza-kazandiracagiz/4176346",
+          "published": "2026-12-30T23:31:05.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Meta yöneticisinin açıklamaları tepki topladı",
+      "text": "Meta'nın yapay zeka şefi Alexandr Wang'ın özel bir toplantıda insan zekasını hedef alan sözleri tartışma yarattı; yönetici daha sonra özür diledi.",
+      "sources": [
+        {
+          "publisher": "MacRumors",
+          "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
+          "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
+          "published": "2026-12-30T21:15:39.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Meta'nın yapay zeka şefinden olay sözler: “İnsanlar çok aptal”",
+          "url": "https://www.donanimhaber.com/meta-nin-yapay-zeka-sefinden-olay-sozler-insanlar-cok-aptal--214849",
+          "published": "2026-12-30T17:50:00.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+          "published": "2026-12-30T15:32:19.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+          "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+          "published": "2026-12-30T09:41:34.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Meta yapay zeka şefi \"aptal\" sözü için özür diledi",
+          "url": "https://www.bloomberght.com/meta-yapay-zeka-sefi-aptal-sozu-icin-ozur-diledi-3799224",
+          "published": "2026-12-30T07:01:01.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+          "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+          "published": "2026-12-29T22:49:58.000Z"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "published": "2026-12-29T22:44:41.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Snapchat, çocukların güvenliği için uzlaşmaya vardı",
+      "text": "Snap, ABD'deki başsavcılarla çocuk güvenliği davasında anlaşarak günlük ekran süresi sınırları getirmeyi ve 350 milyon dolar ödemeyi kabul etti.",
+      "sources": [
+        {
+          "publisher": "Gizmodo",
+          "title": "Snapchat Owner to Pay $337 Million and Apply Daily Limits for Minors in Social Media Addiction Case",
+          "url": "https://gizmodo.com/snapchat-owner-to-pay-337-million-and-apply-daily-limits-for-minors-in-social-media-addiction-case-2000858933",
+          "published": "2026-12-30T22:10:38.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Snap faces multimillion-dollar payout over youth addiction claims",
+          "url": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137",
+          "published": "2026-12-30T19:50:00.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+          "published": "2026-12-30T18:02:06.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+          "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+          "published": "2026-12-30T17:24:54.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Snap'ten gençlerin güvenliği için 350 milyon dolarlık uzlaşma",
+          "url": "https://www.bloomberght.com/snap-ten-genclerin-guvenligi-icin-350-milyon-dolarlik-uzlasma-3799263",
+          "published": "2026-12-30T16:44:46.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Snap gençlerin güvenliğine yönelik uzlaşma kapsamında yaklaşık 350 milyon dolar ödeme yapacak",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/snap-genclerin-guvenligine-yonelik-uzlasma-kapsaminda-yaklasik-350-milyon-dolar-odeme-yapacak/4176084",
+          "published": "2026-12-30T15:56:58.000Z"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "published": "2026-12-30T15:23:46.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Kasım ayı işsizlik rakamları açıklandı",
+      "text": "Türkiye'de işsizlik oranı kasım ayında bir önceki aya göre 0,9 puan artarak yüzde 9,3 seviyesinde gerçekleşti.",
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "İşsizlik 3,5 yılın zirvesinde",
+          "url": "https://www.bloomberght.com/issizlik-kasim-3799219",
+          "published": "2026-12-30T06:57:12.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Kasım ayı işsizlik rakamları açıklandı",
+          "url": "https://www.trthaber.com/haber/ekonomi/kasim-ayi-issizlik-rakamlari-aciklandi-968399.html",
+          "published": "2026-12-30T06:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Borsa İstanbul'da takas takvimi değişti",
+      "text": "Yılbaşı tatili nedeniyle Borsa İstanbul'da 30 Aralık'ta yapılacak işlemlerin takası 4 Ocak Pazartesi günü gerçekleştirilecek.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Borsada bugünkü işlemlerin takası 4 Ocak Pazartesi günü gerçekleşecek",
+          "url": "https://www.aa.com.tr/tr/ekonomi/borsada-bugunku-islemlerin-takasi-4-ocak-pazartesi-gunu-gerceklesecek/4175373",
+          "published": "2026-12-30T07:33:15.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Borsa İstanbul'da yılbaşı tatili nedeniyle takas takvimi değişti",
+          "url": "https://www.trthaber.com/haber/ekonomi/borsa-istanbulda-yilbasi-tatili-nedeniyle-takas-takvimi-degisti-968411.html",
+          "published": "2026-12-30T07:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "ABD Başkanı Trump'tan Küba açıklamaları",
+      "text": "ABD Başkanı Trump, Küba'ya yönelik askeri saldırı hakkında Kongre'ye resmi bildirimde bulunurken, Latin Amerika liderleriyle bir araya geldi.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+          "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+          "published": "2026-12-31T01:25:51.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongre’ye resmi bildirimde bulundu",
+          "url": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongre-ye-resmi-bildirimde-bulundu/4176315",
+          "published": "2026-12-30T21:36:24.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "published": "2026-12-30T12:19:32.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+          "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
+          "published": "2026-12-30T11:35:36.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Trump'tan Küba silahlarının İran kaynaklı olduğu iddiası",
+          "url": "https://www.bloomberght.com/trump-tan-kuba-silahlarinin-iran-iran-kaynakli-oldugu-iddiasi-3799200",
+          "published": "2026-12-30T05:20:50.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Tesla ve Anthropic arasında uzun vadeli anlaşma",
+      "text": "Elon Musk, Tesla ve SpaceX'in yapay zeka alanında Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını açıkladı.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladı",
+          "url": "https://www.sozcu.com.tr/tesla-nin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladi-p395033",
+          "published": "2026-12-30T20:30:53.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "SpaceX'in Anthropic modellerini gizlice kullandığı iddiası",
+          "url": "https://www.bloomberght.com/spacex-in-anthropic-modellerini-gizlice-kullandigi-iddiasi-3799275",
+          "published": "2026-12-30T18:22:53.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi/4176157",
+          "published": "2026-12-30T17:54:32.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+          "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+          "published": "2026-12-30T18:56:55.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Fransa Başbakanı'ndan siber saldırı uyarısı",
+      "text": "Fransa Başbakanı Sebastien Lecornu, ülkenin eşi benzeri görülmemiş yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu bildirdi.",
+      "sources": [
+        {
+          "publisher": "DW",
+          "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+          "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519",
+          "published": "2026-12-31T01:31:00.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
+          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+          "published": "2026-12-30T16:12:07.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
+          "url": "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261",
+          "published": "2026-12-30T15:42:40.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Milli satranççı Ediz Gürel dünya ikincisi oldu",
+      "text": "İstanbul'da düzenlenen 2026 Dünya Yıldırım Satranç Şampiyonası'nda milli sporcu Ediz Gürel finalde ikinci sırayı aldı.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "2026 Dünya Yıldırım Satranç Şampiyonası'nda milli satranççı Ediz Gürel ikinci oldu",
+          "url": "https://www.aa.com.tr/tr/spor/2026-dunya-yildirim-satranc-sampiyonasinda-milli-satrancci-ediz-gurel-ikinci-oldu/4176194",
+          "published": "2026-12-30T19:03:24.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Büyükusta unvanlı Ediz Gürel dünya ikincisi!",
+          "url": "https://www.cumhuriyet.com.tr/spor/buyukusta-unvanli-ediz-gurel-dunya-ikincisi-2569410",
+          "published": "2026-12-30T18:03:00.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Ediz Gürel yarı finalde!",
+          "url": "https://www.haberturk.com/spor/ediz-gurel-2026-dunya-hizli-ve-yildirim-satranc-sampiyonasi-nda-yari-finalde-3939023",
+          "published": "2026-12-30T14:48:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu",
+          "url": "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html",
+          "published": "2026-12-30T16:23:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Türk-İş aralık ayı açlık sınırını açıkladı",
+      "text": "Türk-İş'in araştırmasına göre aralık ayında dört kişilik bir ailenin aylık gıda harcaması tutarı 39 bin 801 TL'ye yükseldi.",
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Türk-İş açlık sınırı 39 bin 801 TL'ye yükseldi",
+          "url": "https://www.bloomberght.com/turk-is-aclik-siniri-39-bin-801-tl-ye-yukseldi-3799235",
+          "published": "2026-12-30T07:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün acı günü",
+      "text": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün bir süredir tedavi gören kızı Mizgin Türk hayatını kaybetti.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Erdoğan'dan Ahmet Türk'e başsağlığı telefonu",
+          "url": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-dan-ahmet-turk-e-bassagligi-telefonu-3939050",
+          "published": "2026-12-30T17:33:18.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Bahçeli'den Ahmet Türk’e taziye mesajı",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/bahceli-den-ahmet-turk-e-taziye-mesaji-2569416",
+          "published": "2026-12-30T18:09:00.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Cumhurbaşkanı Erdoğan ve Bahçeli'den Ahmet Türk'e taziye telefonu",
+          "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-ve-bahceli-den-ahmet-turk-e-bassagligi-mesaji-p395010",
+          "published": "2026-12-30T17:33:57.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Ahmet Türk'ün acı günü",
+          "url": "https://www.ntv.com.tr/turkiye/ahmet-turkun-aci-gunu-1757973",
+          "published": "2026-12-30T12:40:34.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "ABD Kongresi'nde yapay zeka oturumu düzenlenecek",
+      "text": "Önde gelen teknoloji şirketlerinin üst yöneticileri, yapay zeka güvenliği ve riskleri hakkında görüşmek üzere 9 Şubat'ta Kongre'de ifade verecek.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Musk, Altman ve Zuckerberg, ABD Kongre’sinde yapay zeka için ifade verecek",
+          "url": "https://www.donanimhaber.com/musk-altman-ve-zuckerberg-abd-kongre-sinde-ifade-verecek--214856",
+          "published": "2026-12-30T19:30:00.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Yapay zeka patronları Kongre'ye çıkacak",
+          "url": "https://www.haberturk.com/ekonomi/abd-de-onde-gelen-yapay-zeka-sirketlerinin-ceo-lari-kongre-karsisina-cikacak-3938997",
+          "published": "2026-12-30T13:27:55.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "Altman, Musk ve Zuckerberg dahil beş teknoloji CEO'su yapay zeka güvenliği için ABD Kongresi'nde ifade verecek",
+          "url": "https://webrazzi.com/2026/12/30/altman-musk-ve-zuckerberg-dahil-bes-teknoloji-ceosu-yapay-zeka-guvenligi-icin-abd-kongresinde-ifade-verecek/",
+          "published": "2026-12-30T08:30:00.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+          "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+          "published": "2026-12-29T18:23:59.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ABD'de önde gelen yapay zeka şirketlerinin CEO'ları, Kongre karşısına çıkacak",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-onde-gelen-yapay-zeka-sirketlerinin-ceolari-kongre-karsisina-cikacak/4174978",
+          "published": "2026-12-29T17:30:09.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Borsa İstanbul günü yükselişle tamamladı",
+      "text": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,36 değer kazanarak 11.516,85 puandan kapattı.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Borsa günü yükselişle tamamladı",
+          "url": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968493.html",
+          "published": "2026-12-30T15:24:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Borsa günü yükselişle tamamladı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4176029",
+          "published": "2026-12-30T15:18:51.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi",
+      "text": "Metro İstanbul, yılbaşı gecesi 9 metro hattında seferlerin sabaha kadar kesintisiz devam edeceğini açıkladı.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+          "url": "https://www.ntv.com.tr/turkiye/istanbulda-metroya-yilbasi-duzenlemesi-bazi-seferler-sabaha-kadar-surecek-1758042",
+          "published": "2026-12-30T19:27:22.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "İstanbul'da ulaşımda yılbaşı mesaisi: Sabaha kadar sürecek",
+          "url": "https://www.haberturk.com/gundem/istanbul-da-yilbasi-gecesi-bazi-metro-hatlarinda-seferler-sabaha-kadar-surecek-3939058",
+          "published": "2026-12-30T18:06:48.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Küba liderinden ABD'ye tepki",
+      "text": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin Havana'daki saldırılarının ardından ülkesinin imparatorluk önünde diz çökmeyeceğini belirtti.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+          "published": "2026-12-30T16:12:12.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Küba lideri Diaz-Canel'den ABD'ye \"Boyun eğmeyeceğiz\" mesajı",
+          "url": "https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284",
+          "published": "2026-12-30T20:50:16.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Ekonomi",
+      "title": "Hazine 2027 dönemi piyasa yapıcı bankaları seçti",
+      "text": "Hazine ve Maliye Bakanlığı, Ocak-Aralık 2027 döneminde piyasa yapıcı olarak faaliyet gösterecek bankaları belirledi.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Hazine ve Maliye Bakanlığı 2027 için piyasa yapıcı bankaları belirledi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi/4175835",
+          "published": "2026-12-30T12:38:52.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Hazine 2027 için piyasa yapıcı bankaları belirledi",
+          "url": "https://www.bloomberght.com/hazine-2027-icin-piyasa-yapici-bankalari-belirledi-3799251",
+          "published": "2026-12-30T12:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "İletişim Başkanlığı dezenformasyon raporunu paylaştı",
+      "text": "İletişim Başkanlığı, 2026 yılında kamuoyunu yanıltan iddialara karşı 9 dilde 229 açıklama yapıldığını duyurdu.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "İletişim Başkanlığı, 2026'da yanıltıcı iddialara karşı 9 dilde 229 açıklama yapıldığını bildirdi",
+          "url": "https://www.aa.com.tr/tr/gundem/iletisim-baskanligi-2026da-yaniltici-iddialara-karsi-9-dilde-229-aciklama-yapildigini-bildirdi/4176190",
+          "published": "2026-12-30T18:48:20.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Dezenformasyonla mücadelede 2026 raporu",
+          "url": "https://www.haberturk.com/gundem/dezenformasyonla-mucadelede-2026-raporu-aciklandi-3939056",
+          "published": "2026-12-30T18:06:57.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "İletişim Başkanlığı'ndan dezenformasyonla mücadele raporu",
+          "url": "https://www.sozcu.com.tr/iletisim-baskanligi-2026-raporu-p395015",
+          "published": "2026-12-30T17:42:19.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Türk Dil Kurumu yılın kelimesini duyurdu",
+      "text": "TDK'nın düzenlediği halk oylaması sonucunda 2026 yılının kelimesi 'gerçeklik' olarak belirlendi.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Türk Dil Kurumu 'yılın kelimesini' duyurdu: Gerçeklik",
+          "url": "https://www.bbc.com/turkce/articles/cmwyyd553k3yo",
+          "published": "2026-12-30T11:36:27.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "2026 yılının kelimesi gerçeklik oldu",
+          "url": "https://www.trthaber.com/haber/kultur-sanat/2026-yilinin-kelimesi-gerceklik-oldu-968454.html",
+          "published": "2026-12-30T11:00:00.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "2026 yılının kelimesi belli oldu",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-2026-yilinin-kelimesi-belli-oldu-1757982",
+          "published": "2026-12-30T10:33:57.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "California'da şiddetli fırtına hayatı olumsuz etkiledi",
+      "text": "California eyaleti, seyahatleri aksatan ve kutlamaları erteleyen rekor düzeydeki güçlü kış fırtınasıyla mücadele ediyor.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Flooding and power outages as storms hit US coasts",
+          "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o",
+          "published": "2026-12-29T18:15:14.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "California hit with record breaking storm, impacting millions",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+          "published": "2026-12-31T00:30:02.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
+          "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+          "published": "2026-12-30T15:40:00.000Z"
+        },
+        {
+          "publisher": "Phys.org",
+          "title": "'Unrelenting' storms set to slam California",
+          "url": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html",
+          "published": "2026-12-30T13:00:06.000Z"
+        }
+      ]
+    }
+  ]
+}

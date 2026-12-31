@@ -1,6 +1,90 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "news": [
+        {
+          "slug": "galaxy-buds-kulakliklar-isitme-cihazina-donusuyor",
+          "category": "Yeni çıkanlar",
+          "title": "Galaxy Buds Kulaklıklar İşitme Cihazına Dönüşüyor",
+          "summary": "Samsung, Galaxy Buds 3 Pro ve 4 Pro kulaklıklarına resmi onaylı işitme cihazı özelliği getirdi. Amerika'daki kullanıcılar kulaklıklarıyla duyma testi yapıp yüksek gürültüyü kısabiliyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "google-pixel-telefonlardaki-kamera-kocu-ozelligini-kaldiriyor",
+          "category": "Yeni çıkanlar",
+          "title": "Google, Pixel telefonlardaki Kamera Koçu özelliğini kaldırıyor",
+          "summary": "Google, Pixel 10 ve Pixel 11 modellerinde yer alan Kamera Koçu özelliğini sonlandırıyor. Çok az kişinin kullandığı yapay zekâ aracı 31 Ocak 2027 tarihinde silinecek.",
+          "minutes": 1
+        },
+        {
+          "slug": "googlein-yapay-zeka-kodlari-calindi",
+          "category": "Teknoloji",
+          "title": "Google'ın yapay zeka kodları çalındı",
+          "summary": "Google'ın Gemini 4 Hydrogen ve Carbon modellerine ait kodlar siber saldırıyla kopyalandı. Şirket müşteri verilerinin güvende olduğunu belirtirken olay federal yetkililerce soruşturuluyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "yapay-zeka-kalp-krizini-onceden-gorebilir",
+          "category": "Bilim",
+          "title": "Yapay zeka kalp krizini önceden görebilir",
+          "summary": "NTV'nin aktardığına göre, Oxford Üniversitesi'nde geliştirilen yapay zeka rutindeki kalp taramalarından gizli damar iltihaplanmalarını bulabiliyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "s-400-sistemleri-turkiyeden-ayrildi",
+          "category": "Türkiye",
+          "title": "S-400 sistemleri Türkiye'den ayrıldı",
+          "summary": "Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını açıkladı. Bu gelişmeyle birlikte ABD ile F-35 ve yaptırım süreçlerinde yeni bir adım atılması bekleniyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "saglik-bakanligina-personel-alimi",
+          "category": "Türkiye",
+          "title": "Sağlık Bakanlığı'na personel alımı",
+          "summary": "Sağlık Bakanlığı merkez ve taşra teşkilatlarında görev yapmak üzere sözleşmeli personel alacak. İlan Resmî Gazete'de yayımlandı.",
+          "minutes": 1
+        },
+        {
+          "slug": "yeni-yilin-ilk-gununde-trenler-ucretsiz",
+          "category": "Türkiye",
+          "title": "Yeni yılın ilk gününde trenler ücretsiz",
+          "summary": "Bazı tren hatları yeni yılın ilk gününde para almayacak. Bu karar Resmî Gazete'de yayımlandı.",
+          "minutes": 1
+        },
+        {
+          "slug": "rusya-ile-ukrayna-arasinda-esir-takasi-ve-ateskes",
+          "category": "Dünya",
+          "title": "Rusya ile Ukrayna arasında esir takası ve ateşkes",
+          "summary": "Rusya ve Ukrayna arasında toplam 700 savaş esiri serbest bırakıldı ve 48 saatlik yeni bir ateşkes başladı.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "Bankacılık Düzenleme ve Denetleme Kurumu'ndan limit artışı",
+        "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
+        "Meta yöneticisinin açıklamaları tepki topladı",
+        "Snapchat, çocukların güvenliği için uzlaşmaya vardı",
+        "Kasım ayı işsizlik rakamları açıklandı",
+        "Borsa İstanbul'da takas takvimi değişti",
+        "ABD Başkanı Trump'tan Küba açıklamaları",
+        "Tesla ve Anthropic arasında uzun vadeli anlaşma",
+        "Fransa Başbakanı'ndan siber saldırı uyarısı",
+        "Milli satranççı Ediz Gürel dünya ikincisi oldu",
+        "Türk-İş aralık ayı açlık sınırını açıkladı",
+        "Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün acı günü",
+        "ABD Kongresi'nde yapay zeka oturumu düzenlenecek",
+        "Borsa İstanbul günü yükselişle tamamladı",
+        "İstanbul'da metro seferlerine yılbaşı düzenlemesi",
+        "Küba liderinden ABD'ye tepki",
+        "Hazine 2027 dönemi piyasa yapıcı bankaları seçti",
+        "İletişim Başkanlığı dezenformasyon raporunu paylaştı",
+        "Türk Dil Kurumu yılın kelimesini duyurdu",
+        "California'da şiddetli fırtına hayatı olumsuz etkiledi"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "news": [
         {
