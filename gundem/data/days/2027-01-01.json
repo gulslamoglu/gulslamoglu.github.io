@@ -1,0 +1,1443 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T04:44:18.110Z",
+  "news": [
+    {
+      "slug": "yeni-yilda-harc-ve-vergilere-zam-geldi",
+      "category": "Ekonomi",
+      "title": "Yeni yılda harç ve vergilere zam geldi",
+      "summary": "1 Ocak 2027 itibarıyla yurt dışı çıkış harcından telefon kayıt ücretine kadar birçok resmî ödeme arttı. Yeni tarifeler bugünden itibaren doğrudan cebimize yansıyor.",
+      "minutes": 1,
+      "intro": [
+        "Yeni yıla girer girmez yurt dışı çıkış harcından cep telefonu kaydına kadar birçok kaleme zam geldi. Eğer bugünlerde tatile çıkmayı veya yurt dışından telefon getirmeyi düşünüyorsan yeni tarifeler cebini doğrudan etkileyecek.",
+        "1 Ocak 2027 itibarıyla yurt dışına çıkış harcı 1250 liradan 1590 liraya yükseltildi. Resmi Gazete'de yayımlanan düzenlemelerle teknoloji ve ulaşım masraflarında da yeni tutarlar geçerli oldu."
+      ],
+      "sections": [
+        {
+          "heading": "Telefon kaydı ve iletişim vergisi",
+          "paragraphs": [
+            "Yurt dışından yolcu beraberinde getirilen cep telefonları için ödenen IMEI kayıt ücreti 54 bin 258 liradan 69 bin 358 liraya çıktı. Bu durum yurt dışından telefon getirmenin maliyetini belirgin şekilde artırdı.",
+            "Telefon faturalarına yansıtılan Özel İletişim Vergisi de zamlandı. Resmi Gazete'de yayımlanan tebliğe göre bu vergi 700 liradan 890 liraya çıkarıldı."
+          ]
+        },
+        {
+          "heading": "Köprüler ve araç vergileri",
+          "paragraphs": [
+            "Habertürk'ün aktardığına göre otoyol ve köprü geçiş ücretleri 1 Ocak 2027 saat 00.00 itibarıyla güncellendi. 15 Temmuz Şehitler Köprüsü ve Fatih Sultan Mehmet Köprüsü'nde otomobil geçişi 75 TL, motosiklet geçişi ise 32 TL olarak belirlendi.",
+            "Yine Habertürk'ün aktardığına göre Osmangazi Köprüsü'nde otomobil geçiş ücreti 1290 TL, motosiklet ücreti 905 TL oldu. Bloomberg HT'nin aktardığına göre araç sahiplerinin ödeyeceği Motorlu Taşıtlar Vergisi de 1 Ocak 2027 itibarıyla artırıldı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Yurt dışına çıkış harcı 1 Ocak 2027 itibarıyla 1250 liradan 1590 liraya yükseltildi.",
+          "sources": [
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "IMEI kayıt ücreti 54 bin 258 liradan 69 bin 358 liraya çıkarıldı.",
+          "sources": [
+            3,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Özel İletişim Vergisi 700 liradan 890 liraya çıkarıldı.",
+          "sources": [
+            3,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Habertürk'ün aktardığına göre otoyol ve köprü geçiş ücretleri 1 Ocak 2027 saat 00.00 itibarıyla güncellendi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Habertürk'ün aktardığına göre 15 Temmuz Şehitler ve Fatih Sultan Mehmet köprülerinde otomobiller 75 TL, motosikletler 32 TL oldu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Habertürk'ün aktardığına göre Osmangazi Köprüsü'nde otomobiller için geçiş ücreti 1290 TL, motosikletler için 905 TL oldu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Bloomberg HT'nin aktardığına göre Motorlu Taşıtlar Vergisi tutarları 1 Ocak 2027 itibarıyla artırıldı.",
+          "sources": [
+            6
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Köprü ve otoyol geçiş ücretlerine yeni yıl tarifesi",
+          "url": "https://www.haberturk.com/ekonomi/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-3939308",
+          "published": "2027-01-01T00:54:41.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Otoyol ve köprü geçiş ücretlerine yeni yıl zammı: Yeni tarife belli oldu",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-zammi-yeni-tarife-belli-oldu-2569716",
+          "published": "2026-12-31T21:10:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Yurt dışına çıkış harcı ve IMEI kayıt ücretinde yeni tutarlar belirlendi",
+          "url": "https://www.trthaber.com/haber/ekonomi/yurt-disina-cikis-harci-ve-imei-kayit-ucretinde-yeni-tutarlar-belirlendi-968668.html",
+          "published": "2026-12-31T16:31:00.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Otoyol ve köprü geçiş ücretlerine yeni yıl düzenlemesi",
+          "url": "https://www.sozcu.com.tr/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-p395320",
+          "published": "2026-12-31T21:59:43.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Yurt dışına çıkış harcına zam",
+          "url": "https://www.bloomberght.com/yurt-disina-cikis-harcina-zam-3799397",
+          "published": "2026-12-31T16:13:36.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Trafik cezaları, MTV ve harçlara yeni yıl zammı",
+          "url": "https://www.bloomberght.com/trafik-cezalari-mtv-ve-harclara-yeni-yil-zammi-3799404",
+          "published": "2026-12-31T17:36:27.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Resmi Gazete'de zam yağmuru! Yurt dışı çıkış harcı, imei kayıt ücreti, Özel İletişim Vergisi, pasaport...",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/resmi-gazete-de-yayimlandi-yurtdisina-cikis-harcina-zam-geldi-2569659",
+          "published": "2026-12-31T16:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "gemini-ekrandaki-uygulamalari-yonetebilir-mi",
+      "category": "Yeni çıkanlar",
+      "title": "Gemini ekrandaki uygulamaları yönetebilir mi?",
+      "summary": "DonanımHaber'in aktardığına göre Google, Gemini Live asistanının Android telefonlardaki uygulamaları doğrudan kontrol edebilmesi için yeni kodlar deniyor.",
+      "minutes": 1,
+      "intro": [
+        "Telefonunda bir işlem yaparken sesli asistanın seninle konuşup bir yandan da ekrandaki düğmelere bizzat basmasını ister miydin? DonanımHaber'in aktardığına göre Google, Gemini Live için tam olarak böyle bir özellik üstünde çalışıyor.",
+        "DonanımHaber'in haberine göre Android Authority, Google uygulamasının 17.88 sürümünü incelerken sohbet çubuğunda yeni bir imleç simgesi keşfetti. Bu simgeye basılı tutulduğunda \"Gerçek Zamanlı Bilgisayar Kullanımını Başlat\" açıklaması çıkıyor. Ancak DonanımHaber, simgeye dokunulduğunda şimdilik hiçbir işlem gerçekleşmediğini yazıyor."
+      ],
+      "sections": [
+        {
+          "heading": "Ekranda neler değişebilir?",
+          "paragraphs": [
+            "DonanımHaber'in paylaştığı bilgilere göre Gemini'nin mevcut ekran otomasyonu bazı görevleri kullanıcı adına zaten yapabiliyor. Fakat bu işlemler telefonun arka planında, ayrı bir sanal ortamda yürütülüyor.",
+            "DonanımHaber'e göre test edilen yeni sistemde ise Gemini, o sırada açık olan uygulamada doğrudan işlem yapabilecek. Üstelik sen asistanla sesli konuşmayı sürdürürken ekrandaki adımları canlı takip edebileceksin. DonanımHaber, bu yaklaşımın hareket kabiliyeti kısıtlı kişilerin telefon kullanımını kolaylaştırabileceğini de aktarıyor."
+          ]
+        },
+        {
+          "heading": "Bütün uygulamalarda çalışmayabilir",
+          "paragraphs": [
+            "DonanımHaber'in haberine göre bu özellik bütün Android uygulamalarında geçerli olmayabilir. İncelemelere göre kaynak kodlarında hangi uygulamaların kontrol edilemeyeceğini belirleyen sınırlamalar bulunuyor.",
+            "DonanımHaber, keşfedilen simgenin henüz çalışmadığını, özelliğin nasıl işleyeceğinin ve ne zaman kullanıma sunulacağının da henüz bilinmediğini ekliyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Google, Gemini Live'ın Android uygulamalarıyla etkileşim kurma yeteneklerini genişletmeye hazırlanıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Android Authority, Google uygulamasının 17.88 sürümünde Gemini Live sohbet çubuğunda yeni bir imleç simgesi keşfetti.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Yeni imleç simgesine uzun basıldığında Gerçek Zamanlı Bilgisayar Kullanımını Başlat açıklaması görüntüleniyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Yeni simgeye dokunulduğunda şimdilik herhangi bir işlem gerçekleşmiyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Gemini'nin mevcut ekran otomasyonu desteklenen uygulamalarda belirli görevleri kullanıcı adına yapabiliyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Mevcut işlemler arka planda çalışan ayrı bir sanal ortam üzerinden yürütülüyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Yeni özellik Gemini'nin o sırada açık olan uygulamada doğrudan işlem yapmasına imkân verebilir.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Kullanıcı bu işlemler sırasında Gemini Live üzerinden sesli iletişimi sürdürebilir.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Gemini'nin bu yeteneği hareket kabiliyeti kısıtlı kişiler için telefon kullanımını kolaylaştırabilir.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Özelliğin tüm Android uygulamalarında kullanıma sunulmayabileceğine dair işaretler bulunuyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Kaynak kodlarında hangi uygulamaların kontrol edilemeyeceğini belirleyen kısıtlamalar yer alıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Özelliğin nasıl çalışacağı, hangi uygulamaları destekleyeceği ve ne zaman çıkacağı bilinmiyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Gemini Live, Android telefonlarda uygulamaları doğrudan kontrol edebilecek",
+          "url": "https://www.donanimhaber.com/gemini-live-a-gercek-zamanli-ekran-kontrolu-ozelligi-geliyor--214906",
+          "published": "2026-12-31T20:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "spacex-rakibinin-yanitlariyla-groku-mu-egitti",
+      "category": "Teknoloji",
+      "title": "SpaceX rakibinin yanıtlarıyla Grok'u mu eğitti?",
+      "summary": "SpaceX'in yapay zeka botu Grok'u eğitmek için rakibi Anthropic'in modellerini gizlice kullandığı iddia edildi. Gelişmelerin ardından yüzlerce çalışanın yer aldığı eğitim projelerinin durdurulduğu öne sürüldü.",
+      "minutes": 1,
+      "intro": [
+        "Kendi yapay zekasını geliştiren bir şirketin rakibinden gizlice kopya çekmesi kulağa tuhaf gelebilir. Ancak The New York Times'ın haberine göre Elon Musk'ın şirketi SpaceX, sohbet botu Grok'u eğitmek için bir yılı aşkın süre boyunca rakip şirket Anthropic'in Claude modellerini kullandı.",
+        "Bir yapay zeka modelinin ürettiği yanıtlarla başka bir modeli eğitme yöntemine sektörde damıtma deniyor. Bu yöntem yaygın olsa da Anthropic dahil birçok şirketin kullanım kurallarına tamamen aykırı.",
+        "Anthropic durumu fark edip şikayet edince, SpaceX bünyesinde yüzlerce çalışanın katıldığı Grok eğitim projeleri sonlandırıldı. İddialara göre doğrudan bu eğitimde çalışan SpaceX personelinin Claude modellerine erişimi kalıcı olarak engellendi."
+      ],
+      "sections": [
+        {
+          "heading": "Engeller ve kişisel hesaplar",
+          "paragraphs": [
+            "Habere göre Anthropic daha önce de SpaceX çalışanlarının erişimini kesmişti. Ancak mühendisler kişisel hesaplar ve üçüncü taraf hizmetler üzerinden Claude kullanmaya devam etti. Hatta Claude'un kodlama görevlerini nasıl tamamladığını gösteren 1 milyon örnek toplamayı hedeflediler; proje yaklaşık 100 bin örneğin ardından durduruldu.",
+            "Kasım ayındaki şikayetin ardından Anthropic, SpaceX'in kendi modellerini nasıl kullandığını denetleme hakkı kazandı. Elon Musk ise Anthropic'in erişimi kesmediğini, kararı bizzat kendisinin aldığını savundu. Musk'a göre Grok'un eğitiminde yaklaşık 130 trilyon token kullanıldı ve bu ölçekte elde edilen kodlama örnekleri önemsiz kalıyor.",
+            "İki şirket bir yandan da ortak iş yapıyor. Anthropic'in halka arz belgelerine göre şirket, SpaceX'ten kiralayacağı bilgi işlem gücü için 2029 yılına kadar 120,5 milyar dolara varan bir ödeme yapabilir. Musk ayrıca Tesla'nın geçen hafta Anthropic ile uzun vadeli bir anlaşma imzaladığını duyurdu."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "SpaceX'in yapay zeka botu Grok'u eğitmek için Anthropic'in modellerini gizlice kullandığı iddia edildi.",
+          "sources": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Bir modelin yanıtlarını başka modelin eğitiminde kullanmaya damıtma denir ve bu yöntem Anthropic dahil birçok firmanın kullanım kurallarına aykırıdır.",
+          "sources": [
+            1,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Anthropic'in şikayetinin ardından yüzlerce çalışanın yer aldığı eğitim projeleri sonlandırıldı.",
+          "sources": [
+            1,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Grok eğitiminde çalışan SpaceX personelinin Claude modellerine erişimi kalıcı olarak kesildi.",
+          "sources": [
+            1,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Erişim engellenince mühendisler kişisel hesaplar ve üçüncü taraf sağlayıcılar üzerinden modelleri kullanmayı sürdürdü.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Claude'un kodlama görevlerini gösteren 1 milyon örnek toplanması hedeflenirken proje yaklaşık 100 bin örnekten sonra durduruldu.",
+          "sources": [
+            1,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Anthropic, SpaceX'in modellerini nasıl kullandığını denetleme hakkı kazandı.",
+          "sources": [
+            1,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Elon Musk, erişimi Anthropic'in değil kendisinin kestiğini söyledi ve Grok eğitiminde yaklaşık 130 trilyon token kullanıldığını savundu.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Anthropic, 2029 yılına kadar SpaceX'ten kiralayacağı kapasite için 120,5 milyar dolara varan ödeme yapabilir.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Elon Musk, Tesla'nın geçen hafta Anthropic ile uzun vadeli bir anlaşma imzaladığını duyurdu.",
+          "sources": [
+            1,
+            4,
+            6
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Webrazzi",
+          "title": "SpaceX'in Grok'u eğitmek için gizlice Claude'u kullandığı ortaya çıktı",
+          "url": "https://webrazzi.com/2026/12/31/spacexin-groku-egitmek-icin-gizlice-claudeu-kullandigi-ortaya-cikti/",
+          "published": "2026-12-31T09:30:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi/4176157",
+          "published": "2026-12-30T17:54:32.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+          "published": "2026-12-30T17:35:15.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "SpaceX, Grok'u eğitmek için Claude'u mu kullandı? Musk'tan açıklama",
+          "url": "https://www.donanimhaber.com/spacex-grok-u-egitmek-icin-claude-u-mu-kullandi-musk-yalanladi--214872",
+          "published": "2026-12-31T09:32:14.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+          "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+          "published": "2026-12-30T18:56:55.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını açıkladı",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi/4176254",
+          "published": "2026-12-30T20:18:53.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "abd-cinli-otomobilleri-2042ye-kadar-yasakladi",
+      "category": "Dünya",
+      "title": "ABD Çinli otomobilleri 2042'ye kadar yasakladı",
+      "summary": "ABD Başkanı Donald Trump, Çin bağlantılı otomobillerin ülkeye girişini ve satışını en az 2042 yılına kadar yasaklayan yasayı imzaladı. Yasak binek araçların yanı sıra bu araçların teknolojilerini de kapsıyor.",
+      "minutes": 1,
+      "intro": [
+        "ABD Başkanı Donald Trump yeni bir yasayı imzaladı. Bu yasa, Çin bağlantılı otomobillerin ülkeye girişini ve satışını en az 2042 yılına kadar yasaklıyor. Karar sadece binek arabaları değil, araç teknolojilerini ve üretimi de kapsıyor.",
+        "Çin yapımı arabalar yüksek gümrük vergileri yüzünden ABD pazarına zaten pek giremiyordu. Yeni yasa bu durumu en az 15 yıl sürecek kesin bir engele dönüştürdü. Üstelik ABD Ticaret Bakanlığı isterse bu yasağı süresiz olarak uzatabilecek."
+      ],
+      "sections": [
+        {
+          "heading": "Fabrikaları koruma telaşı",
+          "paragraphs": [
+            "Amerikan meclisi tasarıyı 17 Aralık günü iki partinin de desteğiyle onayladı. Tasarıyı hazırlayan Senatör Bernie Moreno, ucuz Çin ürünleri yüzünden Amerikan sanayisinin feda edildiği dönemin bittiğini söyledi. Senatör Elissa Slotkin ise Çin arabalarının yerli otomotiv sanayisi için yok oluş getireceğini savundu.",
+            "Amerikalı yetkililer özellikle ucuz elektrikli araçların yerli fabrikaları kapatmasından endişe ediyor. Ayrıca internete bağlı bu arabaların veri toplayarak ulusal güvenlik tehlikesi yarattığını öne sürüyorlar. Düzenleme ağır kamyonlar ve otobüsler için geçerli kısıtlamaları da 2032 yılına kadar uzatıyor. BBC'nin aktardığına göre yasa Çin dışında Rusya, İran ve Kuzey Kore kaynaklı araçları da kapsıyor."
+          ]
+        },
+        {
+          "heading": "Pekin yönetiminden sert tepki",
+          "paragraphs": [
+            "Pekin yönetimi bu adıma sert tepki gösterdi. Çin Dışişleri Bakanlığı Sözcüsü Mao Ning, Washington yönetiminin piyasa ekonomisi kurallarını çiğnediğini söyledi. Ning ayrıca ABD'nin ulusal güvenlik kavramını gereğinden fazla genişlettiğini savundu. Sözcü, ticaretin silah olarak kullanıldığını ve Pekin'in kendi meşru haklarını savunacağını da ekledi."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Donald Trump, Çin bağlantılı otomobillerin ABD'de satışını en az 2042 yılına kadar yasaklayan yasayı imzaladı.",
+          "sources": [
+            1,
+            2,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yasa Çin bağlantılı araçların ithalatını, üretimini, satışını ve teknolojilerini en az 15 yıl süreyle yasaklıyor.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yüksek gümrük vergileri nedeniyle Çin menşeili otomobiller zaten ABD pazarında fiilen satılamıyordu.",
+          "sources": [
+            1,
+            3,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "ABD Ticaret Bakanlığı'na yasağı süresiz olarak uzatma yetkisi verildi.",
+          "sources": [
+            2,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Tasarı 17 Aralık'ta meclisten iki partinin de desteğiyle geçti.",
+          "sources": [
+            1,
+            4,
+            6
+          ],
+          "single": false
+        },
+        {
+          "statement": "Senatör Bernie Moreno Amerikan sanayisinin ucuz Çin ürünlerine feda edildiği dönemin bittiğini söyledi.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Senatör Elissa Slotkin bu araçların ülkeye girmesinin otomotiv sektörü için yok oluş getireceğini savundu.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Çinli araçların fabrika kapanışlarına yol açmasından ve veri toplayarak güvenlik riski oluşturmasından endişe ediliyor.",
+          "sources": [
+            2,
+            6
+          ],
+          "single": false
+        },
+        {
+          "statement": "Çin bağlantılı ağır ticari araç ve otobüs yasakları 2032 yılına kadar uzatıldı.",
+          "sources": [
+            2,
+            4,
+            6
+          ],
+          "single": false
+        },
+        {
+          "statement": "BBC'nin aktardığına göre yasa Rusya, İran ve Kuzey Kore kaynaklı araçları da kapsıyor.",
+          "sources": [
+            4
+          ],
+          "single": true
+        },
+        {
+          "statement": "Çin Dışişleri Bakanlığı Sözcüsü Mao Ning, ABD'nin piyasa kurallarını çiğnediğini, ticareti siyasallaştırıp silah olarak kullandığını söyledi.",
+          "sources": [
+            1,
+            3,
+            4
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "Trump signs bill banning Chinese car sales in US for 15 years",
+          "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+          "published": "2026-12-31T13:48:04.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Trump imzayı attı: Çinli otomobillerin ABD'de satışı 2042'ye kadar yasaklandı",
+          "url": "https://www.donanimhaber.com/cinli-otomobillerin-abd-de-satisi-2042-ye-kadar-yasaklandi--214891",
+          "published": "2026-12-31T12:44:00.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Trump, Çin otomobillerinin ABD'ye ithalatını yasakladı",
+          "url": "https://www.dw.com/tr/trump-%C3%A7in-otomobillerinin-abd-ye-ithalat%C4%B1n%C4%B1-yasaklad%C4%B1/a-80325255",
+          "published": "2026-12-31T11:56:00.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+          "published": "2026-12-31T07:20:23.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Why has the US banned Chinese cars?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+          "published": "2026-12-31T15:16:36.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "US: Trump signs bill banning Chinese cars until 2042",
+          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155",
+          "published": "2026-12-31T08:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "yapay-zeka-internetin-kilitlerini-zorluyor",
+      "category": "Bilim",
+      "title": "Yapay zeka internetin kilitlerini zorluyor",
+      "summary": "ABD güvenlik kurumları, yapay zeka keşiflerinin internetteki yaygın şifreleme yöntemlerini zayıflattığını açıkladı. Şirketler, yeni nesil güvenlik standartlarına geçişi hızlandırmaya çağrılıyor.",
+      "minutes": 1,
+      "intro": [
+        "ABD'deki beş istihbarat ve güvenlik kurumu ortak bir uyarı yayımladı. Gelişmiş yapay zeka sistemlerinin yaptığı matematiksel keşifler, internette kullanılan geleneksel şifreleme yöntemlerinden bazılarını riske atıyor.",
+        "Bu durum, çevrim içi bankacılıktan özel yazışmalara kadar pek çok alandaki güvenlik kilitlerinin erken zayıflaması demek. Yetkililer, kuantum sonrası kriptografi standartlarına geçişin artan bir aciliyetle ele alınmasını istiyor."
+      ],
+      "sections": [
+        {
+          "heading": "Hangi kilitler risk altında?",
+          "paragraphs": [
+            "Yetkililer, değiştirilmesi gereken kriptografik yöntemleri 4 ana kategoriye ayırıyor. Bunların arasında internet trafiğini korumakta ve kimlikleri doğrulamakta sıkça kullanılan P-256 gibi yöntemler bulunuyor. Ayrıca DSA gibi eskiyen dijital imza algoritmalarının da derhal bırakılması isteniyor.",
+            "Gizmodo ve The Decoder'a göre bu uyarılara OpenAI ve Anthropic laboratuvarlarının araştırmaları yol açtı. Güvenlik kurumları, saldırganlara yol göstermemek amacıyla keşfedilen açıkların teknik ayrıntılarını şimdilik gizli tutuyor."
+          ]
+        },
+        {
+          "heading": "Kullanıcılar ne yapmalı?",
+          "paragraphs": [
+            "Gizmodo'nun aktardığına göre ABD'li bir yetkili, tehdidin hemen ve geniş çaplı olmadığını söylüyor. Yine de sistemleri yenilemek yıllar alabildiği için teknoloji şirketleri takvimlerini hızlandırıyor. Örneğin Google, Chrome tarayıcısında P-256 anahtarlarına güvenmeyi 2027 yılının Mart ayı ortasında bırakmayı planlıyor.",
+            "İnternette bu şifreleri doğrudan sen ya da ben seçmiyoruz; arka planda tarayıcılar ve işletim sistemleri yönetiyor. Bize düşen en etkili adım ise cihazlara gelen güvenlik güncellemelerini geciktirmeden yüklemek."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "ABD'de güvenlik ve istihbarat kurumları, yapay zeka laboratuvarlarının matematiksel keşiflerinin geleneksel şifreleme yöntemlerini riske attığını belirterek kuantum sonrası kriptografiye geçiş çağrısı yaptı.",
+          "sources": [
+            1,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kurumlar kuantum sonrası kriptografi standartlarına geçişin artan bir aciliyetle hızlandırılmasını istedi.",
+          "sources": [
+            1,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Değiştirilmesi istenen yöntemler 4 kategoride toplanırken aralarında P-256 ve DSA gibi algoritmalar yer aldı.",
+          "sources": [
+            1,
+            4,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Gizmodo ve The Decoder'a göre uyarılara OpenAI ve Anthropic araştırmaları yol açtı.",
+          "sources": [
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yetkililer güvenlik gerekçesiyle açıkların teknik ayrıntılarını gizli tutuyor.",
+          "sources": [
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Gizmodo'nun aktardığına göre ABD'li bir yetkili tehdidin hemen ve geniş çaplı olmadığını söyledi.",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Google, Chrome tarayıcısında P-256 sertifika anahtarlarına güvenmeyi 2027 yılının Mart ayı ortasında bırakmayı planlıyor.",
+          "sources": [
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kullanıcılar için temel önlem cihazları güncel tutmak ve üretici yönergelerini takip etmektir.",
+          "sources": [
+            4,
+            5
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Yapay zekanın matematiksel keşifleri bazı şifrelemeleri riske atıyor",
+          "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zekanin-matematiksel-kesifleri-bazi-sifrelemeleri-riske-atiyor-2569673",
+          "published": "2026-12-31T16:52:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ABD'de yapay zeka laboratuvarlarının matematiksel keşiflerinin bazı şifrelemeleri riske attığı belirlendi",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-yapay-zeka-laboratuvarlarinin-matematiksel-kesiflerinin-bazi-sifrelemeleri-riske-attigi-belirlendi/4176469",
+          "published": "2026-12-31T07:10:59.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others",
+          "url": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
+          "published": "2026-12-31T02:48:24.000Z"
+        },
+        {
+          "publisher": "The Register",
+          "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+          "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+          "published": "2026-12-31T17:17:01.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+          "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+          "published": "2026-12-31T09:55:57.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "galata-koprusunde-filistine-destek-bulusmasi",
+      "category": "Türkiye",
+      "title": "Galata Köprüsü'nde Filistin'e destek buluşması",
+      "summary": "Yeni yılın ilk sabahında binlerce kişi Gazze'ye destek için Galata Köprüsü'nde buluştu. Yürüyüş sebebiyle köprü ve çevresindeki yollar araç trafiğine kapatıldı.",
+      "minutes": 1,
+      "intro": [
+        "Yeni yılın ilk sabahında İstanbul'da binlerce kişi Gazze'ye destek vermek için bir araya geldi. Türkiye Gençlik Vakfı öncülüğünde düzenlenen yürüyüş için buluşma noktası tarihi Galata Köprüsü oldu.",
+        "Kalabalık, sabahın erken saatlerinde kentin farklı camilerinde buluştu. Sözcü'nün aktardığına göre kalabalık, Ayasofya, Sultanahmet, Süleymaniye, Fatih ve Eminönü Yeni Cami'de toplandı. Katılımcıların ellerinde Türk ve Filistin bayrakları vardı. Cami önlerinde bekleyenlere soğuk havada sıcak ikramlar yapıldı. Sabah namazının ardından kalabalık, Galata Köprüsü'ne doğru yürüyüşe geçti."
+      ],
+      "sections": [
+        {
+          "heading": "Galata Köprüsü'nde 4. buluşma",
+          "paragraphs": [
+            "Bu eylem, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında 4. kez düzenlendi. Yürüyüş için \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganı seçildi. TRT Haber'in aktardığına göre etkinlik öncesinde Galata Köprüsü ile Boğaz'daki Kız Kulesi'ne Filistin kefiyesi asıldı.",
+            "Program saat 08.30'da başladı. Buluşmaya İstanbul'un yanı sıra Türkiye'nin farklı şehirlerinden gelenler de katıldı."
+          ]
+        },
+        {
+          "heading": "Trafik ve ulaşımda kısıtlamalar",
+          "paragraphs": [
+            "Yürüyüş nedeniyle tarihi yarımada ve Beyoğlu çevresinde geniş trafik tedbirleri uygulandı. İstanbul Valiliği, Galata Köprüsü'nü ve köprüye çıkan yolları 31 Aralık gecesi saat 22.00'den itibaren kapattı. Fatih ve Beyoğlu'ndaki belirlenen caddeler ise gece saat 00.00'da araç geçişine kapatıldı. Sürücülere alternatif yol olarak Atatürk Bulvarı ve Atatürk Köprüsü önerildi.",
+            "Bölgedeki toplu ulaşım da bu kısıtlamalardan etkilendi. T1 tramvayında Kabataş ile Beyazıt, T5 hattında ise Küçükpazar ile Eminönü arasında seferler durduruldu. NTV'nin aktardığına göre deniz ulaşımına ara verildiği için bazı vapur seferleri de iptal edildi."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Gazze'ye destek vermek amacıyla Galata Köprüsü'nde yürüyüş düzenlendi.",
+          "sources": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yürüyüş, Türkiye Gençlik Vakfı öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında yapıldı.",
+          "sources": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Vatandaşlar sabah namazı öncesinde camilerde bir araya geldi ve ardından köprüye yürüdü.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Sözcü'nün aktardığına göre kalabalık Ayasofya, Sultanahmet, Süleymaniye, Fatih ve Eminönü Yeni Cami'de toplandı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sözcü'nün aktardığına göre katılımcılar Türk ve Filistin bayrakları taşıdı ve Sultanahmet'te sıcak ikramlarda bulunuldu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Yürüyüş bu yıl 4. kez düzenlendi.",
+          "sources": [
+            3,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Yürüyüşün sloganı \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" olarak belirlendi.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "TRT Haber'in aktardığına göre yürüyüş öncesinde Galata Köprüsü ve Kız Kulesi'ne Filistin kefiyesi asıldı.",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Program saat 08.30'da başladı ve farklı şehirlerden gelenler katıldı.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "İstanbul Valiliği Galata Köprüsü'nü 31 Aralık saat 22.00'den, Fatih ve Beyoğlu'ndaki yolları saat 00.00'dan itibaren kapattı.",
+          "sources": [
+            2,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "Sürücülere alternatif yol olarak Atatürk Bulvarı ve Atatürk Köprüsü gösterildi.",
+          "sources": [
+            2,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "T1 tramvayında Kabataş-Beyazıt, T5 tramvayında Küçükpazar-Eminönü arasında seferler durduruldu.",
+          "sources": [
+            2,
+            5
+          ],
+          "single": false
+        },
+        {
+          "statement": "NTV'nin aktardığına göre deniz ulaşımının durdurulması nedeniyle bazı vapur seferleri iptal edildi.",
+          "sources": [
+            5
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Gazze için Türkiye tek yürek! Vatandaşlar Galata Köprüsü'ne akın ediyor",
+          "url": "https://www.sozcu.com.tr/gazze-icin-turkiye-tek-yurek-vatandaslar-galata-koprusu-ne-akin-ediyor-p395331",
+          "published": "2027-01-01T04:22:17.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Filistin için Galata Köprüsü'nde yürüyüş yapılacak",
+          "url": "https://www.haberturk.com/gundem/filistin-icin-galata-koprusu-nde-yuruyus-yapilacak-3939310",
+          "published": "2027-01-01T03:43:49.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Vicdanın sesi yarın sabah Galata Köprüsü'nden yükselecek",
+          "url": "https://www.trthaber.com/haber/gundem/vicdanin-sesi-yarin-sabah-galata-koprusunden-yukselecek-968688.html",
+          "published": "2026-12-31T19:09:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
+          "url": "https://www.aa.com.tr/tr/gundem/istanbulda-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak/4177623",
+          "published": "2027-01-01T03:03:56.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "Galata'da Filistin'e destek yürüyüşü: Hangi yollar kapalı olacak?",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-galatada-filistine-destek-yuruyusu-hangi-yollar-kapali-olacak-1758193",
+          "published": "2026-12-31T21:46:39.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "trt-cocuktan-anne-babalara-mobil-uygulama",
+      "category": "Yeni çıkanlar",
+      "title": "TRT Çocuk'tan anne babalara mobil uygulama",
+      "summary": "ShiftDelete'in haberine göre TRT Çocuk Ebeveyn Akademisi uygulaması yayına girdi. Uygulama Android ve iOS cihazlarda ücretsiz olarak sunuluyor.",
+      "minutes": 1,
+      "intro": [
+        "ShiftDelete'in haberine göre TRT Çocuk Ebeveyn Akademisi uygulaması telefonlar için yayına girdi.",
+        "ShiftDelete'in aktardığı bilgilere göre yeni uygulama Android ve iOS üzerinde ücretsiz olarak sunuluyor."
+      ],
+      "sections": [
+        {
+          "heading": "İçerikte neler var?",
+          "paragraphs": [
+            "ShiftDelete'in haberine göre uygulamadaki içerikler uzman ve pedagoglarla birlikte hazırlandı.",
+            "ShiftDelete'in bildirdiğine göre uygulamada gelişim rehberleri, videolar ve evde yapılacak etkinlikler bulunuyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "ShiftDelete'in haberine göre TRT Çocuk Ebeveyn Akademisi uygulaması yayına girdi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "ShiftDelete'in aktardığı bilgilere göre uygulama Android ve iOS üzerinde ücretsiz sunuluyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "ShiftDelete'in haberine göre içerikler uzman ve pedagoglarla hazırlandı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "ShiftDelete'in bildirdiğine göre uygulamada gelişim rehberleri, videolar ve evde yapılacak etkinlikler bulunuyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "TRT Çocuk Ebeveyn Akademisi uygulaması yayında",
+          "url": "https://shiftdelete.net/trt-cocuk-ebeveyn-akademisi-uygulamasi-yayinda",
+          "published": "2026-12-31T19:21:55.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "tasinmaz-satisinda-guvenli-odeme-zorunlu-oldu",
+      "category": "Ekonomi",
+      "title": "Taşınmaz satışında güvenli ödeme zorunlu oldu",
+      "summary": "Ticaret Bakanlığı, ev ve arsa alım satımlarında dolandırıcılığı önlemek için Güvenli Ödeme Sistemi'ni 1 Ocak 2027 itibarıyla zorunlu hale getirdi.",
+      "minutes": 1,
+      "intro": [
+        "TRT Haber'in aktardığına göre Ticaret Bakanlığı, taşınmaz satışlarında Güvenli Ödeme Sistemi'ni 1 Ocak 2027 tarihinden itibaren zorunlu hale getirdi. Yeni adımla alıcı ve satıcıların dolandırıcılık ile hırsızlık risklerine karşı korunması hedefleniyor.",
+        "TRT Haber'in bildirdiğine göre sistem, Tapu ve Kadastro Genel Müdürlüğü ile Türkiye Odalar ve Borsalar Birliği iş birliğiyle hazırlandı. Uygulama ilk olarak 1 Aralık 2026'da isteğe bağlı devreye girmişti. Bakanlık, zorunlu sistemle devir sırasındaki nakit aktarımını güvenli kılmayı ve kayıt dışılığı azaltmayı amaçlıyor."
+      ],
+      "sections": [
+        {
+          "heading": "Referans numarasıyla güvenli para aktarımı",
+          "paragraphs": [
+            "TRT Haber'in aktardığı bilgilere göre satıcı, Web Tapu üzerinden işlemi başlatıyor. Paranın tutulacağı havuz bankasını seçip satış tutarını ve IBAN bilgisini sisteme giriyor. Başvuru bitince alıcı ve satıcıya SMS ile bir referans numarası iletiliyor.",
+            "TRT Haber'in haberine göre alıcı kendi banka uygulamasında bu numarayı giriyor ve taşınmaz bilgilerini kontrol ediyor. Tutar havuz hesabına gönderildikten sonra satış bitene kadar bloke ediliyor. Tapuda mülkün devri tamamlanınca da para doğrudan satıcının hesabına aktarılıyor."
+          ]
+        },
+        {
+          "heading": "Banka seçimi ve dolandırıcılık uyarısı",
+          "paragraphs": [
+            "TRT Haber'in aktardığına göre sistemde Ziraat Bankası, VakıfBank, Halkbank ve Vakıf Katılım havuz bankası olarak bulunuyor. Satıcı bu bankalardan birini serbestçe seçebiliyor. Tarafların havuz bankasında hesabı olması gerekmiyor ama alıcının sistemde yer alan bankalardan birinde hesabı bulunması şart koşuluyor.",
+            "TRT Haber'in paylaştığı bilgilere göre Bakanlık, sistem için telefon araması veya SMS onayı gerekmediğini vurguluyor. Güvenli ödeme bahanesiyle para isteyen dolandırıcılara karşı dikkatli olunması isteniyor. Ayrıca ayrıntılı kullanım rehberinin Bakanlığın internet sitesinde yer aldığı duyuruluyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Ticaret Bakanlığı taşınmaz satışlarında Güvenli Ödeme Sistemi'ni 1 Ocak 2027 itibarıyla zorunlu hale getirdi.",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sistem, alıcı ve satıcıları dolandırıcılık ile hırsızlık risklerine karşı korumayı ve kayıt dışılığı azaltmayı amaçlıyor.",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sistem Tapu ve Kadastro Genel Müdürlüğü ile TOBB iş birliğinde hazırlandı ve 1 Aralık 2026'da isteğe bağlı uygulanmaya başlandı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Satıcı Web Tapu üzerinden işlemi başlatıp havuz bankasını seçiyor ve tutar ile IBAN bilgisini giriyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Başvuru tamamlanınca alıcı ve satıcıya SMS ile referans numarası iletiliyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Alıcı banka uygulamasında referans numarasını girip taşınmaz bilgilerini kontrol ediyor ve parayı havuz hesabına gönderiyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Tutar satış işlemi tamamlanana kadar havuz hesabında bloke ediliyor ve devir gerçekleştikten sonra satıcıya aktarılıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Ziraat Bankası, VakıfBank, Halkbank ve Vakıf Katılım havuz hesabı işleticisi bankalar olarak hizmet veriyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Satıcı havuz bankasını serbestçe seçebiliyor, tarafların havuz bankasında hesabı olması zorunlu değil ama alıcının sistemdeki bankalardan birinde hesabı bulunması gerekiyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sistem için telefon araması veya SMS onayı gibi ek işlemler gerekmiyor, dolandırıcılara karşı dikkatli olunması isteniyor ve rehber sitede yer alıyor.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Taşınmaz satışlarında Güvenli Ödeme Sistemi başladı",
+          "url": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-sistemi-basladi-968714.html",
+          "published": "2027-01-01T03:10:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Taşınmaz satışlarında 'Güvenli Ödeme' dönemi başlıyor",
+          "url": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-donemi-basliyor-968570.html",
+          "published": "2026-12-31T07:28:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Taşınmaz satışında güvenli ödeme dönemi başlıyor",
+          "url": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satisinda-guvenli-odeme-donemi-basliyor-968560.html",
+          "published": "2026-12-31T06:26:00.000Z"
+        }
+      ]
+    }
+  ],
+  "blog": [],
+  "briefs": [
+    {
+      "category": "Dünya",
+      "title": "ABD, Kanada menşeli araçlara vergiyi artırdı",
+      "text": "ABD Başkanı Donald Trump, Kanada'dan gelen binek araçlara uygulanan gümrük vergisinin yüzde 35'e çıkarıldığını açıkladı.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "published": "2027-01-01T04:10:27.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "ABD ile Kanada arasında otomobil vergisi gerilimi",
+          "url": "https://www.sozcu.com.tr/abd-ile-kanada-arasinda-otomobil-vergisi-gerilimi-p395326",
+          "published": "2027-01-01T00:45:59.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+          "published": "2027-01-01T00:17:15.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ABD, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkaracak",
+          "url": "https://www.aa.com.tr/tr/ekonomi/abd-kanada-menseli-binek-araclara-yonelik-gumruk-vergisini-yuzde-35e-cikaracak/4177593",
+          "published": "2026-12-31T23:41:10.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "published": "2026-12-31T22:50:49.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Kaliforniya'da şiddetli fırtına",
+      "text": "Kaliforniya'da etkili olan aşırı yağış ve fırtına hayatı olumsuz etkilerken, geleneksel Gül Geçidi töreni ilk kez ertelendi.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
+          "published": "2026-12-30T21:31:57.000Z"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "What made California storms bad enough to postpone the Rose Parade",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "published": "2026-12-31T19:24:54.000Z"
+        },
+        {
+          "publisher": "Phys.org",
+          "title": "California storms force Rose Parade delay as worst yet to come",
+          "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+          "published": "2026-12-31T17:40:01.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "California storm forces historic Rose Parade postponement",
+          "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754",
+          "published": "2026-12-31T06:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Trump'tan Soğuk Savaş dönemi yasası kararnamesi",
+      "text": "ABD Başkanı Trump, eski dönemden kalma Komünist Kontrol Yasası'nın uygulanması için bir kararname imzaladı.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "\"Komünist Kontrol Yasası\"nı imzaladı",
+          "url": "https://www.haberturk.com/dunya/trump-komunist-kontrol-yasasi-nin-kararnamesini-imzaladi-3939309",
+          "published": "2027-01-01T03:32:26.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Trump, Soğuk Savaş döneminden kalma \"Komünist Kontrol Yasası\"nın uygulanması için kararname imzaladı",
+          "url": "https://www.aa.com.tr/tr/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi/4177622",
+          "published": "2027-01-01T03:03:52.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+          "published": "2027-01-01T02:18:25.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Rusya ve Ukrayna arasında esir takası",
+      "text": "Rusya ile Ukrayna, yürürlükteki kısa süreli ateşkes kapsamında yüzlerce savaş esirini karşılıklı olarak serbest bıraktı.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Trump'ın Özel Temsilcisi Witkoff, Rusya-Ukrayna esir takası üzerinden savaşın bitirilmesi için çalışacaklarını açıkladı",
+          "url": "https://www.aa.com.tr/tr/dunya/trumpin-ozel-temsilcisi-witkoff-rusya-ukrayna-esir-takasi-uzerinden-savasin-bitirilmesi-icin-calisacaklarini-acikladi/4177624",
+          "published": "2027-01-01T03:20:45.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+          "published": "2026-12-31T21:51:20.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Ukrayna-Rusya yılbaşı ateşkesi: İki taraf da ihlal bildiriyor",
+          "url": "https://www.bbc.com/turkce/articles/c6x2208lxlygo",
+          "published": "2026-12-30T23:19:48.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Rusya ve Ukrayna arasında esir takası",
+          "url": "https://www.sozcu.com.tr/rusya-ve-ukrayna-arasinda-esir-takasi-p395280",
+          "published": "2026-12-31T15:23:46.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+          "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254",
+          "published": "2026-12-31T12:27:00.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "published": "2026-12-31T09:56:52.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Keşmir'de çığ felaketi",
+      "text": "Hindistan kontrolündeki Keşmir'in Gurez vadisinde bir köyün üzerine çığ düşmesi sonucu onlarca kişi hayatını kaybetti.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "published": "2026-12-31T17:53:40.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Gurez avalanche in Kashmir region reported days after it struck",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+          "published": "2026-12-31T20:28:53.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
+          "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+          "published": "2026-12-31T16:41:17.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+          "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748",
+          "published": "2026-12-31T09:38:00.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "published": "2026-12-31T11:13:35.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "İran'dan savaş ve ABD açıklaması",
+      "text": "İranlı yetkililer, ABD ile olası yeni çatışmalara karşı her zamankinden daha hazır olduklarını ve ülkenin koruma durumunda bulunduğunu belirtti.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+          "published": "2027-01-01T00:00:00.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+          "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+          "published": "2026-12-31T14:47:30.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554",
+          "published": "2026-12-31T10:23:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Erakçi: Savaşa her zamankinden daha hazırlıklıyız",
+          "url": "https://www.bloomberght.com/erakci-savasa-her-zamankinden-daha-hazirlikliyiz-3799322",
+          "published": "2026-12-31T08:31:36.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Emekli maaşı zammı Meclis'e geliyor",
+      "text": "AK Parti Grup Başkanı Abdullah Güler, emekli maaşlarına ilişkin kanun teklifinin enflasyon verilerinin ardından Meclis'e sunulacağını bildirdi.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "AKP: Emekli maaşlarıyla ilgili düzenleme yeni yılda TBMM'ye sunulacak",
+          "url": "https://www.bbc.com/turkce/articles/c6rrrz8xvevxo",
+          "published": "2026-12-31T20:47:04.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "AK Parti TBMM Grup Başkanı Güler'den emekli maaşları ve kademeli emekliliğe ilişkin açıklama",
+          "url": "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492",
+          "published": "2026-12-31T20:41:53.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Emekli zammı için tarih belli oldu",
+          "url": "https://www.haberturk.com/ekonomi/emekli-zammi-teklifi-pazartesi-veya-sali-gunu-meclis-e-sunulacak-3939295",
+          "published": "2026-12-31T19:34:27.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Emekli maaş düzenlemesi için tarih belli oldu: Kademeli emekliliğe kapı kapandı",
+          "url": "https://www.sozcu.com.tr/emekli-maas-duzenlemesi-icin-tarih-belli-oldu-kademeli-emeklilige-kapi-kapandi-p395308",
+          "published": "2026-12-31T19:10:03.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Tarih verdi: AKP'li Güler'den 'emekli zammı' açıklaması",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/tarih-verdi-akp-li-guler-den-emekli-zammi-aciklamasi-2569696",
+          "published": "2026-12-31T18:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Snapchat'ten çocuk güvenliği uzlaşması",
+      "text": "Snap, ABD'deki eyalet başsavcılarıyla çocukların güvenliği ve ekran süresi sınırlamaları konusunda yüz milyonlarca dolarlık anlaşmaya vardı.",
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "Snapchat'te gençlere 90 dakika sınırı geliyor",
+          "url": "https://shiftdelete.net/snapchat-gencler-90-dakika-sinir-350-milyon-dolar-uzlasma",
+          "published": "2026-12-31T10:52:50.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "Snapchat Owner to Pay $337 Million and Apply Daily Limits for Minors in Social Media Addiction Case",
+          "url": "https://gizmodo.com/snapchat-owner-to-pay-337-million-and-apply-daily-limits-for-minors-in-social-media-addiction-case-2000858933",
+          "published": "2026-12-30T22:10:38.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+          "published": "2026-12-30T18:02:06.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+          "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+          "published": "2026-12-30T17:24:54.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Fransa'da kimlik ve pasaport sitesi askıya alındı",
+      "text": "Fransa'da kişisel verilerin çalınmasının ardından kimlik ve pasaport işlemlerinin yapıldığı internet sitesi tedbir amacıyla geçici olarak kapatıldı.",
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "France takes down ID and passport website as a precaution after hacks",
+          "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
+          "published": "2026-12-31T18:12:23.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "İtalya'da finans kuruluşlarına siber saldırı",
+      "text": "İtalya'da ortak bilişim altyapısına düzenlenen siber saldırı çok sayıda banka ve finans kuruluşunu etkiledi.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
+          "url": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907",
+          "published": "2026-12-31T20:35:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "İtalya'da bankacılık hizmetlerine siber saldırı önlemi",
+          "url": "https://www.bloomberght.com/italya-da-bankacilik-hizmetlerine-siber-saldiri-onlemi-3799408",
+          "published": "2026-12-31T19:10:20.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "S-400 sistemlerinin devredildiği ülke açıklanmadı",
+      "text": "Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını ancak güvenlik nedeniyle hangi ülkeye verildiğinin açıklanmayacağını bildirdi.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "MSB'den S-400 ve F-35 açıklaması: S-400’lerin gittiği ülke açıklanmayacak",
+          "url": "https://www.donanimhaber.com/msb-den-s-400-ve-f-35-aciklamasi-surecler-es-zamanli-yurutulecek--214887",
+          "published": "2026-12-31T12:19:53.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "S-400'lerin nereye gittiği açıklanmayacak",
+          "url": "https://www.dw.com/tr/s-400-lerin-nereye-gitti%C4%9Fi-a%C3%A7%C4%B1klanmayacak/a-80324351",
+          "published": "2026-12-31T09:32:00.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek, F-35 programına dönüş nasıl olacak?",
+          "url": "https://www.bbc.com/turkce/articles/cj755dqn1kvlo",
+          "published": "2026-12-31T08:39:12.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "MSB'den yeni S400 açıklaması",
+          "url": "https://www.bloomberght.com/msb-den-yeni-s400-aciklamasi-3799332",
+          "published": "2026-12-31T09:12:36.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Google ve Anthropic siber saldırı hedefinde",
+      "text": "Google'ın ardından Anthropic'in de yapay zeka modelleri ve kaynak kodlarına yönelik siber saldırı girişimleriyle karşılaştığı açıklandı.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "FBI, Gemini yapay zeka modellerine yönelik siber saldırıya el attı",
+          "url": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883",
+          "published": "2026-12-31T16:29:00.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+          "published": "2026-12-31T11:07:55.000Z"
+        },
+        {
+          "publisher": "Webrazzi",
+          "title": "Anthropic de Google gibi siber saldırıların hedefi oldu",
+          "url": "https://webrazzi.com/2026/12/31/anthropic-de-google-gibi-siber-saldirilarin-hedefi-oldu/",
+          "published": "2026-12-31T08:30:00.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Gemini 4 saldırısını FBI soruşturuyor",
+          "url": "https://shiftdelete.net/gemini-4-kod-hirsizligi-fbi-sorusturmasi",
+          "published": "2026-12-31T06:24:18.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "ABD, İran bağlantılı varlıklara el koydu",
+      "text": "CENTCOM, 2026 yılı boyunca İran ile bağlantılı yaklaşık 475 milyon dolar değerindeki dijital para varlığına el konulduğunu açıkladı.",
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "ABD, İran bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
+          "url": "https://www.bloomberght.com/abd-iran-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-3799407",
+          "published": "2026-12-31T18:37:10.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ABD, 2026'da İran'la bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
+          "url": "https://www.aa.com.tr/tr/ekonomi/abd-2026da-iranla-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu/4177324",
+          "published": "2026-12-31T16:43:43.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "ABD Kongresi'nde yapay zeka oturumu düzenlenecek",
+      "text": "Elon Musk, Sam Altman ve Mark Zuckerberg gibi teknoloji liderlerinin yapay zekanın riskleri hakkında ABD Kongresi'nde ifade vermesi bekleniyor.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Musk, Altman ve Zuckerberg, ABD Kongre’sinde yapay zeka için ifade verecek",
+          "url": "https://www.donanimhaber.com/musk-altman-ve-zuckerberg-abd-kongre-sinde-ifade-verecek--214856",
+          "published": "2026-12-30T19:30:00.000Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,84 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "news": [
+        {
+          "slug": "yeni-yilda-harc-ve-vergilere-zam-geldi",
+          "category": "Ekonomi",
+          "title": "Yeni yılda harç ve vergilere zam geldi",
+          "summary": "1 Ocak 2027 itibarıyla yurt dışı çıkış harcından telefon kayıt ücretine kadar birçok resmî ödeme arttı. Yeni tarifeler bugünden itibaren doğrudan cebimize yansıyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "gemini-ekrandaki-uygulamalari-yonetebilir-mi",
+          "category": "Yeni çıkanlar",
+          "title": "Gemini ekrandaki uygulamaları yönetebilir mi?",
+          "summary": "DonanımHaber'in aktardığına göre Google, Gemini Live asistanının Android telefonlardaki uygulamaları doğrudan kontrol edebilmesi için yeni kodlar deniyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "spacex-rakibinin-yanitlariyla-groku-mu-egitti",
+          "category": "Teknoloji",
+          "title": "SpaceX rakibinin yanıtlarıyla Grok'u mu eğitti?",
+          "summary": "SpaceX'in yapay zeka botu Grok'u eğitmek için rakibi Anthropic'in modellerini gizlice kullandığı iddia edildi. Gelişmelerin ardından yüzlerce çalışanın yer aldığı eğitim projelerinin durdurulduğu öne sürüldü.",
+          "minutes": 1
+        },
+        {
+          "slug": "abd-cinli-otomobilleri-2042ye-kadar-yasakladi",
+          "category": "Dünya",
+          "title": "ABD Çinli otomobilleri 2042'ye kadar yasakladı",
+          "summary": "ABD Başkanı Donald Trump, Çin bağlantılı otomobillerin ülkeye girişini ve satışını en az 2042 yılına kadar yasaklayan yasayı imzaladı. Yasak binek araçların yanı sıra bu araçların teknolojilerini de kapsıyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "yapay-zeka-internetin-kilitlerini-zorluyor",
+          "category": "Bilim",
+          "title": "Yapay zeka internetin kilitlerini zorluyor",
+          "summary": "ABD güvenlik kurumları, yapay zeka keşiflerinin internetteki yaygın şifreleme yöntemlerini zayıflattığını açıkladı. Şirketler, yeni nesil güvenlik standartlarına geçişi hızlandırmaya çağrılıyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "galata-koprusunde-filistine-destek-bulusmasi",
+          "category": "Türkiye",
+          "title": "Galata Köprüsü'nde Filistin'e destek buluşması",
+          "summary": "Yeni yılın ilk sabahında binlerce kişi Gazze'ye destek için Galata Köprüsü'nde buluştu. Yürüyüş sebebiyle köprü ve çevresindeki yollar araç trafiğine kapatıldı.",
+          "minutes": 1
+        },
+        {
+          "slug": "trt-cocuktan-anne-babalara-mobil-uygulama",
+          "category": "Yeni çıkanlar",
+          "title": "TRT Çocuk'tan anne babalara mobil uygulama",
+          "summary": "ShiftDelete'in haberine göre TRT Çocuk Ebeveyn Akademisi uygulaması yayına girdi. Uygulama Android ve iOS cihazlarda ücretsiz olarak sunuluyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "tasinmaz-satisinda-guvenli-odeme-zorunlu-oldu",
+          "category": "Ekonomi",
+          "title": "Taşınmaz satışında güvenli ödeme zorunlu oldu",
+          "summary": "Ticaret Bakanlığı, ev ve arsa alım satımlarında dolandırıcılığı önlemek için Güvenli Ödeme Sistemi'ni 1 Ocak 2027 itibarıyla zorunlu hale getirdi.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "ABD, Kanada menşeli araçlara vergiyi artırdı",
+        "Kaliforniya'da şiddetli fırtına",
+        "Trump'tan Soğuk Savaş dönemi yasası kararnamesi",
+        "Rusya ve Ukrayna arasında esir takası",
+        "Keşmir'de çığ felaketi",
+        "İran'dan savaş ve ABD açıklaması",
+        "Emekli maaşı zammı Meclis'e geliyor",
+        "Snapchat'ten çocuk güvenliği uzlaşması",
+        "Fransa'da kimlik ve pasaport sitesi askıya alındı",
+        "İtalya'da finans kuruluşlarına siber saldırı",
+        "S-400 sistemlerinin devredildiği ülke açıklanmadı",
+        "Google ve Anthropic siber saldırı hedefinde",
+        "ABD, İran bağlantılı varlıklara el koydu",
+        "ABD Kongresi'nde yapay zeka oturumu düzenlenecek"
+      ]
+    },
+    {
       "date": "2026-12-31",
       "news": [
         {
