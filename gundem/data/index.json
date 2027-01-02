@@ -1,6 +1,101 @@
 {
   "days": [
     {
+      "date": "2027-01-02",
+      "news": [
+        {
+          "slug": "orta-doguda-karsilikli-saldirilar",
+          "category": "Dünya",
+          "title": "Orta Doğu'da Karşılıklı Saldırılar",
+          "summary": "ABD ve İsrail ordusu, İran genelindeki birçok kente geniş çaplı ortak hava saldırısı başlattı. İran yönetimi de füzeler ve insansız hava araçlarıyla bölgedeki hedeflere misillemeyle karşılık verdi.",
+          "minutes": 1
+        },
+        {
+          "slug": "galata-koprusunde-yuz-binler-gazze-icin-bulustu",
+          "category": "Türkiye",
+          "title": "Galata Köprüsü'nde yüz binler Gazze için buluştu",
+          "summary": "Yeni yılın ilk sabahında on binlerce insan Filistin'e destek vermek için Galata Köprüsü'nde toplandı. Organizatörler katılımcı sayısını 670 bin olarak açıklarken yabancı basında farklı tahminler öne çıktı.",
+          "minutes": 1
+        },
+        {
+          "slug": "gemini-live-telefon-ekranini-seninle-birlikte-yonetebilir",
+          "category": "Yeni çıkanlar",
+          "title": "Gemini Live telefon ekranını seninle birlikte yönetebilir",
+          "summary": "Google uygulamasının kodlarına göre Gemini Live yakında ekrandaki uygulamaları doğrudan kontrol edebilecek. Özelliğin ne zaman açılacağı ve hangi uygulamaları kapsayacağı henüz bilinmiyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "trt-cocuktan-anne-babalara-yeni-uygulama",
+          "category": "Yeni çıkanlar",
+          "title": "TRT Çocuk'tan anne babalara yeni uygulama",
+          "summary": "TRT Çocuk, anne babalar için Ebeveyn Akademisi uygulamasını sundu. ShiftDelete'in haberine göre uygulama ücretsiz indirilebiliyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "tapuda-guvenli-odeme-zorunlu-oldu",
+          "category": "Türkiye",
+          "title": "Tapuda güvenli ödeme zorunlu oldu",
+          "summary": "TRT Haber'in bildirdiğine göre taşınmaz satışlarında Güvenli Ödeme Sistemi zorunlu oldu. Yeni uygulamayla satış bedeli tapu devri bitene kadar bankadaki havuz hesabında bekletiliyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "anthropic-siber-saldiriyi-ucuz-atlatti",
+          "category": "Teknoloji",
+          "title": "Anthropic siber saldırıyı ucuz atlattı",
+          "summary": "Anthropic, Google'ın ardından siber saldırıya uğradığını açıkladı. Şirket sistemlerin korunduğunu ve hiçbir verinin çalınmadığını duyurdu.",
+          "minutes": 1
+        },
+        {
+          "slug": "kopru-ve-otoyol-ucretleri-artirildi",
+          "category": "Türkiye",
+          "title": "Köprü ve Otoyol Ücretleri Artırıldı",
+          "summary": "Yeni yılın ilk günüyle birlikte köprü ve otoyol geçiş ücretlerine zam yapıldı. Bu artış hem senin ulaşım bütçeni hem de taşımacılık maliyetlerini doğrudan etkiliyor.",
+          "minutes": 1
+        },
+        {
+          "slug": "e-arsiv-fatura-zorunlulugunda-erteleme",
+          "category": "Ekonomi",
+          "title": "E-arşiv fatura zorunluluğunda erteleme",
+          "summary": "Bazı işletmeler için tüm faturaları elektronik ortamda düzenleme zorunluluğu 2028 yılına ertelendi. 2027 yılında ise sadece belirli bir tutarın üzerindeki faturalar için bu kural geçerli olacak.",
+          "minutes": 1
+        },
+        {
+          "slug": "kanada-araclarina-vergi-zammi",
+          "category": "Dünya",
+          "title": "Kanada araçlarına vergi zammı",
+          "summary": "ABD Başkanı Donald Trump, Kanada menşeli binek araçlara uygulanan gümrük vergisini yüzde 35'e çıkardı. Bu karar iki ülke arasındaki ticaret gerilimini tırmandırdı.",
+          "minutes": 1
+        }
+      ],
+      "blog": [],
+      "briefs": [
+        "ABD ve İsrail'in İran saldırılarında nükleer tesisler vuruldu",
+        "Trump: İran lideri saldırılarda ölmüş olabilir",
+        "İran eski Ulusal Güvenlik Yüksek Konseyi Sekreteri hayatını kaybetti",
+        "Gazze'de İsrail saldırıları sürdü",
+        "Rusya ve Ukrayna arasında geçici ateşkes sona erdi",
+        "Keşmir'de çığ felaketinde can kaybı arttı",
+        "Kaliforniya'da şiddetli fırtına hayatı felç etti",
+        "New York'ta kamyonet patlaması paniğe yol açtı",
+        "İtalya'da finans kuruluşlarına siber saldırı",
+        "Fransa'da tütün satışına nesil yasağı getirildi",
+        "Yunanistan 15 yaş altı çocuklara sosyal medyayı yasakladı",
+        "TÜİK aralık ayı enflasyon verilerini pazartesi açıklayacak",
+        "Tarım ve Bakanlığı'ndan beyaz et açıklaması",
+        "Milli Muharip Uçak KAAN test uçuşunda iniş takımlarını kapattı",
+        "Van'ın Muradiye ilçesinde deprem nedeniyle eğitime ara verildi",
+        "Gabar'da günlük petrol üretiminde rekor kırıldı",
+        "İçişleri Bakanlığı'ndan memur alımı iddialarına inceleme",
+        "TBF'den Galatasaray ve Fenerbahçe'ye büyük cezalar",
+        "Rize'deki Kekova batığı BBC'nin bilim listesinde ilk sırada",
+        "Togg'un yollardaki sayısı 150 bini geçti",
+        "Google'ın ardından Anthropic de veri sızıntısı yaşadı",
+        "OpenAI masaüstü uygulamasında gizlilik hatası ortaya çıktı",
+        "Google'ın kaynak kodlarının çalınması FBI incelemesinde",
+        "Plaud ses kayıt cihazlarında veri güvenliği ihlali"
+      ]
+    },
+    {
       "date": "2027-01-01",
       "news": [
         {

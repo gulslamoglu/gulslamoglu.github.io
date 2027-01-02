@@ -1,0 +1,1600 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T04:41:33.608Z",
+  "news": [
+    {
+      "slug": "orta-doguda-karsilikli-saldirilar",
+      "category": "Dünya",
+      "title": "Orta Doğu'da Karşılıklı Saldırılar",
+      "summary": "ABD ve İsrail ordusu, İran genelindeki birçok kente geniş çaplı ortak hava saldırısı başlattı. İran yönetimi de füzeler ve insansız hava araçlarıyla bölgedeki hedeflere misillemeyle karşılık verdi.",
+      "minutes": 1,
+      "intro": [
+        "ABD ve İsrail ordusu, İran genelinde geniş çaplı ortak hava saldırıları başlattı. Başkent Tahran başta olmak üzere birçok kentte gece boyunca şiddetli patlamalar duyuldu. ABD Başkanı Donald Trump, modern askeri çağda benzeri görülmemiş bir harekat yaptıklarını söyledi.",
+        "İran yönetimi bu bombardımana gecikmeden füzeler ve insansız hava araçlarıyla karşılık verdi. Tahran yönetimi bölgedeki hedefleri vururken, karşılıklı adımlar Orta Doğu genelinde tansiyonu hızla yükseltti."
+      ],
+      "sections": [
+        {
+          "heading": "Vurulan Fordo nükleer tesisi",
+          "paragraphs": [
+            "Saldırılarda İran'ın kritik noktalarından Fordo Nükleer Tesisi de vuruldu. İran Atom Enerjisi Kurumu, bu saldırının ardından herhangi bir nükleer sızıntı riski bulunmadığını bildirdi.",
+            "Sözcü'nün aktardığına göre Tahran, Meşhed ve İsfahan'ın yer aldığı yaklaşık 20 kent hedef oldu. İsrail Başbakanı Gadi Eisenkot, bu ortak adımların İran'ın askeri kabiliyetine zarar vermeyi amaçladığını söyledi. İran Dışişleri Bakanı Abbas Arakçi ise ülkesini güçlü bir şekilde savunacaklarını açıkladı."
+          ]
+        },
+        {
+          "heading": "Çalan sirenler ve hava savunmaları",
+          "paragraphs": [
+            "İran Devrim Muhafızları Ordusu, misilleme için çok sayıda balistik füze ve insansız hava aracı ateşledi. Füzelerin ardından İsrail'in orta kesimlerinde ve Tel Aviv'de siren sesleri yankılandı. İsrail ordusu halka sığınaklara inme çağrısı yaptı. Hava savunma sistemleri gelen füzeleri havada durdurmak için devreye girdi.",
+            "Misillemeler Körfez ülkelerini de alarma geçirdi. Kuveyt, Birleşik Arap Emirlikleri ve Suudi Arabistan hava savunma sistemlerini çalıştırdı. DW'nin aktardığına göre Suudi Arabistan, İran'dan fırlatılan 5 balistik füzeyi havada imha ettiğini duyurdu."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "ABD ve İsrail ordusu, İran'a yönelik geniş çaplı ortak hava saldırıları düzenledi.",
+          "sources": [
+            1,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Tahran dahil birçok kentte patlama sesleri duyuldu.",
+          "sources": [
+            3,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Donald Trump, modern askeri çağda görülmemiş bir saldırı düzenlendiğini söyledi.",
+          "sources": [
+            3,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "İran, füzeler ve insansız hava araçlarıyla misilleme saldırıları başlattı.",
+          "sources": [
+            1,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "Saldırılarda İran'ın Fordo Nükleer Tesisi de hedef alındı.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "İran Atom Enerjisi Kurumu nükleer sızıntı riski bulunmadığını bildirdi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sözcü'nün aktardığına göre yaklaşık 20 kent saldırıların hedefi oldu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "İsrail Başbakanı Gadi Eisenkot saldırıların askeri kabiliyetleri hedef aldığını söyledi.",
+          "sources": [
+            3,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "İran Dışişleri Bakanı Abbas Arakçi kendilerini güçlü bir şekilde savunacaklarını açıkladı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "İran misillemeleri sonrası İsrail'in orta kesimlerinde ve Tel Aviv'de sirenler çaldı, halk sığınaklara çağrıldı.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kuveyt, BAE ve Suudi Arabistan hava savunma sistemlerini devreye soktu.",
+          "sources": [
+            1,
+            7
+          ],
+          "single": false
+        },
+        {
+          "statement": "DW'nin aktardığına göre Suudi Arabistan 5 balistik füzeyi imha etti.",
+          "sources": [
+            5
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Son dakika... ABD ve İsrail, İran'ı vurdu",
+          "url": "https://www.sozcu.com.tr/son-dakika-abd-ve-israil-iran-i-vurdu-p395571",
+          "published": "2027-01-02T04:22:49.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "İran misillemeleri sonrası İsrail'de sirenler çaldı",
+          "url": "https://www.haberturk.com/dunya/iran-in-onuncu-misillemesinin-ardindan-israil-in-bircok-kentinde-sirenler-caldi-3939532",
+          "published": "2027-01-02T03:56:32.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "ABD ve İsrail, İran'a saldırdı",
+          "url": "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430",
+          "published": "2027-01-02T03:18:20.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "US and Israel launch strikes on Iran",
+          "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+          "published": "2027-01-02T02:29:23.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "US, Israel launch new strikes on Iran",
+          "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504",
+          "published": "2027-01-01T23:52:00.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Trump: İran'ı savaşarak yenmek, anlaşmaktan daha kolay",
+          "url": "https://www.sozcu.com.tr/trump-iran-i-savasarak-yenmek-anlasmaktan-daha-kolay-p395567",
+          "published": "2027-01-02T03:12:49.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "ABD ve İsrail'in İran'a ikinci saldırısı ile İran'ın misillemeleri hakkında neler biliniyor?",
+          "url": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro",
+          "published": "2027-01-02T01:50:19.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "galata-koprusunde-yuz-binler-gazze-icin-bulustu",
+      "category": "Türkiye",
+      "title": "Galata Köprüsü'nde yüz binler Gazze için buluştu",
+      "summary": "Yeni yılın ilk sabahında on binlerce insan Filistin'e destek vermek için Galata Köprüsü'nde toplandı. Organizatörler katılımcı sayısını 670 bin olarak açıklarken yabancı basında farklı tahminler öne çıktı.",
+      "minutes": 1,
+      "intro": [
+        "Yeni yılın ilk sabahında yüz binlerce kişi, Filistin'de yaşanan katliamın ve şiddetin durdurulması talebiyle Galata Köprüsü'nde bir araya geldi. Önceki senelerde de düzenlenen bu buluşmayı hükümete yakın bir gençlik örgütü olan TÜGVA organize etti. Göstericiler köprü üzerinde toplanarak Gazze halkına destek verdi.",
+        "Eylem, 'Sessiz kalmayacağız, Filistin için Galata'dayız' sloganıyla yapıldı. Köprüye gelen kalabalık, Filistin'e destek mesajları verdi. Buluşmaya hükümetten bakanlar ile Cumhurbaşkanı Recep Tayyip Erdoğan'ın oğlu Bilal Erdoğan da katıldı."
+      ],
+      "sections": [
+        {
+          "heading": "Köprüde neler vardı?",
+          "paragraphs": [
+            "Köprüde toplanan göstericiler ellerinde Türkiye ve Filistin bayrakları taşıdı. Katılımcılar etkinlik boyunca İsrail aleyhine ses yükseltti ve 'Gazze ölüyor' sloganları attı.",
+            "Alanda dikkat çeken ayrıntılardan biri de dev bir figür oldu. Filistinli karikatürist Naci el-Ali'nin Hanzala karakterini tasvir eden 18 metre yüksekliğinde bir figür alana yerleştirildi. Bu çizim, mülteci konumuna düşen ve evlerinden uzaklaştırılan Filistinlileri temsil ediyordu."
+          ]
+        },
+        {
+          "heading": "Katılımcı sayısı basına nasıl yansıdı?",
+          "paragraphs": [
+            "Mitinge kaç kişinin katıldığı konusu basında farklı rakamlarla yer buldu. Buluşmayı düzenleyen organizatörler alanda 670 bin kişinin toplandığını duyurdu.",
+            "Yabancı basında ise alandaki kalabalık için daha düşük tahminler öne çıktı. Sözcü'nün aktardığına göre İsrail basını gösteriye katılan insan sayısını on binler olarak tanımladı. DW'nin aktardığına göre de AFP haber ajansı, dron görüntülerine dayanarak katılımcı sayısını on binler şeklinde aktardı."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Yeni yılın ilk gününde yüz binlerce kişi Filistin'e destek için Galata Köprüsü'nde toplandı.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Gösteride katliamın ve şiddetin son bulması çağrısı yapıldı.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Buluşmayı gençlik örgütü TÜGVA organize etti.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Buluşma önceki yıllarda da düzenlenmişti.",
+          "sources": [
+            1,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Eylem 'Sessiz kalmayacağız, Filistin için Galata'dayız' sloganıyla yapıldı.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Buluşmaya bakanlar ile Bilal Erdoğan katıldı.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Göstericiler ellerinde Türkiye ve Filistin bayrakları taşıdı.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Katılımcılar İsrail aleyhine ve 'Gazze ölüyor' sloganları attı.",
+          "sources": [
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Alanda Naci el-Ali'nin Hanzala karakterini tasvir eden 18 metre yüksekliğinde figür yer aldı.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Organizatörler mitinge 670 bin kişinin katıldığını duyurdu.",
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "single": false
+        },
+        {
+          "statement": "Sözcü'nün aktardığına göre İsrail basını katılımcı sayısını on binler olarak duyurdu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "DW'nin aktardığına göre AFP haber ajansı dron görüntülerine dayanarak sayıyı on binler olarak aktardı.",
+          "sources": [
+            3
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Galata Köprüsü'ndeki buluşma, dünya basınında yankılandı",
+          "url": "https://www.sozcu.com.tr/galata-koprusu-ndeki-bulusma-dunya-basininda-yankilandi-p395510",
+          "published": "2027-01-01T14:19:22.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Galata Köprüsü'nden dünyaya Gazze mesajı",
+          "url": "https://www.trthaber.com/haber/gundem/galata-koprusunden-dunyaya-gazze-mesaji-968728.html",
+          "published": "2027-01-01T05:12:00.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "İstanbul'da yeni yılın ilk günü Gazze mitingi",
+          "url": "https://www.dw.com/tr/i%CC%87stanbul-da-yeni-y%C4%B1l%C4%B1n-ilk-g%C3%BCn%C3%BC-gazze-mitingi/a-80331398",
+          "published": "2027-01-01T12:14:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "gemini-live-telefon-ekranini-seninle-birlikte-yonetebilir",
+      "category": "Yeni çıkanlar",
+      "title": "Gemini Live telefon ekranını seninle birlikte yönetebilir",
+      "summary": "Google uygulamasının kodlarına göre Gemini Live yakında ekrandaki uygulamaları doğrudan kontrol edebilecek. Özelliğin ne zaman açılacağı ve hangi uygulamaları kapsayacağı henüz bilinmiyor.",
+      "minutes": 1,
+      "intro": [
+        "DonanımHaber'in haberine göre Google, Gemini Live için yeni bir özellik hazırlıyor. Uygulamanın yeni kodları, asistanın seninle konuşurken ekrandaki uygulamaları doğrudan kontrol edebileceğini gösteriyor.",
+        "DonanımHaber'e göre bu yenilik açıldığında, asistana ne yapmasını istediğini sesli söyleyebileceksin. Asistan ekranda işlem yaparken sen de olan biteni canlı olarak izleyebileceksin. Gerekirse konuşarak anında yeni yönlendirmelerde bulunabileceksin."
+      ],
+      "sections": [
+        {
+          "heading": "Kodlarda gizlenen yeni imleç",
+          "paragraphs": [
+            "DonanımHaber'in aktardığına göre, Google uygulamasının 17.88 sürümünde sohbet çubuğuna yeni bir imleç simgesi eklendi. Bu simgeye uzun basınca gerçek zamanlı bilgisayar kullanımını başlatmaya yarayan bir açıklama çıkıyor. DonanımHaber'e göre simgeye dokunulduğunda şimdilik herhangi bir işlem gerçekleşmiyor.",
+            "DonanımHaber'in aktardığı incelemeye göre, uygulamanın kodlarında ön plan ekran kontrolüne işaret eden tanımlamalar bulunuyor. Gemini şu anda alışveriş yapma veya fiyat karşılaştırma gibi işleri telefonun arka planında yürütüyor. Yeni sistem ise doğrudan senin kullandığın açık ekran üzerinde çalışacak."
+          ]
+        },
+        {
+          "heading": "Bütün uygulamalarda çalışmayabilir",
+          "paragraphs": [
+            "DonanımHaber'in haberine göre bu sistem bütün Android uygulamalarında geçerli olmayabilir. Kaynak kodlarında hangi uygulamaların başlatılabileceğini ve hangilerinin kontrol edilemeyeceğini belirleyen sınırlamalar yer alıyor.",
+            "DonanımHaber'e göre Google, ekran otomasyonunu daha önce 40'tan fazla uygulamaya genişletmişti. Bu özellik Hindistan, Japonya ve İngiltere gibi ülkelerde kullanıma açılmıştı. DonanımHaber'in aktardığına göre yeni imlecin ne zaman kullanıma sunulacağı ise henüz bilinmiyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Gemini Live'ın ekrandaki uygulamaları doğrudan kontrol edebileceği yeni kodlarda ortaya çıktı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Kullanıcı işlemler sürerken adımları canlı takip edip sesle yönlendirme yapabilecek.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Google uygulamasının 17.88 sürümünde sohbet çubuğunda yeni bir imleç simgesi keşfedildi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "İmleç simgesine uzun basıldığında bilgisayar kullanımını başlatma açıklaması çıkıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "İmleç simgesine dokunulduğunda şimdilik herhangi bir işlem gerçekleşmiyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Kodlardaki ifadeler ön plandaki ekranın kontrol edilmesine işaret ediyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Gemini mevcut ekran otomasyonunda alışveriş ve fiyat karşılaştırma gibi işleri arka planda sanal ortamda yürütüyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Kaynak kodlarında bazı uygulamaların kontrol edilemeyeceğine dair kısıtlamalar bulunuyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Google ekran otomasyonu desteğini daha önce 40'tan fazla uygulamaya genişletmişti.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Ekran otomasyonu özelliği Hindistan, Japonya ve İngiltere'ye açılmıştı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Yeni özelliğin ne zaman kullanıma sunulacağı henüz bilinmiyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Gemini Live, Android telefonlarda uygulamaları doğrudan kontrol edebilecek",
+          "url": "https://www.donanimhaber.com/gemini-live-a-gercek-zamanli-ekran-kontrolu-ozelligi-geliyor--214906",
+          "published": "2026-12-31T20:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "trt-cocuktan-anne-babalara-yeni-uygulama",
+      "category": "Yeni çıkanlar",
+      "title": "TRT Çocuk'tan anne babalara yeni uygulama",
+      "summary": "TRT Çocuk, anne babalar için Ebeveyn Akademisi uygulamasını sundu. ShiftDelete'in haberine göre uygulama ücretsiz indirilebiliyor.",
+      "minutes": 1,
+      "intro": [
+        "Çocuğunla evde nasıl vakit geçireceğini veya gelişiminde nelere dikkat edeceğini düşünüyorsan yeni bir seçenek çıktı. ShiftDelete'in aktardığı habere göre TRT Çocuk, Ebeveyn Akademisi adını verdiği mobil uygulamasını kullanıma sundu.",
+        "ShiftDelete'in paylaştığı bilgilere göre bu uygulama, anne babaların çocuk gelişimi konusunda telefonlarından kolayca bilgi almasını hedefliyor."
+      ],
+      "sections": [
+        {
+          "heading": "Uygulamanın içinde neler var?",
+          "paragraphs": [
+            "ShiftDelete'in aktardığına göre platformdaki içerikler doğrudan uzmanlar ve pedagoglar ile birlikte hazırlandı. Uygulamada çocukların gelişimine dair rehberler, eğitici videolar ve evde birlikte yapılabilecek etkinlikler yer alıyor.",
+            "ShiftDelete'in haberine göre Ebeveyn Akademisi, hem Android hem de iOS işletim sistemini kullanan cihazlara tamamen ücretsiz olarak indirilebiliyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "TRT Çocuk Ebeveyn Akademisi uygulaması kullanıma sunuldu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Uygulama uzman ve pedagoglarla hazırlanan gelişim rehberleri, videolar ve ev etkinlikleri barındırıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Uygulama Android ve iOS'ta ücretsiz olarak sunuluyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "TRT Çocuk Ebeveyn Akademisi uygulaması yayında",
+          "url": "https://shiftdelete.net/trt-cocuk-ebeveyn-akademisi-uygulamasi-yayinda",
+          "published": "2026-12-31T19:21:55.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "tapuda-guvenli-odeme-zorunlu-oldu",
+      "category": "Türkiye",
+      "title": "Tapuda güvenli ödeme zorunlu oldu",
+      "summary": "TRT Haber'in bildirdiğine göre taşınmaz satışlarında Güvenli Ödeme Sistemi zorunlu oldu. Yeni uygulamayla satış bedeli tapu devri bitene kadar bankadaki havuz hesabında bekletiliyor.",
+      "minutes": 1,
+      "intro": [
+        "TRT Haber'in aktardığına göre Ticaret Bakanlığı, taşınmaz satışlarında Güvenli Ödeme Sistemi'ni zorunlu kıldı. Düzenleme, alıcı ve satıcıları dolandırıcılık ile hırsızlık risklerine karşı korumak için hayata geçirildi.",
+        "TRT Haber'in bildirdiğine göre sistem, Tapu ve Kadastro Genel Müdürlüğü ile Türkiye Odalar ve Borsalar Birliği işbirliğinde hazırlandı. Daha önce 1 Aralık 2026 tarihinde isteğe bağlı açılan bu uygulama, artık zorunlu olarak uygulanıyor."
+      ],
+      "sections": [
+        {
+          "heading": "Satışta referans numarası dönemi",
+          "paragraphs": [
+            "TRT Haber'in aktardığına göre satıcı, Web Tapu üzerinden satışı başlatıyor. Satış parasının tutulacağı havuz hesabı bankasını seçiyor; ödenecek tutar ile IBAN bilgisini sisteme giriyor. Başvuru bitince hem alıcıya hem de satıcıya SMS ile bir referans numarası gidiyor.",
+            "TRT Haber'in haberine göre alıcı, kendi bankasının mobil uygulamasına bu numarayı yazıyor. Taşınmaza ait bilgiler ekrana otomatik geliyor ve alıcı bunları kontrol ediyor. Ardından parayı havuz hesabına gönderiyor. Devir işlemi bittiğinde para satıcının hesabına aktarılıyor."
+          ]
+        },
+        {
+          "heading": "Hangi bankalar kullanılıyor?",
+          "paragraphs": [
+            "TRT Haber'in bildirdiğine göre Ziraat Bankası, VakıfBank, Halkbank ve Vakıf Katılım havuz hesabı işleticisi olarak görev yapıyor. Satıcı bu bankalardan birini serbestçe seçebiliyor. Alıcı veya satıcının seçilen bu havuz bankasında hesabı olması da gerekmiyor.",
+            "TRT Haber'in aktardığı bilgilere göre alıcının ödeme yapabilmesi için sistemdeki alıcı taraf bankalarından birinde hesabının bulunması yetiyor. Ayrıca telefon araması ya da SMS onayı gibi ek işlemler gerekmiyor. Konuya dair rehberin de Bakanlığın internet sitesinde bulunduğu bildiriliyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Ticaret Bakanlığı taşınmaz satışlarında Güvenli Ödeme Sistemi'ni zorunlu kıldı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sistem alıcı ve satıcıları dolandırıcılık ve hırsızlık risklerine karşı korumak amacıyla geliştirildi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sistem Tapu ve Kadastro Genel Müdürlüğü ile Türkiye Odalar ve Borsalar Birliği işbirliğinde tamamlandı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Güvenli Ödeme Sistemi 1 Aralık 2026 tarihinde isteğe bağlı olarak uygulanmaya alındı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Satıcı Web Tapu üzerinden işlemi başlatıp havuz hesabı bankasını seçiyor, tutar ve IBAN bilgisini sisteme giriyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Başvurunun tamamlanmasının ardından alıcı ve satıcıya SMS ile bir referans numarası iletiliyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Alıcı kendi bankasının mobil uygulamasından referans numarasını girerek tutarı havuz hesabına gönderiyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Referans numarası girildiğinde taşınmaza ilişkin bilgiler otomatik ekrana yansıyor ve alıcı kontrol edebiliyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Satış işlemi tamamlanıp devir gerçekleştikten sonra tutar satıcının hesabına aktarılıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Ziraat Bankası, VakıfBank, Halkbank ve Vakıf Katılım havuz hesabı işleticisi olarak hizmet veriyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Satıcı havuz hesabı bankasını serbestçe seçebiliyor ve tarafların o bankada hesabı olması zorunlu tutulmuyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Alıcıların ödeme yapabilmesi için sistemdeki alıcı taraf bankalarından birinde hesabı bulunması gerekiyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sistem kapsamında telefon araması veya SMS onayı gibi ek işlemler gerekmiyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Sistemin kullanımına ilişkin rehber Bakanlığın internet sitesinde yer alıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Taşınmaz satışlarında Güvenli Ödeme Sistemi başladı",
+          "url": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-sistemi-basladi-968714.html",
+          "published": "2027-01-01T03:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-siber-saldiriyi-ucuz-atlatti",
+      "category": "Teknoloji",
+      "title": "Anthropic siber saldırıyı ucuz atlattı",
+      "summary": "Anthropic, Google'ın ardından siber saldırıya uğradığını açıkladı. Şirket sistemlerin korunduğunu ve hiçbir verinin çalınmadığını duyurdu.",
+      "minutes": 1,
+      "intro": [
+        "DonanımHaber'in haberine göre, yapay zeka şirketi Anthropic sistemlerine yönelik bir siber saldırı girişimini engelledi. Şirket, saldırganların sistemlere sızamadığını ve hiçbir veriyi ele geçiremediğini duyurdu.",
+        "Yine DonanımHaber'in aktardığına göre, saldırının ardından yapılan incelemelerde herhangi bir güvenlik ihlali görülmedi. Şirketin yapay zeka modelleri, model ağırlıkları, yazılım kodları, müşteri ve çalışan verileri güvende kaldı."
+      ],
+      "sections": [
+        {
+          "heading": "Saldırganlar yapay zeka kodlarının peşinde",
+          "paragraphs": [
+            "DonanımHaber'in aktardığına göre bu saldırı tek bir olayla sınırlı değil. Google, 24 ve 25 Aralık tarihlerinde Gemini modellerine ait yazılım kodlarının çalındığını duyurmuştu. Çalınan kodlar şirketin Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine aitti. Google, başka yapay zeka şirketlerine de saldırı girişimleri yapıldığını açıkladı. Ancak bu şirketlerin isimlerini paylaşmadı. Olaydan sorumlu kişilerin bulunması için de kolluk kuvvetleriyle iş birliği yapıyor.",
+            "DonanımHaber'in bildirdiğine göre Anthropic yöneticisi Dario Amodei, sosyal medya platformu X üzerinden bir açıklama yaptı. Amodei, bu haftaki saldırılardan etkilenmeden kurtulduklarını doğruladı. Fakat bunun şirketin güvenlik önlemlerinin yeterli olduğu anlamına gelmediğini vurguladı. Amodei'ye göre bir şirketin saldırıyı savuşturması ile kurban olması arasındaki fark bazen şansa bağlı olabiliyor.",
+            "Yine DonanımHaber'in aktardığına göre Amodei, yapay zeka şirketlerinin güvenlik yatırımlarına daha fazla kaynak ayırmasını istiyor. Hatta gerekirse model geliştirme süreçlerinin yavaşlatılabileceğini savunuyor. Anthropic son birkaç aydır en deneyimli teknik personelinin bir bölümünü güvenlik çalışmalarına yönlendirmişti. Şirket bu çabaları ocak ayında daha da artırmayı planlıyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Anthropic, Google'ın ardından siber saldırıların hedefi olduğunu ancak saldırıları engelleyerek verilerini koruduğunu açıkladı.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Anthropic sistemlerinde yapılan incelemelerde kaynak kodlar, müşteri ve çalışan verileri ya da model ağırlıkları dahil hiçbir bilginin ele geçirilmediği belirlendi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Google, 24 ve 25 Aralık tarihlerinde Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait yazılım kodlarının çalındığını duyurdu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Google sorumluların bulunması için kolluk kuvvetleriyle iş birliği yapıyor ve başka yapay zeka şirketlerine yönelik girişimlerden haberdar olduğunu aktarıyor.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Anthropic CEO'su Dario Amodei, bu haftaki saldırılardan kurtulduklarını doğrulasa da mevcut önlemlerin yeterli olmadığını söyledi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Amodei, saldırıyı savuşturmak ile kurban gitmek arasındaki farkın bazen şansa bağlı olabileceğini belirterek güvenliğin güçlendirilmesi gerektiğini savundu.",
+          "sources": [
+            1
+          ],
+          "single": true
+        },
+        {
+          "statement": "Amodei, yapay zeka şirketlerinin model geliştirmeyi yavaşlatma pahasına güvenliğe daha fazla kaynak ayırması gerektiğini ve Anthropic'in ocak ayında güvenlik çalışmalarını artıracağını söyledi.",
+          "sources": [
+            1
+          ],
+          "single": true
+        }
+      ],
+      "single": true,
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
+          "url": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905",
+          "published": "2026-12-31T19:49:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "kopru-ve-otoyol-ucretleri-artirildi",
+      "category": "Türkiye",
+      "title": "Köprü ve Otoyol Ücretleri Artırıldı",
+      "summary": "Yeni yılın ilk günüyle birlikte köprü ve otoyol geçiş ücretlerine zam yapıldı. Bu artış hem senin ulaşım bütçeni hem de taşımacılık maliyetlerini doğrudan etkiliyor.",
+      "minutes": 1,
+      "intro": [
+        "Yılın ilk gününde köprü ve otoyol geçiş ücretleri yeniden düzenlendi. Yeni tarife ile birlikte geçiş ücretleri arttı.",
+        "Yapılan bu değişiklik, günlük seyahat masraflarının yanı sıra yük taşımacılığı yapan araçların da giderlerini yükseltti."
+      ],
+      "sections": [
+        {
+          "heading": "Köprülerde Yeni Fiyatlar",
+          "paragraphs": [
+            "15 Temmuz Şehitler Köprüsü ve Fatih Sultan Mehmet Köprüsü'nde otomobiller için geçiş 75 TL oldu.",
+            "Osmangazi Köprüsü ile 1915 Çanakkale Köprüsü'nde ise otomobil geçiş ücreti 1.290 TL olarak belirlendi."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "15 Temmuz Şehitler Köprüsü ve Fatih Sultan Mehmet Köprüsü'nde otomobiller için geçiş ücreti 75 TL oldu.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Osmangazi ve 1915 Çanakkale köprülerinde otomobil geçişi 1.290 TL oldu.",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "2027 köprü ve otoyol geçiş ücretleri belli oldu",
+          "url": "https://shiftdelete.net/kopru-ve-otoyol-gecis-ucretleri-2027",
+          "published": "2027-01-01T10:06:23.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Otoyol ve köprü geçiş ücretlerine zam",
+          "url": "https://www.bloomberght.com/otoyol-ve-kopru-gecis-ucretlerine-zam-3799415",
+          "published": "2027-01-01T07:00:57.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Yurt dışına çıkış harcı ve IMEI kayıt ücretinde yeni tutarlar belirlendi",
+          "url": "https://www.trthaber.com/haber/ekonomi/yurt-disina-cikis-harci-ve-imei-kayit-ucretinde-yeni-tutarlar-belirlendi-968668.html",
+          "published": "2026-12-31T16:31:00.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "Resmi Gazete'de yayımlandı: 2027'de IMEI, MTV ve yurt dışı çıkış harcı ne kadar oldu?",
+          "url": "https://www.donanimhaber.com/2027-de-imei-mtv-ve-yurt-disi-cikis-harci-ne-kadar-oldu--214911",
+          "published": "2026-12-31T17:32:00.000Z"
+        },
+        {
+          "publisher": "NTV",
+          "title": "2027 Grammy Ödülleri'nin sunucusu belli oldu. \"Sabırsızlanıyorum\"",
+          "url": "https://www.ntv.com.tr/yasam/2027-grammy-odullerinin-sunucusu-belli-oldu-sabirsizlaniyorum-1758230",
+          "published": "2027-01-01T14:02:52.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Köprü ve otoyollara yüzde 28’i aşan zamlar hem yurttaşı hem de nakliyeciyi vurdu: Gişeden sofraya zam",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/kopru-ve-otoyollara-yuzde-28-i-asan-zamlar-hem-yurttasi-hem-de-nakliyeciyi-vurdu-giseden-sofraya-zam-2569956",
+          "published": "2027-01-02T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "e-arsiv-fatura-zorunlulugunda-erteleme",
+      "category": "Ekonomi",
+      "title": "E-arşiv fatura zorunluluğunda erteleme",
+      "summary": "Bazı işletmeler için tüm faturaları elektronik ortamda düzenleme zorunluluğu 2028 yılına ertelendi. 2027 yılında ise sadece belirli bir tutarın üzerindeki faturalar için bu kural geçerli olacak.",
+      "minutes": 1,
+      "intro": [
+        "Bazı işletmelerin tüm faturalarını dijital ortamda yani e-arşiv fatura olarak kesme zorunluluğu ertelendi.",
+        "Hazine ve Maliye Bakanlığına bağlı Gelir İdaresi Başkanlığının hazırladığı yeni tebliğ, Resmî Gazete'de yayımlanarak yürürlüğe girdi."
+      ],
+      "sections": [
+        {
+          "heading": "Yeni kurallar nasıl işleyecek?",
+          "paragraphs": [
+            "Ticari kazançları basit usulde belirlenenler ile işletme hesabı esasına göre defter tutanlar için tüm faturaları dijital yapma zorunluluğu 1 Ocak 2028 tarihine ertelendi.",
+            "Bu kişiler 2027 yılı boyunca vergiler dahil toplam tutarı 5 bin lirayı aşmayan faturalarını kâğıt olarak düzenleyebilecek.",
+            "Ancak tutar 5 bin lirayı aşarsa, bu faturaların elektronik ortamda kesilmesi gerekecek."
+          ]
+        },
+        {
+          "heading": "Fatura nereden düzenlenecek?",
+          "paragraphs": [
+            "Elektronik fatura sistemine zorunlu olarak dahil olmayan ama dijital fatura kesmesi gerekenler bu işlemi devletin ücretsiz sunduğu portal üzerinden yapabilecek.",
+            "İsteyenler yetkilendirilmiş özel şirketlerin sistemlerini de kullanabilecek.",
+            "Ayrıca yeni nesil yazar kasalar ve ödeme sistemleri üzerinden de e-arşiv fatura oluşturmak mümkün olacak."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "Ticari kazançları basit usulde belirlenenler ile işletme hesabı esasına göre defter tutan mükelleflerin tüm faturalarını e-arşiv fatura olarak düzenleme zorunluluğu 1 Ocak 2028'e ertelendi",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Tebliğ Resmi Gazete'nin 5. mükerrer sayısında yayımlandı",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Mükelleflerin 1 Ocak-31 Aralık 2027 tarihleri arasında 5 bin lirayı aşan faturalarını e-arşiv fatura olarak düzenlemeleri gerekecek",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "Mükellefler 2027 yılı boyunca 5 bin lirayı aşmayan faturalarını kağıt ortamında düzenleyebilecek",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        },
+        {
+          "statement": "GİB'in ücretsiz sunduğu e-belge düzenleme portalı kullanılabilecek",
+          "sources": [
+            1,
+            2
+          ],
+          "single": false
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Bloomberg HT",
+          "title": "E-arşiv fatura zorunluluğuna erteleme",
+          "url": "https://www.bloomberght.com/e-arsiv-fatura-zorunluluguna-erteleme-3799402",
+          "published": "2026-12-31T17:05:33.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Elektronik arşiv fatura düzenleme zorunluluğu ertelendi",
+          "url": "https://www.trthaber.com/haber/ekonomi/elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-968676.html",
+          "published": "2026-12-31T16:50:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Bazı mükelleflerin elektronik arşiv fatura düzenleme zorunluluğu ertelendi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/bazi-mukelleflerin-elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-/4177309",
+          "published": "2026-12-31T16:32:14.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "kanada-araclarina-vergi-zammi",
+      "category": "Dünya",
+      "title": "Kanada araçlarına vergi zammı",
+      "summary": "ABD Başkanı Donald Trump, Kanada menşeli binek araçlara uygulanan gümrük vergisini yüzde 35'e çıkardı. Bu karar iki ülke arasındaki ticaret gerilimini tırmandırdı.",
+      "minutes": 1,
+      "intro": [
+        "ABD Başkanı Donald Trump, Kanada'dan gelen binek araçlar için gümrük vergisini yüzde 25'ten yüzde 35'e çıkaran bir bildiri imzaladı.",
+        "DW'nin aktardığına göre, Kanada Başbakanı Mark Carney bu kararın ticaret anlaşmasını ihlal ettiğini söyledi."
+      ],
+      "sections": [
+        {
+          "heading": "Vergi neden arttı?",
+          "paragraphs": [
+            "NPR'ın aktardığına göre Trump, Kanada'nın uzun yıllardır ABD'yi zarara uğrattığını savundu.",
+            "Aynı kaynak, bu ek vergilerin Kanada'yı müzakere masasında tutmak için bir koz olduğunu belirtti."
+          ]
+        },
+        {
+          "heading": "Otomotiv sektörüne etkisi ne olacak?",
+          "paragraphs": [
+            "ABD ve Kanada'nın otomotiv fabrikaları ve tedarik zincirleri yıllardır birbirine çok bağlı çalışıyor.",
+            "BBC'nin aktardığına göre uzmanlar, bu ek vergilerin Kuzey Amerika'daki otomotiv sektöründe aksamalara yol açabileceğini ifade ediyor."
+          ]
+        }
+      ],
+      "closing": [],
+      "claims": [
+        {
+          "statement": "ABD Başkanı Donald Trump, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkaran bir bildiri imzaladı.",
+          "sources": [
+            1,
+            4
+          ],
+          "single": false
+        },
+        {
+          "statement": "Kanada Başbakanı Mark Carney, yeni vergilerin ticaret anlaşmasını ihlal ettiğini söyledi.",
+          "sources": [
+            3
+          ],
+          "single": true
+        },
+        {
+          "statement": "Trump, Kanada'nın uzun yıllardır ABD'yi zarara uğrattığını savundu.",
+          "sources": [
+            2
+          ],
+          "single": true
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "ABD, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkaracak",
+          "url": "https://www.aa.com.tr/tr/ekonomi/abd-kanada-menseli-binek-araclara-yonelik-gumruk-vergisini-yuzde-35e-cikaracak/4177593",
+          "published": "2026-12-31T23:41:10.000Z"
+        },
+        {
+          "publisher": "NPR",
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "published": "2026-12-31T22:50:49.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "US raises tariffs on Canadian vehicles, auto parts",
+          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986",
+          "published": "2027-01-01T08:37:00.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "published": "2027-01-01T04:10:27.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Trump escalates trade war with Canada over vehicle tariffs",
+          "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+          "published": "2027-01-01T15:07:29.000Z"
+        }
+      ]
+    }
+  ],
+  "blog": [],
+  "briefs": [
+    {
+      "category": "Dünya",
+      "title": "ABD ve İsrail'in İran saldırılarında nükleer tesisler vuruldu",
+      "text": "Kum kentindeki Fordo Nükleer Tesisi, ABD ve İsrail tarafından düzenlenen hava saldırılarının hedefi oldu. Tesiste hasar olup olmadığı henüz bilinmiyor.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Fordo Nükleer Tesisi saldırıya uğradı",
+          "url": "https://www.haberturk.com/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-3939533",
+          "published": "2027-01-02T04:01:59.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
+          "url": "https://www.sozcu.com.tr/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-p395568",
+          "published": "2027-01-02T03:57:30.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
+          "url": "https://www.aa.com.tr/tr/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi/4178949",
+          "published": "2027-01-02T03:42:39.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
+          "url": "https://www.trthaber.com/haber/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-968853.html",
+          "published": "2027-01-02T03:17:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Trump: İran lideri saldırılarda ölmüş olabilir",
+      "text": "ABD Başkanı Trump, İran'a yönelik saldırılarda dini lider Mücteba Hamaney ve bazı komutanların hedef alındığını belirterek öldürülmüş olma ihtimalinin yüksek olduğunu söyledi.",
+      "sources": [
+        {
+          "publisher": "TRT Haber",
+          "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
+          "url": "https://www.trthaber.com/haber/dunya/trump-iranin-dini-lideri-mucteba-hamaney-yuzde-50-belki-de-yuzde-70-oldu-968851.html",
+          "published": "2027-01-02T03:07:00.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "ABD basını, saldırılarda hedef alınan İranlı üst düzey yöneticileri tek tek duyurdu",
+          "url": "https://www.sozcu.com.tr/abd-basini-saldirilarda-hedef-alinan-iranli-ust-duzey-yoneticileri-tek-tek-duyurdu-p395564",
+          "published": "2027-01-02T02:53:01.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+          "published": "2027-01-02T00:00:00.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Axios: İsrail, İran'ın dini lideri Hamaney'i hedef aldı",
+          "url": "https://www.cumhuriyet.com.tr/dunya/axios-israil-iran-in-dini-lideri-hamaney-i-hedef-aldi-2569972",
+          "published": "2027-01-01T23:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "İran eski Ulusal Güvenlik Yüksek Konseyi Sekreteri hayatını kaybetti",
+      "text": "İran basını, eski Ulusal Güvenlik Yüksek Konseyi Sekreteri Said Celili'nin eşi ve çocuğuyla birlikte ABD-İsrail saldırılarında yaşamını yitirdiğini duyurdu.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+          "published": "2027-01-02T03:52:07.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Son Dakika! İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Said Celili ve ailesi, saldırılarda hayatını kaybetti",
+          "url": "https://www.sozcu.com.tr/son-dakika-iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-said-celili-ve-ailesi-p395566",
+          "published": "2027-01-02T02:48:45.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Celili, ABD-İsrail saldırılarında hayatını kaybetti",
+          "url": "https://www.aa.com.tr/tr/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti/4178854",
+          "published": "2027-01-02T02:30:25.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Gazze'de İsrail saldırıları sürdü",
+      "text": "İsrail'in yeni yılın ilk gününde Gazze'ye düzenlediği saldırılarda aralarında çocukların da olduğu 18'den fazla kişi hayatını kaybetti.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "published": "2027-01-01T22:20:53.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Gazze'de İsrail saldırıları: 20 can kaybı",
+          "url": "https://www.haberturk.com/dunya/gazze-deki-israil-saldirilarinda-19-kisi-oldu-3939468",
+          "published": "2027-01-01T17:25:13.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Katil İsrail yılın ilk gününde Gazze'yi kana buladı: 18 ölü",
+          "url": "https://www.trthaber.com/haber/dunya/katil-israil-yilin-ilk-gununde-gazzeyi-kana-buladi-18-olu-968729.html",
+          "published": "2027-01-01T05:44:00.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Family killed as Israeli strikes on Gaza continue",
+          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052",
+          "published": "2027-01-01T12:49:00.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "14 killed in Israeli strikes on Gaza",
+          "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+          "published": "2027-01-01T11:43:12.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Rusya ve Ukrayna arasında geçici ateşkes sona erdi",
+      "text": "Yılbaşı nedeniyle uygulanan 48 saatlik geçici ateşkes biterken, taraflar karşılıklı ihlal suçlamalarında bulundu ve esir takası gerçekleştirildi.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+          "published": "2027-01-01T23:37:25.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "15 injured since ceasefire began on December 30, Kyiv says",
+          "url": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says",
+          "published": "2027-01-01T09:26:15.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Rusya Ukrayna arasındaki ateşkes sona erdi",
+          "url": "https://www.sozcu.com.tr/rusya-ukrayna-arasindaki-ateskes-sona-erdi-p395556",
+          "published": "2027-01-01T21:30:52.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "published": "2026-12-31T20:15:31.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Keşmir'de çığ felaketinde can kaybı arttı",
+      "text": "Hindistan kontrolündeki Keşmir'de bir köyü yutan çığ nedeniyle en az 72 kişi hayatını kaybetti, arama kurtarma çalışmaları sürüyor.",
+      "sources": [
+        {
+          "publisher": "NPR",
+          "title": "Avalanches kill dozens in the Indian Himalayas",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+          "published": "2027-01-01T23:13:48.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+          "published": "2027-01-01T17:37:50.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Avalache in Indian Kashmir buries Himalaya village",
+          "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
+          "published": "2027-01-01T09:28:10.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "India news: Race to find dozens missing under snow in Kashmir",
+          "url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519",
+          "published": "2027-01-01T05:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Kaliforniya'da şiddetli fırtına hayatı felç etti",
+      "text": "ABD'nin Kaliforniya eyaletini vuran şiddetli kış fırtınası sel ve toprak kaymalarına yol açtı, geleneksel Rose Parade tarihi boyunca ilk kez ertelendi.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "published": "2027-01-01T02:43:08.000Z"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "California hit by flash floods on New Year’s Day",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+          "published": "2027-01-02T01:07:09.000Z"
+        },
+        {
+          "publisher": "DW",
+          "title": "Storm Eric disrupts New Year travel, cuts power across France",
+          "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519",
+          "published": "2027-01-01T20:04:00.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Powerful storm batters California",
+          "url": "https://www.france24.com/en/powerful-storm-batters-california",
+          "published": "2027-01-01T13:06:55.000Z"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "What made California storms bad enough to postpone the Rose Parade",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "published": "2026-12-31T19:24:54.000Z"
+        },
+        {
+          "publisher": "Phys.org",
+          "title": "California storms force Rose Parade delay as worst yet to come",
+          "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+          "published": "2026-12-31T17:40:01.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "New York'ta kamyonet patlaması paniğe yol açtı",
+      "text": "New York'un Manhattan bölgesinde bir kamyonette meydana gelen patlamada en az 8 kişi yaralandı, olayla ilgili inceleme başlatıldı.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "French police investigate new year explosion that injured dozens",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+          "published": "2027-01-01T21:27:54.000Z"
+        },
+        {
+          "publisher": "BBC",
+          "title": "Truck explosion in New York City injures eight people",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+          "published": "2027-01-01T20:38:39.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "İtalya'da finans kuruluşlarına siber saldırı",
+      "text": "İtalya'da bankalara altyapı sağlayan bir sisteme düzenlenen siber saldırı yaklaşık 30 finans kuruluşunu etkiledi, tedbirler artırıldı.",
+      "sources": [
+        {
+          "publisher": "DonanımHaber",
+          "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
+          "url": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907",
+          "published": "2026-12-31T20:35:00.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "İtalya'da bankacılık hizmetlerine siber saldırı önlemi",
+          "url": "https://www.bloomberght.com/italya-da-bankacilik-hizmetlerine-siber-saldiri-onlemi-3799408",
+          "published": "2026-12-31T19:10:20.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Fransa'da tütün satışına nesil yasağı getirildi",
+      "text": "Birleşik Krallık'ın ardından Fransa da 2009 ve sonrasında doğanlara tütün ürünleri satışını kalıcı olarak yasaklayan yeni nesil düzenlemeyi yürürlüğe koydu.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "Birleşik Krallık'ta 2009 ve sonrası doğanlara tütün satışı yasaklandı",
+          "url": "https://www.haberturk.com/dunya/birlesik-krallik-ta-2009-ve-sonrasi-doganlara-tutun-satisi-yasagi-yururlukte-3939485",
+          "published": "2027-01-01T16:58:35.000Z"
+        },
+        {
+          "publisher": "France 24",
+          "title": "Uk enforces \"smoke-free generation\" law",
+          "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+          "published": "2027-01-01T16:48:56.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Dünya",
+      "title": "Yunanistan 15 yaş altı çocuklara sosyal medyayı yasakladı",
+      "text": "Yunanistan, yeni yılla birlikte 15 yaş altındaki çocukların sosyal medya kullanımını yasaklayan ilk Avrupa Birliği ülkesi oldu.",
+      "sources": [
+        {
+          "publisher": "DW",
+          "title": "Yunanistan'da çocuklara sosyal medya yasağı yürürlüğe girdi",
+          "url": "https://www.dw.com/tr/yunanistan-da-%C3%A7ocuklara-sosyal-medya-yasa%C4%9F%C4%B1-y%C3%BCr%C3%BCrl%C3%BC%C4%9Fe-girdi/a-80329881",
+          "published": "2027-01-01T07:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "TÜİK aralık ayı enflasyon verilerini pazartesi açıklayacak",
+      "text": "Milyonlarca memur ve emeklinin maaş zammını doğrudan etkileyecek aralık ayı enflasyon rakamları 4 Ocak Pazartesi günü duyurulacak.",
+      "sources": [
+        {
+          "publisher": "BBC",
+          "title": "Enflasyon rakamları açıklanacak: Beklentiler ne yönde?",
+          "url": "https://www.bbc.com/turkce/articles/c5pvvkmzmjedo",
+          "published": "2027-01-01T14:00:56.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Aralık ayı enflasyonu pazartesi günü açıklanacak",
+          "url": "https://www.trthaber.com/haber/ekonomi/aralik-ayi-enflasyonu-pazartesi-gunu-aciklanacak-968754.html",
+          "published": "2027-01-01T08:53:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Memurun gözü aralık ayı enflasyonunda",
+          "url": "https://www.aa.com.tr/tr/ekonomi/memurun-gozu-aralik-ayi-enflasyonunda/4177778",
+          "published": "2027-01-01T08:24:46.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Tarım ve Bakanlığı'ndan beyaz et açıklaması",
+      "text": "Bakanlık, üretici birliğinin üretimi durdurma girişiminin ülkenin beyaz et arzında herhangi bir kesintiye yol açmasının beklenmediğini bildirdi.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+          "url": "https://www.ntv.com.tr/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-1758323",
+          "published": "2027-01-01T19:10:33.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Bakanlık'tan 'beyaz et' açıklaması",
+          "url": "https://www.haberturk.com/ekonomi/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi-3939473",
+          "published": "2027-01-01T16:09:33.000Z"
+        },
+        {
+          "publisher": "Sözcü",
+          "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+          "url": "https://www.sozcu.com.tr/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi-p395520",
+          "published": "2027-01-01T15:50:40.000Z"
+        },
+        {
+          "publisher": "Bloomberg HT",
+          "title": "Tarım Bakanlığı'ndan beyaz et üretiminin durdurulması ile ilgili açıklama",
+          "url": "https://www.bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427",
+          "published": "2027-01-01T15:47:19.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Bakanlıktan beyaz et açıklaması: 'Tavuk üretiminde kesinti beklenmiyor!'",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/bakanliktan-beyaz-et-aciklamasi-tavuk-uretiminde-kesinti-beklenmiyor-2569899",
+          "published": "2027-01-01T15:38:00.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
+          "url": "https://www.trthaber.com/haber/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama-968803.html",
+          "published": "2027-01-01T15:33:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama",
+          "url": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
+          "published": "2027-01-01T15:27:41.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Milli Muharip Uçak KAAN test uçuşunda iniş takımlarını kapattı",
+      "text": "TUSAŞ'ın geliştirdiği Milli Muharip Uçak KAAN, gerçekleştirdiği son test uçuşunda ilk kez iniş takımlarını kapatarak havada kaldı.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "KAAN 1'i gören öğrencilerin sevinci",
+          "url": "https://www.ntv.com.tr/turkiye/kaan-1i-goren-ogrencilerin-sevinc-cigligi-1758308",
+          "published": "2027-01-01T15:56:32.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
+          "url": "https://www.trthaber.com/haber/savunma/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-968692.html",
+          "published": "2026-12-31T20:07:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "KAAN ilk kez iniş takımları kapalı uçtu",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/kaan-ilk-kez-inis-takimlari-kapali-uctu/4177506",
+          "published": "2026-12-31T20:53:21.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Van'ın Muradiye ilçesinde deprem nedeniyle eğitime ara verildi",
+      "text": "Van'ın Muradiye ilçesinde meydana gelen depremler sonrasında tüm okullarda eğitime bir hafta süreyle ara verildiği açıklandı.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+          "url": "https://www.ntv.com.tr/turkiye/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi-1758303",
+          "published": "2027-01-01T15:06:54.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Muradiye'de deprem sonrası eğitime 1 hafta ara",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/muradiye-de-deprem-sonrasi-egitime-1-hafta-ara-2569892",
+          "published": "2027-01-01T15:02:00.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "Muradiye'de eğitime 5 gün ara verildi",
+          "url": "https://www.haberturk.com/gundem/muradiye-de-egitime-5-gun-ara-verildi-3939463",
+          "published": "2027-01-01T14:55:13.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Van'ın Muradiye ilçesinde okullar bir hafta tatil edildi",
+          "url": "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-968801.html",
+          "published": "2027-01-01T14:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Gabar'da günlük petrol üretiminde rekor kırıldı",
+      "text": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aşarak rekor kırdığını duyurdu.",
+      "sources": [
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Gabar'da günlük petrol üretimi 86 bin 600 varile ulaştı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315",
+          "published": "2026-12-31T16:36:55.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Gabar'da günlük petrol üretiminde rekor kırıldı",
+          "url": "https://www.trthaber.com/haber/ekonomi/gabarda-gunluk-petrol-uretiminde-rekor-kirildi-968670.html",
+          "published": "2026-12-31T16:36:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "İçişleri Bakanlığı'ndan memur alımı iddialarına inceleme",
+      "text": "İçişleri Bakanı Mustafa Çiftçi, bazı belediyelerin memur alımlarında yüksek KPSS puanlı adayları elediği iddiaları üzerine inceleme talimatı verildiğini açıkladı.",
+      "sources": [
+        {
+          "publisher": "Sözcü",
+          "title": "Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı",
+          "url": "https://www.sozcu.com.tr/bakan-ciftci-den-memur-alimina-iliskin-inceleme-talimati-p395547",
+          "published": "2027-01-01T19:46:08.000Z"
+        },
+        {
+          "publisher": "Habertürk",
+          "title": "\"Kimsenin hakkının yenmesine müsaade etmeyiz\"",
+          "url": "https://www.haberturk.com/gundem/bakan-ciftci-kimsenin-hakkinin-yenmesine-tek-bir-evladimizin-bile-emeginin-zayi-olmasina-asla-musaade-etmeyiz-3939500",
+          "published": "2027-01-01T18:37:44.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "Cumhur İttifakı ortağı belediyede torpil iddiası! Bakan Çiftçi'den inceleme talimatı",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/cumhur-ittifaki-ortagi-belediyede-torpil-iddiasi-bakan-ciftci-den-inceleme-talimati-2569929",
+          "published": "2027-01-01T18:29:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "TBF'den Galatasaray ve Fenerbahçe'ye büyük cezalar",
+      "text": "Türkiye Basketbol Federasyonu Disiplin Kurulu, Türkiye Kupası finalindeki olaylar nedeniyle Galatasaray ve Fenerbahçe'ye seyircisiz oynama ve para cezası verdi.",
+      "sources": [
+        {
+          "publisher": "Habertürk",
+          "title": "G.Saray ve F.Bahçe'nin cezası açıklandı!",
+          "url": "https://www.haberturk.com/spor/galatasaray-cagdas-faktoring-ile-fenerbahce-tarfin-in-cezasi-aciklandi-3939498",
+          "published": "2027-01-01T18:42:24.000Z"
+        },
+        {
+          "publisher": "Cumhuriyet",
+          "title": "TBF'den Galatasaray ve Fenerbahçe'ye dev ceza",
+          "url": "https://www.cumhuriyet.com.tr/spor/tbf-den-galatasaray-ve-fenerbahce-ye-dev-ceza-2569923",
+          "published": "2027-01-01T18:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Rize'deki Kekova batığı BBC'nin bilim listesinde ilk sırada",
+      "text": "Antalya açıklarında bulunan 4 bin 700 yıllık batık, BBC'nin 2026 yılının en önemli bilimsel keşifleri listesinde zirvede yer aldı.",
+      "sources": [
+        {
+          "publisher": "NTV",
+          "title": "Türkiye'deki keşif NASA'yı geçti, ilk sıraya yerleşti",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-turkiyedeki-kesif-nasayi-gecti-zirveye-yerlesti-1758273",
+          "published": "2027-01-01T13:35:17.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
+          "url": "https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html",
+          "published": "2027-01-01T11:41:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Türkiye",
+      "title": "Togg'un yollardaki sayısı 150 bini geçti",
+      "text": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026 yılında 61 binin üzerinde Togg üretildiğini ve toplam sayının 150 bini aştığını açıkladı.",
+      "sources": [
+        {
+          "publisher": "ShiftDelete",
+          "title": "Togg'un 2026 üretim rakamı belli oldu",
+          "url": "https://shiftdelete.net/togg-2026-uretim-rakami",
+          "published": "2027-01-01T10:33:16.000Z"
+        },
+        {
+          "publisher": "TRT Haber",
+          "title": "Yollara çıkan Togg sayısı 150 bini aştı",
+          "url": "https://www.trthaber.com/haber/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti-968696.html",
+          "published": "2026-12-31T20:38:00.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481",
+          "published": "2026-12-31T20:25:32.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Google'ın ardından Anthropic de veri sızıntısı yaşadı",
+      "text": "Anthropic, Claude kullanıcılarının bazı sohbet başlıkları ve konum verilerinin bir dolandırıcılık önleme şirketine istem dışı gönderildiğini açıkladı.",
+      "sources": [
+        {
+          "publisher": "Engadget",
+          "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+          "published": "2027-01-01T22:36:00.000Z"
+        },
+        {
+          "publisher": "Gizmodo",
+          "title": "Anthropic Apologizes for Another Privacy Mishap While Everyone’s Celebrating the New Year",
+          "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371",
+          "published": "2027-01-01T21:46:14.000Z"
+        },
+        {
+          "publisher": "ShiftDelete",
+          "title": "Claude sohbet başlıkları dış şirkete gönderildi",
+          "url": "https://shiftdelete.net/claude-sohbet-basliklari-sift",
+          "published": "2027-01-01T20:44:09.000Z"
+        },
+        {
+          "publisher": "The Verge",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "published": "2027-01-01T16:56:47.000Z"
+        },
+        {
+          "publisher": "The Decoder",
+          "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+          "published": "2027-01-01T08:01:11.000Z"
+        },
+        {
+          "publisher": "Anadolu Ajansı",
+          "title": "Anthropic, kullanıcı verilerinin korunmasına ilişkin yaşanan sorunlar nedeniyle özür diledi",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-kullanici-verilerinin-korunmasina-iliskin-yasanan-sorunlar-nedeniyle-ozur-diledi/4177689",
+          "published": "2027-01-01T07:06:42.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "OpenAI masaüstü uygulamasında gizlilik hatası ortaya çıktı",
+      "text": "OpenAI'ın masaüstü uygulamasının, kullanıcılar analiz paylaşımını kapatsa bile yerel kod ve proje dosyalarını sunucularına gönderdiği belirlendi.",
+      "sources": [
+        {
+          "publisher": "The Decoder",
+          "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+          "published": "2027-01-01T09:01:47.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Google'ın kaynak kodlarının çalınması FBI incelemesinde",
+      "text": "Saldırganlar tarafından iki Gemini modelinin kaynak kodlarının ele geçirilmesiyle ilgili soruşturmaya FBI da dahil oldu.",
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
+          "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
+          "published": "2027-01-01T14:33:31.000Z"
+        },
+        {
+          "publisher": "DonanımHaber",
+          "title": "FBI, Gemini yapay zeka modellerine yönelik siber saldırıya el attı",
+          "url": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883",
+          "published": "2026-12-31T16:29:00.000Z"
+        }
+      ]
+    },
+    {
+      "category": "Teknoloji",
+      "title": "Plaud ses kayıt cihazlarında veri güvenliği ihlali",
+      "text": "Plaud AI kullanıcıları, cihazlardaki ses kayıtlarının ve yapay zeka transkriptlerinin bir siber saldırıyla ele geçirildiğine dair bilgilendirme mesajı aldı.",
+      "sources": [
+        {
+          "publisher": "The Verge",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "published": "2027-01-01T21:08:31.000Z"
+        },
+        {
+          "publisher": "Engadget",
+          "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "published": "2027-01-01T16:50:29.000Z"
+        },
+        {
+          "publisher": "9to5Google",
+          "title": "Plaud says data breach compromised user recordings and AI transcripts",
+          "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+          "published": "2027-01-01T16:18:19.000Z"
+        }
+      ]
+    }
+  ]
+}
